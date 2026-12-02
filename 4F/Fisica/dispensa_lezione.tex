@@ -12,6 +12,7 @@
 \usepackage[top=2.5cm, bottom=2.5cm, left=2.5cm, right=2.5cm]{geometry}
 
 \usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{cancel}
 \usepackage{booktabs}
 \usepackage{tabularx}
 \usepackage{array}
@@ -22,6 +23,8 @@
 \usepackage[most]{tcolorbox}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta, patterns, calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
 
 \usepackage[colorlinks=true,
             linkcolor=blue!80!black,
@@ -696,8 +699,8 @@ Nel piano di Clapeyron $(V, p)$, la trasformazione isoterma \`e rappresentata da
   \node[below left, primaryBlue] at (0, 0) {$O$};
   
   % Asintoti cartesiani
-  \node[above, gray!70, font=\scriptsize] at (0.3, 4.9) {Asintoto $V = 0$};
-  \node[right, gray!70, font=\scriptsize] at (5.8, 0.2) {Asintoto $p = 0$};
+  \node[above, gray!70, font=\small] at (0.3, 4.9) {Asintoto $V = 0$};
+  \node[right, gray!70, font=\small] at (5.8, 0.2) {Asintoto $p = 0$};
 
   % Famiglia di rami di iperbole equilatera (isoterme)
   \draw[thick, accentRed!50, domain=0.7:6.4, samples=100] plot (\x, {2.0/\x}) node[right, font=\footnotesize] {Isoterma $T_1$};
@@ -713,7 +716,7 @@ Nel piano di Clapeyron $(V, p)$, la trasformazione isoterma \`e rappresentata da
   \node[above right, font=\footnotesize\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] at (4.0, 0.9) {$B(V_2, p_2)$};
   
   % Freccia di espansione da A verso B
-  \draw[-{Latex[length=3mm]}, very thick, accentAmber] (2.2, 1.636) -- (2.8, 1.285) node[midway, above right, font=\scriptsize\bfseries, fill=white, inner sep=1pt] {Espansione};
+  \draw[-{Latex[length=3mm]}, very thick, accentAmber] (2.2, 1.636) -- (2.8, 1.285) node[midway, above right, font=\small\bfseries, fill=white, inner sep=1pt] {Espansione};
 \end{tikzpicture}
 \caption{Trasformazione isoterma di Boyle nel piano di Clapeyron: le curve a temperatura costante costituiscono una famiglia di rami di iperbole equilatera aventi per asintoti gli assi cartesiani ($V = 0$ e $p = 0$). All'aumentare della temperatura ($T_1 < T_2 < T_3$), i rami iperbolici si allontanano progressivamente dall'origine degli assi ($p \cdot V = n R T$).}
 \label{fig:boyle_clapeyron}
@@ -787,7 +790,7 @@ Introducendo la \textbf{temperatura assoluta Kelvin} $T = t + 273{,}15\,\text{K}
   \draw[dashed, gray!80] (4.4, 0) node[below, font=\footnotesize] {$V_2 = 2V_1$} -- (B);
   
   \draw[very thick, accentRed] (A) -- (B);
-  \draw[-{Latex[length=3mm]}, very thick, accentAmber] (2.7, 2.4) -- (3.3, 2.4) node[midway, above, font=\scriptsize\bfseries] {Espansione isobara};
+  \draw[-{Latex[length=3mm]}, very thick, accentAmber] (2.7, 2.4) -- (3.3, 2.4) node[midway, above, font=\small\bfseries] {Espansione isobara};
   
   \fill[primaryBlue] (A) circle (2.5pt) node[above left, font=\footnotesize\bfseries] {$1(V_1, p)$};
   \fill[primaryBlue] (B) circle (2.5pt) node[above right, font=\footnotesize\bfseries] {$2(2V_1, p)$};
@@ -876,8 +879,8 @@ A pressione costante, l'espansione volumica al raddoppio ($V_2 = 2V_1$) riduce a
   \node[font=\footnotesize\bfseries, primaryBlue] at (1.2, 0.4) {$T_1 = 293{,}15\,\text{K}$};
   \node[above, font=\small\sffamily\bfseries] at (1.2, 4.0) {Stato 1 ($20\,^\circ\text{C}$)};
 
-  \draw[->, very thick, accentRed] (3.1, 1.8) -- (4.3, 1.8) node[midway, above, font=\scriptsize\bfseries] {Riscaldamento};
-  \node[below, font=\scriptsize, accentRed] at (3.7, 1.7) {$\Delta Q > 0, \, p = \text{cost}$};
+  \draw[->, very thick, accentRed] (3.1, 1.8) -- (4.3, 1.8) node[midway, above, font=\small\bfseries] {Riscaldamento};
+  \node[below, font=\small, accentRed] at (3.7, 1.7) {$\Delta Q > 0, \, p = \text{cost}$};
 
   \begin{scope}[xshift=5.0cm]
     \draw[thick, primaryBlue] (0, 0) -- (0, 3.8) arc[start angle=180, end angle=0, x radius=1.2, y radius=0.3] -- (2.4, 0);
@@ -1172,27 +1175,27 @@ Un gas reale approssima le propriet\`a di un \textbf{gas ideale} quando si verif
   
   % Particelle puntiformi con vettori velocita
   \fill[accentRed] (1.0, 1.2) circle (2.5pt) coordinate (p1);
-  \draw[->, thick, accentRed] (p1) -- ++(0.7, 0.5) node[right, font=\scriptsize] {$\vec{v}_1$};
+  \draw[->, thick, accentRed] (p1) -- ++(0.7, 0.5) node[right, font=\small] {$\vec{v}_1$};
   
   \fill[accentRed] (2.2, 3.1) circle (2.5pt) coordinate (p2);
-  \draw[->, thick, accentRed] (p2) -- ++(-0.6, -0.4) node[left, font=\scriptsize] {$\vec{v}_2$};
+  \draw[->, thick, accentRed] (p2) -- ++(-0.6, -0.4) node[left, font=\small] {$\vec{v}_2$};
 
   \fill[accentRed] (4.5, 2.8) circle (2.5pt) coordinate (p3);
-  \draw[->, thick, accentRed] (p3) -- ++(0.8, -0.3) node[right, font=\scriptsize] {$\vec{v}_3$};
+  \draw[->, thick, accentRed] (p3) -- ++(0.8, -0.3) node[right, font=\small] {$\vec{v}_3$};
 
   \fill[accentRed] (3.8, 1.0) circle (2.5pt) coordinate (p4);
-  \draw[->, thick, accentRed] (p4) -- ++(-0.5, 0.7) node[above, font=\scriptsize] {$\vec{v}_4$};
+  \draw[->, thick, accentRed] (p4) -- ++(-0.5, 0.7) node[above, font=\small] {$\vec{v}_4$};
 
   \fill[accentRed] (1.5, 2.5) circle (2.5pt) coordinate (p5);
-  \draw[->, thick, accentRed] (p5) -- ++(0.6, -0.6) node[below, font=\scriptsize] {$\vec{v}_5$};
+  \draw[->, thick, accentRed] (p5) -- ++(0.6, -0.6) node[below, font=\small] {$\vec{v}_5$};
 
   \fill[accentRed] (5.2, 1.2) circle (2.5pt) coordinate (p6);
-  \draw[->, thick, accentRed] (p6) -- ++(-0.7, 0.3) node[above, font=\scriptsize] {$\vec{v}_6$};
+  \draw[->, thick, accentRed] (p6) -- ++(-0.7, 0.3) node[above, font=\small] {$\vec{v}_6$};
 
   % Urto elastico contro la parete
   \draw[dashed, gray!80] (5.7, 2.0) -- (6.0, 2.3);
   \fill[accentGreen] (6.0, 2.3) circle (2.5pt);
-  \draw[->, thick, accentGreen] (6.0, 2.3) -- ++(-0.8, 0.4) node[below left, font=\scriptsize\bfseries] {Urto elastico ($F_{\perp} \implies p = \frac{F}{A}$)};
+  \draw[->, thick, accentGreen] (6.0, 2.3) -- ++(-0.8, 0.4) node[below left, font=\small\bfseries] {Urto elastico ($F_{\perp} \implies p = \frac{F}{A}$)};
 
   \node[font=\footnotesize, textDark] at (3, 0.4) {\textbf{Ipotesi:} Particelle puntiformi $\cdot$ Urti elastici $\cdot$ Nessuna forza attrattiva a distanza};
 \end{tikzpicture}
@@ -1343,9 +1346,9 @@ L'equazione di stato racchiude in s\'e, come casi particolari, le tre storiche l
     \draw[->, thick] (0, 0) -- (4.2, 0) node[right, font=\footnotesize] {$V$};
     \draw[->, thick] (0, 0) -- (0, 3.8) node[above, font=\footnotesize] {$p$};
     \draw[very thick, primaryBlue, domain=0.8:3.8, samples=50] plot (\x, {2.5/\x});
-    \node[primaryBlue, font=\scriptsize\bfseries] at (3.2, 1.4) {$T = \text{cost}$};
+    \node[primaryBlue, font=\small\bfseries] at (3.2, 1.4) {$T = \text{cost}$};
     \node[above, font=\small\sffamily\bfseries] at (2.0, 4.0) {Boyle ($T = \text{cost}$)};
-    \node[below, font=\scriptsize] at (2.1, -0.3) {$p \cdot V = nRT = \text{cost}$};
+    \node[below, font=\small] at (2.1, -0.3) {$p \cdot V = nRT = \text{cost}$};
   \end{scope}
 
   % Grafico 1 Gay-Lussac (T-V)
@@ -1354,9 +1357,9 @@ L'equazione di stato racchiude in s\'e, come casi particolari, le tre storiche l
     \draw[->, thick] (0, 0) -- (0, 3.8) node[above, font=\footnotesize] {$V$};
     \draw[dashed, gray!70] (0, 0) -- (1.0, 0.8);
     \draw[very thick, accentGreen] (1.0, 0.8) -- (3.8, 3.04);
-    \node[accentGreen, font=\scriptsize\bfseries] at (2.8, 1.7) {$p = \text{cost}$};
+    \node[accentGreen, font=\small\bfseries] at (2.8, 1.7) {$p = \text{cost}$};
     \node[above, font=\small\sffamily\bfseries] at (2.0, 4.0) {1ª Gay-Lussac ($p = \text{cost}$)};
-    \node[below, font=\scriptsize] at (2.1, -0.3) {$\frac{V}{T} = \frac{nR}{p} = \text{cost}$};
+    \node[below, font=\small] at (2.1, -0.3) {$\frac{V}{T} = \frac{nR}{p} = \text{cost}$};
   \end{scope}
 
   % Grafico 2 Gay-Lussac (T-p)
@@ -1365,9 +1368,9 @@ L'equazione di stato racchiude in s\'e, come casi particolari, le tre storiche l
     \draw[->, thick] (0, 0) -- (0, 3.8) node[above, font=\footnotesize] {$p$};
     \draw[dashed, gray!70] (0, 0) -- (1.0, 0.7);
     \draw[very thick, accentAmber] (1.0, 0.7) -- (3.8, 2.66);
-    \node[accentAmber, font=\scriptsize\bfseries] at (2.8, 1.4) {$V = \text{cost}$};
+    \node[accentAmber, font=\small\bfseries] at (2.8, 1.4) {$V = \text{cost}$};
     \node[above, font=\small\sffamily\bfseries] at (2.0, 4.0) {2ª Gay-Lussac ($V = \text{cost}$)};
-    \node[below, font=\scriptsize] at (2.1, -0.3) {$\frac{p}{T} = \frac{nR}{V} = \text{cost}$};
+    \node[below, font=\small] at (2.1, -0.3) {$\frac{p}{T} = \frac{nR}{V} = \text{cost}$};
   \end{scope}
 \end{tikzpicture}
 \caption{Confronto sintetico tra le tre leggi empiriche dei gas ideali ottenute per sezioni isonivele dell'equazione di stato $pV = nRT$.}
@@ -1382,5 +1385,343 @@ Nell'applicazione dell'equazione $p \cdot V = n R T$ \`e necessario verificare t
   \item La temperatura $T$ \textbf{deve sempre e senza eccezioni} essere espressa in Kelvin ($T = t + 273{,}15$). L'inserimento diretto della temperatura centigrada $t\,(^\circ\text{C})$ rappresenta un gravissimo errore concettuale.
 \end{itemize}
 \end{avviso}
+
+
+% ==============================================================================
+% CAPITOLO 9: LA TEORIA CINETICA DEI GAS (TAVOLA 18)
+% ==============================================================================
+\chapter{La Teoria Cinetica dei Gas: Velocit\`a Quadratica Media e Urti Molecolari (Tavola 18)}
+
+Dopo aver stabilito l'equazione di stato macroscopica del gas perfetto $p \cdot V = n R T$ (con $R = 8{,}31\,\frac{\text{J}}{\text{mol}\cdot\text{K}} = 0{,}0821\,\frac{\text{L}\cdot\text{atm}}{\text{mol}\cdot\text{K}}$), la lezione documentata alla Tavola 18 del quaderno di classe 4F affronta la fondazione microscopica della termodinamica: la \textbf{Teoria Cinetica dei Gas}, che spiega la temperatura e la pressione macroscopica applicando le leggi della meccanica newtoniana (energia cinetica, quantit\`a di moto e teorema dell'impulso) a un sistema di $N$ particelle in moto caotico.
+
+\section{Significato Microscopico della Temperatura e Distribuzione delle Velocit\`a (Tavola 18)}
+
+In un gas contenuto all'interno di un recipiente, le $N$ molecole (o atomi) si muovono incessantemente in tutte le direzioni con velocit\`a diverse, urtandosi elasticamente tra loro e contro le pareti.
+
+\begin{leggefisica}[Temperatura, Dispersione delle Velocit\`a e Indipendenza dal Riferimento (Tavola 18)]
+\begin{enumerate}[leftmargin=2em]
+  \item \textbf{Temperatura e ``Disordine'' Molecolare (Ampiezza della Distribuzione delle Velocit\`a):}\\
+  La \textbf{temperatura assoluta $T$} di un gas \`e direttamente legata al grado di agitazione termica disordinata delle molecole/atomi che lo compongono. Come illustrato nel diagramma $(v, \, n^\circ\,\text{particelle})$ della Tavola 18 (Figura \ref{fig:distribuzione_velocita_4f}), \textbf{pi\`u ampia e allargata \`e la distribuzione statistica delle velocit\`a molecolari, maggiore \`e la temperatura assoluta del gas} ($T_3 \gg T_1 = T_2$).
+  \item \textbf{Invarianza rispetto al Sistema di Riferimento Macroscopico:}\\
+  \textbf{La temperatura di un gas non dipende dal sistema di riferimento da cui la si misura.} Se una bombola di gas viene caricata su un treno o un aereo in rapido movimento, l'energia cinetica traslazionale ordinata del centro di massa aumenta per un osservatore a terra, ma la temperatura del gas resta identica poich\'e essa dipende esclusivamente dal moto caotico disordinato delle molecole rispetto al centro di massa del recipiente.
+\end{enumerate}
+\end{leggefisica}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.05, >=Latex]
+  \draw[step=0.5cm, gray!15, very thin] (0,0) grid (11.5,5.0);
+  \draw[->, line width=1.1pt] (0,0.5) -- (11.8,0.5) node[right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {velocit\`a $v$};
+  \draw[->, line width=1.1pt] (0.8,0) -- (0.8,5.2) node[above, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$n^\circ\text{ particelle}$};
+
+  % Picco 1 stretto centrato in v1 (T1)
+  \draw[line width=1.5pt, accentRed, samples=80, domain=1.4:2.4] plot (\x, {0.5 + 3.9*exp(-45*(\x-1.9)^2)});
+  \draw[dashed, gray!70] (1.9, 0.5) -- (1.9, 4.4);
+  \node[below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (1.9, 0.45) {$v_1$};
+  \node[above, font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (1.9, 4.45) {$T_1$};
+
+  % Curva 3 ampia e allargata centrata in v3 (T3 >> T1 = T2)
+  \draw[line width=1.6pt, primaryBlue, samples=100, domain=2.6:7.0] plot (\x, {0.5 + 2.2*exp(-0.9*(\x-4.8)^2)});
+  \draw[<->, thick, accentRed] (3.6, 1.5) -- (6.0, 1.5);
+  \node[above, font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (4.8, 2.75) {$T_3$};
+  \node[below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (4.8, 0.45) {$v_3$};
+
+  % Picco 2 stretto centrato in v2 (T2 = T1, stesso profilo traslato per moto d'insieme)
+  \draw[line width=1.5pt, accentRed, samples=80, domain=7.5:8.5] plot (\x, {0.5 + 3.9*exp(-45*(\x-8.0)^2)});
+  \draw[dashed, gray!70] (8.0, 0.5) -- (8.0, 4.4);
+  \node[below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (8.0, 0.45) {$v_2$};
+  \node[above, font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (8.0, 4.45) {$T_2$};
+
+  \node[font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.95, text opacity=1, inner sep=3pt, draw=primaryBlue, rounded corners=2pt] at (9.6, 3.6) {$T_3 \gg T_1 = T_2$};
+\end{tikzpicture}
+\caption{Confronto tra distribuzioni delle velocit\`a molecolari (Tavola 18 del quaderno): due campioni con la medesima dispersione stretta intorno a $v_1$ e $v_2$ possiedono la stessa temperatura ($T_1 = T_2$, indipendenza dal sistema di riferimento), mentre una distribuzione ampia e disordinata intorno a $v_3$ corrisponde a una temperatura molto maggiore ($T_3 \gg T_1 = T_2$).}
+\label{fig:distribuzione_velocita_4f}
+\end{figure}
+
+\section{L'Energia Cinetica Media e la Velocit\`a Quadratica Media $\langle v_N \rangle$ (Tavola 18)}
+
+Consideriamo un gas ideale costituito da $N$ particelle tutte identiche, ciascuna di massa $m$, che in un dato istante possiedono velocit\`a di moduli $v_1, v_2, \dots, v_N$.
+
+\begin{definizione}[Energia Cinetica Totale, Energia Cinetica Media e Velocit\`a Quadratica Media — Tavola 18]
+\begin{enumerate}[leftmargin=2em]
+  \item \textbf{Energia Cinetica Totale ($K_{\text{TOT}}$):}\\
+  Sommiamo le energie cinetiche traslazionali di tutte le $N$ singole particelle e raccogliamo a fattor comune costante $\frac{1}{2}m$:
+  \begin{equation}
+    K_{\text{TOT}} = K_1 + K_2 + \dots + K_N = \left(\frac{1}{2}mv_1^2 + \frac{1}{2}mv_2^2 + \dots + \frac{1}{2}mv_N^2\right) = \frac{1}{2}m\left(v_1^2 + v_2^2 + \dots + v_N^2\right)
+  \end{equation}
+
+  \item \textbf{Energia Cinetica Media per Particella ($K_m$):}\\
+  Dividendo l'energia cinetica totale per il numero complessivo $N$ di particelle:
+  \begin{equation}
+    K_m = \frac{K_{\text{TOT}}}{N} = \frac{\displaystyle\sum_{i=1}^N K_i}{N} = \frac{m}{2} \cdot \underbrace{\frac{\displaystyle\sum_{i=1}^N v_i^2}{N}}_{\langle v_N \rangle^2}
+  \end{equation}
+
+  \item \textbf{Velocit\`a Quadratica Media ($\langle v_N \rangle$, dove il simbolo $\langle \dots \rangle$ indica il valore medio):}\\
+  Si definisce \textbf{velocit\`a quadratica media} la radice quadrata della media aritmetica dei quadrati delle velocit\`a delle $N$ particelle:
+  \begin{equation}
+    \mathbf{\langle v_N \rangle = \sqrt{\frac{\displaystyle\sum_{i=1}^N v_i^2}{N}}} \implies \mathbf{K_m = \frac{1}{2} \, m \, \langle v_N \rangle^2}
+  \end{equation}
+\end{enumerate}
+\end{definizione}
+
+\section{Modello Microscopico degli Urti contro la Parete e Calcolo della Forza (Tavola 18)}
+
+Per collegare il moto microscopico delle molecole alla forza macroscopica (e quindi alla pressione) esercitata sulle pareti del recipiente, analizziamo l'urto elastico di una singola particella di massa $m$ contro una parete rigida verticale di un contenitore cubico di spigolo $l$.
+
+\begin{leggefisica}[Derivazione Dinamica della Forza Molecolare sulla Parete — Tavola 18]
+\begin{enumerate}[leftmargin=2em]
+  \item \textbf{Scomposizione della Quantit\`a di Moto e Variazione $\Delta\vec{p}$ nell'Urto Elastico:}\\
+  La quantit\`a di moto iniziale della particella prima dell'urto \`e $\vec{p} = m\vec{v} = \vec{p}_{\perp} + \vec{p}_{\parallel}$, dove $\vec{p}_{\perp}$ \`e la componente perpendicolare alla parete e $\vec{p}_{\parallel}$ \`e la componente parallela alla parete.\\
+  Nell'urto perfettamente elastico contro la parete liscia:
+  \begin{itemize}
+    \item La componente parallela alla parete resta invariata: $\vec{p}'_{\parallel} = \vec{p}_{\parallel}$;
+    \item La componente perpendicolare alla parete inverte esattamente il proprio verso: $\vec{p}'_{\perp} = -\vec{p}_{\perp}$.
+  \end{itemize}
+  La variazione del vettore quantit\`a di moto della particella vale pertanto:
+  \begin{equation}
+    \Delta\vec{p} = \vec{p}' - \vec{p} = \left(-\vec{p}_{\perp} + \vec{p}'_{\parallel}\right) - \left(\vec{p}_{\perp} + \vec{p}_{\parallel}\right) = -\vec{p}_{\perp} + \vec{p}_{\parallel} - \vec{p}_{\perp} - \vec{p}_{\parallel} = \mathbf{-2\vec{p}_{\perp}}
+  \end{equation}
+  Per il Terzo Principio della Dinamica (azione e reazione), l'impulso trasferito \textbf{alla parete} nel singolo urto \`e opposto a $\Delta\vec{p}$ e ha modulo:
+  \begin{equation}
+    \mathbf{\Delta p_{\text{parete}} = 2 p_{\perp} = 2 m v_{\perp}}
+  \end{equation}
+
+  \item \textbf{Intervallo di Tempo $\Delta t$ tra Due Urti Successivi sulla Medesima Parete:}\\
+  In una scatola di lato $l$, dopo aver urtato la parete considerata, la particella deve percorrere l'intera larghezza $l$ fino alla parete opposta, rimbalzare e percorrere nuovamente la distanza $l$ (spazio totale di andata e ritorno pari a $2l$) con velocit\`a orizzontale $v_{\perp}$ prima di colpire di nuovo la stessa parete:
+  \begin{equation}
+    \mathbf{\Delta t = \frac{2 l}{v_{\perp}}}
+  \end{equation}
+
+  \item \textbf{Forza Media Esercitata da una Singola Particella ($F = \frac{\Delta p}{\Delta t}$):}\\
+  Applicando il teorema dell'impulso, la forza media scaricata sulla parete da una singola molecola \`e:
+  \begin{equation}
+    F = \frac{\Delta p_{\text{parete}}}{\Delta t} = \frac{2 p_{\perp}}{\dfrac{2 l}{v_{\perp}}} = \frac{v_{\perp} \cdot p_{\perp}}{l} = \frac{v_{\perp} \cdot m v_{\perp}}{l} = \mathbf{\frac{m v_{\perp}^2}{l}}
+  \end{equation}
+
+  \item \textbf{Forza Totale Esercitata dalle $N$ Particelle del Gas ($F_{\text{TOT}}$):}\\
+  Sommando i contributi di tutte le $N$ particelle presenti nel recipiente e sostituendo la somma dei quadrati con il valore quadratico medio ($\sum_{i=1}^N v_{i\perp}^2 = N \langle v_{N\perp} \rangle^2$):
+  \begin{equation}
+    \mathbf{F_{\text{TOT}} = \sum_{i=1}^N \frac{m v_{i\perp}^2}{l} = \frac{m}{l}\sum_{i=1}^N v_{i\perp}^2 = \frac{m}{l} \cdot \langle v_{N\perp} \rangle^2 \cdot N}
+  \end{equation}
+\end{enumerate}
+\end{leggefisica}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.05, >=Latex]
+  % Pannello Sinistro: Urto Elastico sulla Parete Verticale (Tavola 18)
+  \begin{scope}[xshift=0cm]
+    \node[font=\small\sffamily\bfseries, primaryBlue] at (2.4, 4.7) {1. Urto Elastico contro la Parete};
+    % Parete verticale tratteggiata/ombreggiata
+    \fill[slateBorder!50] (3.6, 0.4) rectangle (3.95, 4.2);
+    \draw[line width=1.6pt, textDark] (3.6, 0.4) -- (3.6, 4.2);
+
+    % Particella incidente (in basso) verso il punto d'urto (3.6, 2.3)
+    \fill[accentAmber, draw=textDark, thick] (1.3, 1.0) circle (0.14);
+    \draw[->, line width=1.5pt, primaryBlue] (1.3, 1.0) -- (3.5, 2.25) node[midway, below right, font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] {$\vec{p} = \vec{p}_{\perp} + \vec{p}_{\parallel}$};
+    \draw[->, dashed, thick, accentRed] (1.3, 1.0) -- (2.6, 1.0) node[midway, below, font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$+\vec{p}_{\perp}$};
+    \draw[->, dashed, thick, accentGreen] (1.3, 1.0) -- (1.3, 1.8) node[midway, left, font=\small\bfseries, accentGreen, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$\vec{p}_{\parallel}$};
+
+    % Particella riflessa (dal punto d'urto verso l'alto a sinistra)
+    \draw[->, line width=1.5pt, accentRed] (3.5, 2.35) -- (1.3, 3.6) node[midway, above right, font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] {$\vec{p}' = -\vec{p}_{\perp} + \vec{p}_{\parallel}$};
+    \draw[->, dashed, thick, accentRed] (2.4, 2.98) -- (1.2, 2.98) node[midway, below, font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$-\vec{p}_{\perp}$};
+    \draw[->, dashed, thick, accentGreen] (2.4, 2.98) -- (2.4, 3.75) node[midway, left, font=\small\bfseries, accentGreen, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$\vec{p}'_{\parallel}$};
+
+    \node[font=\small\bfseries, accentRed, fill=white, fill opacity=0.95, text opacity=1, inner sep=2pt, draw=accentRed, rounded corners=2pt] at (2.2, 0.1) {$\Delta p_{\text{parete}} = 2 p_{\perp} = 2 m v_{\perp}$};
+  \end{scope}
+
+  % Pannello Destro: Recipiente di lato l e tempo di andata-ritorno Delta t = 2l / v_perp
+  \begin{scope}[xshift=6.8cm]
+    \node[font=\small\sffamily\bfseries, primaryBlue] at (2.5, 4.7) {2. Tempo tra 2 Urti Successivi ($\Delta t$)};
+    \draw[line width=1.5pt, primaryBlue, fill=slateBg] (0.7, 0.9) rectangle (4.3, 3.9);
+    \fill[slateBorder!60] (4.3, 0.9) rectangle (4.5, 3.9);
+
+    % Traiettoria di andata e ritorno 2l
+    \fill[accentAmber, draw=textDark, thick] (1.3, 2.4) circle (0.13);
+    \draw[->, line width=1.3pt, accentRed] (1.45, 2.55) -- (4.22, 2.85) node[midway, above, font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {Andata ($l$)};
+    \draw[->, line width=1.3pt, primaryBlue] (4.22, 2.25) -- (0.78, 1.95) node[midway, below, font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {Ritorno ($l$)};
+
+    % Quota lato l
+    \draw[<->, thick] (0.7, 0.55) -- (4.3, 0.55) node[midway, below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {Lato recipiente $l$};
+    \node[font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.95, text opacity=1, inner sep=2pt, draw=primaryBlue, rounded corners=2pt] at (2.5, 0.0) {$\Delta t = \dfrac{2l}{v_{\perp}} \implies F = \dfrac{m v_{\perp}^2}{l}$};
+  \end{scope}
+\end{tikzpicture}
+\caption{Modello dinamico dell'urto molecolare elastico contro la parete (Tavola 18 del quaderno): a sinistra, l'inversione della componente ortogonale $\vec{p}'_{\perp} = -\vec{p}_{\perp}$ trasferisce alla parete l'impulso $\Delta p_{\text{parete}} = 2mv_{\perp}$; a destra, il cammino di andata e ritorno $2l$ determina l'intervallo $\Delta t = \frac{2l}{v_{\perp}}$ tra due urti successivi e la forza media $F = \frac{mv_{\perp}^2}{l}$.}
+\label{fig:urti_cinetica_4f}
+\end{figure}
+
+% ==============================================================================
+% CAPITOLO 10: PRESSIONE MICROSCOPICA, COSTANTE DI BOLTZMANN E MAXWELL (TAVOLE 19-20)
+% ==============================================================================
+\chapter{Pressione Microscopica, Costante di Boltzmann e Distribuzione di Maxwell (Tavole 19--20)}
+
+Proseguendo la derivazione avviata nella Tavola 18, le lezioni documentate nelle Tavole 19 e 20 del quaderno di classe 4F completano la fondazione microscopica della termodinamica dei gas ideali: dall'espressione della forza molecolare sulle tre direzioni spaziali si ricava il legame esatto tra pressione, volume ed energia cinetica media, si introduce la \textbf{costante di Boltzmann} $k_B$, si determina la \textbf{velocit\`a quadratica media} delle molecole e si analizza la \textbf{distribuzione di Maxwell delle velocit\`a molecolari}.
+
+\section{Dall'Equazione Microscopica della Pressione al Significato Microscopico della Temperatura (Tavola 19)}
+
+Nel recipiente cubico di lato $l$ e volume $V = l^3$, ciascuna parete ha area $A = l^2$. Applicando la relazione della forza totale $F_{\text{TOT}} = \frac{m}{l}\sum_{i=1}^N v_{i\perp}^2$ lungo ciascuno dei tre assi cartesiani $x, y, z$, la pressione esercitata sulle tre coppie di pareti ortogonali vale:
+\[
+  p_x = \frac{F_x}{l^2} = \frac{m}{l^3}\sum_{i=1}^N v_{ix}^2, \qquad
+  p_y = \frac{F_y}{l^2} = \frac{m}{l^3}\sum_{i=1}^N v_{iy}^2, \qquad
+  p_z = \frac{F_z}{l^2} = \frac{m}{l^3}\sum_{i=1}^N v_{iz}^2
+\]
+Per l'isotropia del moto caotico del gas (Legge di Pascal), la pressione \`e identica in tutte le direzioni: $p_x = p_y = p_z = p$. Sommando membro a membro le tre equazioni e ricordando che per ogni particella vale il teorema di Pitagora nello spazio ($v_i^2 = v_{ix}^2 + v_{iy}^2 + v_{iz}^2$):
+\begin{equation}
+  3p = \frac{m}{l^3}\sum_{i=1}^N \left(v_{ix}^2 + v_{iy}^2 + v_{iz}^2\right) = \frac{m}{l^3}\sum_{i=1}^N v_i^2
+\end{equation}
+Moltiplicando e dividendo per il numero totale di particelle $N$ e sostituendo $V = l^3$ e la definizione di velocit\`a quadratica media $\langle v_N \rangle^2 = \frac{1}{N}\sum_{i=1}^N v_i^2$:
+\begin{equation}
+  p = \frac{m \, N}{3 l^3} \left(\frac{\displaystyle\sum_{i=1}^N v_i^2}{N}\right) = \frac{N m}{3 V}\,\langle v_N \rangle^2 \implies \mathbf{p \cdot V = \frac{N m}{3}\,\langle v_N \rangle^2}
+  \label{eq:pressione_microscopica}
+\end{equation}
+Questa equazione fondamentale collega direttamente le due grandezze \textbf{macroscopiche} misurabili in laboratorio ($p$ e $V$) alle due grandezze \textbf{microscopiche} delle particelle che compongono il gas ($m$ e $\langle v_N \rangle$).
+
+\begin{leggefisica}[Significato Microscopico della Temperatura e Costante di Boltzmann (Tavola 19)]
+Confrontando l'equazione microscopica della pressione \eqref{eq:pressione_microscopica} con l'equazione di stato macroscopica del gas perfetto ($p V = n R T$) e ricordando che il numero totale di particelle \`e $N = n \cdot N_A$ (con $N_A \approx 6{,}022 \times 10^{23}\,\text{mol}^{-1}$, numero di Avogadro):
+\[
+  p V = \frac{N m}{3}\,\langle v \rangle^2 = n R T \implies \frac{m \, \cancel{n} \, N_A}{3}\,\langle v \rangle^2 = \cancel{n} \, R T
+\]
+Semplificando il numero di moli $n$ e isolando l'energia cinetica media traslazionale $K_m = \frac{1}{2} m \langle v \rangle^2$:
+\begin{equation}
+  \frac{1}{2}\, m \, \langle v \rangle^2 = \frac{3}{2} \left(\frac{R}{N_A}\right) T \implies \mathbf{K_m = \frac{3}{2}\, k_B \, T}
+  \label{eq:energia_cinetica_media_boltzmann}
+\end{equation}
+dove si definisce la \textbf{Costante di Boltzmann} $k_B$ come il rapporto tra la costante universale dei gas $R$ e il numero di Avogadro $N_A$:
+\begin{equation}
+  \mathbf{k_B = \frac{R}{N_A} \approx 1{,}38 \times 10^{-23}\,\frac{\text{J}}{\text{K}}}
+  \label{eq:costante_boltzmann}
+\end{equation}
+\end{leggefisica}
+
+\begin{commento}[Interpretazione Fisica dell'Equazione $K_m = \frac{3}{2} k_B T$]
+La relazione $K_m = \frac{3}{2} k_B T$ rivela il significato fisico profondo della \textbf{temperatura assoluta}: \emph{la temperatura di un gas ideale \`e una misura diretta dell'energia cinetica media traslazionale delle sue molecole}. Essa non dipende n\'e dalla massa $m$ delle singole particelle n\'e dalla natura chimica del gas: alla stessa temperatura $T$, molecole leggere (come l'idrogeno o l'elio) e molecole pesanti (come l'anidride carbonica) possiedono esattamente la medesima energia cinetica media traslazionale $K_m$.
+\end{commento}
+
+\begin{definizione}[Forma Microscopica dell'Equazione di Stato del Gas Perfetto (Tavola 19)]
+Moltiplicando e dividendo il prodotto $n R$ per il numero di Avogadro $N_A$, e utilizzando $N = n N_A$ e $k_B = \frac{R}{N_A}$:
+\[
+  n R = \left(n \cdot N_A\right) \cdot \left(\frac{R}{N_A}\right) = N \cdot k_B
+\]
+Sostituendo nell'equazione $p V = n R T$, si ottiene la \textbf{forma microscopica dell'Equazione di Stato dei Gas Perfetti (ESGP)}, espressa in funzione del numero effettivo di particelle $N$:
+\begin{equation}
+  \mathbf{p \cdot V = N \cdot k_B \cdot T}
+  \label{eq:esgp_microscopica}
+\end{equation}
+\end{definizione}
+
+\section{Le Velocit\`a Molecolari e la Velocit\`a Quadratica Media (Tavola 19)}
+
+Uguagliando le due espressioni dell'energia cinetica media traslazionale di una molecola di massa $m$:
+\[
+  \frac{1}{2}\, m \, v_{\text{qm}}^2 = \frac{3}{2}\, k_B \, T
+\]
+semplificando il fattore $\frac{1}{2}$ ad entrambi i membri, dividendo per $m$ ed estraendo la radice quadrata, si ottiene la formula esplicita della \textbf{velocit\`a quadratica media} $v_{\text{qm}}$ (indicata anche con $\langle v \rangle$ negli appunti):
+
+\begin{leggefisica}[Velocit\`a Quadratica Media delle Molecole di un Gas Ideale (Tavola 19)]
+\begin{equation}
+  \mathbf{v_{\text{qm}} = \sqrt{\frac{3 \, k_B \, T}{m}}}
+  \label{eq:velocita_quadratica_media}
+\end{equation}
+dove:
+\begin{itemize}
+  \item $k_B = 1{,}38 \times 10^{-23}\,\text{J/K}$ \`e la costante di Boltzmann;
+  \item $T$ \`e la temperatura assoluta del gas espressa in Kelvin ($\text{K}$);
+  \item $m$ \`e la \textbf{massa di una singola molecola} espressa in chilogrammi ($\text{kg}$).
+\end{itemize}
+\end{leggefisica}
+
+\begin{avviso}[Dipendenza dalla Temperatura e dalla Massa Molecolare]
+Dall'equazione \eqref{eq:velocita_quadratica_media} emergono due conseguenze fisiche essenziali:
+\begin{itemize}
+  \item Per quadruplicare la velocit\`a quadratica media $v_{\text{qm}}$ occorre quadruplicare la temperatura assoluta $T$? \textbf{No}: poich\'e $v_{\text{qm}} \propto \sqrt{T}$, quadruplicando $T$ la velocit\`a quadratica media \textbf{raddoppia}.
+  \item A parit\`a di temperatura $T$, molecole con massa $m$ minore si muovono in media pi\`u velocemente ($v_{\text{qm}} \propto \frac{1}{\sqrt{m}}$). Per questo motivo gas leggerissimi come l'idrogeno ($\text{H}_2$) e l'elio ($\text{He}$) raggiungono velocit\`a medie talmente elevate da poter sfuggire all'attrazione gravitazionale terrestre.
+\end{itemize}
+\end{avviso}
+
+\section{La Distribuzione di Maxwell delle Velocit\`a Molecolari (Tavola 20)}
+
+In un gas all'equilibrio termico, le molecole non si muovono tutte con la stessa velocit\`a $v_{\text{qm}}$: a causa dei continui urti elastici casuali, i moduli delle velocit\`a si distribuiscono secondo la celebre \textbf{distribuzione di Maxwell--Boltzmann}. Per rappresentarla graficamente si riporta in ascissa il modulo della velocit\`a $v$ e in ordinata il rapporto $\dfrac{\Delta N}{\Delta v}$, ossia il numero di molecole per unit\`a di intervallo di velocit\`a.
+
+\begin{definizione}[Propriet\`a della Curva di Distribuzione di Maxwell (Tavola 20)]
+Analizzando l'andamento della curva $\dfrac{\Delta N}{\Delta v}$ in funzione di $v$ per tre temperature assolute crescenti $T_0 < T_1 < T_2$ (Figura \ref{fig:distribuzione_maxwell_4f}), si osservano quattro propriet\`a fondamentali:
+\begin{enumerate}[leftmargin=2em]
+  \item \textbf{Forma asimmetrica:} la curva parte dall'origine ($v = 0 \implies \frac{\Delta N}{\Delta v} = 0$, nessuna molecola resta ferma), cresce rapidamente fino a un massimo assoluto e poi decresce pi\`u lentamente formando una \textbf{coda verso le alte velocit\`a}.
+  \item \textbf{Effetto dell'aumento di temperatura ($T_0 < T_1 < T_2$):} riscaldando il gas, il picco della curva \textbf{si abbassa e si sposta verso destra} (verso velocit\`a maggiori), mentre la campana \textbf{si allarga}, indicando che una frazione crescente di molecole raggiunge velocit\`a elevate.
+  \item \textbf{Conservazione dell'area totale sottesa:} l'area compresa tra ciascuna curva e l'asse orizzontale rappresenta il numero totale $N$ di molecole contenute nel recipiente. Poich\'e riscaldando un contenitore chiuso $N$ rimane costante, \textbf{tutte e tre le curve sottendono esattamente la stessa area}: all'allargarsi della distribuzione deve necessariamente corrispondere l'abbassamento del picco.
+  \item \textbf{Velocit\`a pi\`u probabile $v_p$ e confronto con $v_{\text{qm}}$:} l'ascissa del massimo della curva \`e la \textbf{velocit\`a pi\`u probabile} $v_p$ (il valore attorno al quale si concentra il maggior numero di molecole), data da:
+  \begin{equation}
+    \mathbf{v_p = \sqrt{\frac{2 \, k_B \, T}{m}}}
+  \end{equation}
+  Confrontandola con la velocit\`a quadratica media $v_{\text{qm}} = \sqrt{\frac{3 \, k_B \, T}{m}}$, si osserva che a causa della coda asimmetrica verso destra (dove le velocit\`a elevate pesano maggiormente nella media dei quadrati) risulta sempre:
+  \begin{equation}
+    \mathbf{v_p < v_{\text{qm}}}, \qquad \text{con } \frac{v_{\text{qm}}}{v_p} = \sqrt{\frac{3}{2}} \approx 1{,}22
+  \end{equation}
+\end{enumerate}
+\end{definizione}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+  \begin{axis}[
+    width=13.2cm,
+    height=7.6cm,
+    axis lines=left,
+    axis line style={-{Latex[length=3mm]}, line width=1.1pt, textDark},
+    xlabel={velocit\`a $v$},
+    ylabel={$\dfrac{\Delta N}{\Delta v}$},
+    xlabel style={at={(ticklabel* cs:1.01)}, anchor=west, font=\small\bfseries, textDark},
+    ylabel style={at={(ticklabel* cs:1.02)}, anchor=south, rotate=-90, font=\small\bfseries, textDark},
+    xmin=0, xmax=10.2,
+    ymin=0, ymax=6.0,
+    xtick=\empty,
+    ytick=\empty,
+    grid=none,
+    clip=false,
+    axis background/.style={fill=white}
+  ]
+    % Griglia leggera di riferimento
+    \draw[step=1, gray!12, very thin] (axis cs:0,0) grid (axis cs:10,5.8);
+
+    % Curva T0 (blu, vp = 1.6) — funzione analitica esatta di Maxwell-Boltzmann
+    \addplot[domain=0:10, samples=160, line width=1.6pt, primaryBlue]
+      {10 * (4/sqrt(pi)) * (x^2 / (1.6^3)) * exp(-(x/1.6)^2)};
+    \node[above, font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.92, text opacity=1, inner sep=1.5pt]
+      at (axis cs:1.6, 5.28) {$T_0$};
+
+    % Curva T1 (scura, vp = 3.0) — funzione analitica esatta di Maxwell-Boltzmann
+    \addplot[domain=0:10, samples=160, line width=1.7pt, textDark]
+      {10 * (4/sqrt(pi)) * (x^2 / (3.0^3)) * exp(-(x/3.0)^2)};
+    \node[above, font=\small\bfseries, textDark, fill=white, fill opacity=0.92, text opacity=1, inner sep=1.5pt]
+      at (axis cs:3.0, 2.86) {$T_1$};
+
+    % Curva T2 (rossa, vp = 4.6) — funzione analitica esatta di Maxwell-Boltzmann
+    \addplot[domain=0:10, samples=160, line width=1.6pt, accentRed]
+      {10 * (4/sqrt(pi)) * (x^2 / (4.6^3)) * exp(-(x/4.6)^2)};
+    \node[above, font=\small\bfseries, accentRed, fill=white, fill opacity=0.92, text opacity=1, inner sep=1.5pt]
+      at (axis cs:4.6, 1.90) {$T_2$};
+
+    % Relazione d'ordine T0 < T1 < T2
+    \node[font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.95, text opacity=1, inner sep=3.5pt, draw=primaryBlue, rounded corners=2pt]
+      at (axis cs:8.2, 4.9) {$T_0 < T_1 < T_2$};
+
+    % Linee tratteggiate verticali su T1: v_p = 3.0 e v_qm = sqrt(1.5)*3.0 = 3.6742
+    \draw[dashed, line width=1.1pt, textDark] (axis cs:3.0, 0) -- (axis cs:3.0, 2.767);
+    \fill[textDark] (axis cs:3.0, 2.767) circle (2.2pt);
+    \node[below, font=\small\bfseries, textDark, fill=white, fill opacity=0.92, text opacity=1, inner sep=1.2pt]
+      at (axis cs:2.85, -0.12) {$v_p$};
+
+    \draw[dashed, line width=1.1pt, accentRed] (axis cs:3.6742, 0) -- (axis cs:3.6742, 2.5178);
+    \fill[accentRed] (axis cs:3.6742, 2.5178) circle (2.2pt);
+    \node[below, font=\small\bfseries, accentRed, fill=white, fill opacity=0.92, text opacity=1, inner sep=1.2pt]
+      at (axis cs:3.95, -0.12) {$v_{\text{qm}}$};
+
+    % Annotazione esplicativa di confronto v_p < v_qm
+    \node[font=\footnotesize, textDark, align=left, fill=white, fill opacity=0.95, text opacity=1, inner sep=3.5pt, draw=slateBorder, rounded corners=2pt]
+      at (axis cs:7.6, 3.6) {Per $T_1$: $v_p = \sqrt{\dfrac{2k_B T_1}{m}} < v_{\text{qm}} = \sqrt{\dfrac{3k_B T_1}{m}}$\\[3pt] Area sottesa uguale per tutte le curve ($\propto N$)};
+  \end{axis}
+\end{tikzpicture}
+\caption{Distribuzione di Maxwell--Boltzmann delle velocit\`a molecolari $\frac{\Delta N}{\Delta v}$ in funzione di $v$ per tre temperature crescenti $T_0 < T_1 < T_2$ (Tavola 20 del quaderno), tracciata con la legge analitica esatta $f(v) \propto v^2 e^{-a v^2}$. Al crescere della temperatura il picco si abbassa e si sposta verso destra conservando l'area sottesa; sulla curva $T_1$ sono evidenziate la velocit\`a pi\`u probabile $v_p$ e la velocit\`a quadratica media $v_{\text{qm}} > v_p$.}
+\label{fig:distribuzione_maxwell_4f}
+\end{figure}
 
 \end{document}
