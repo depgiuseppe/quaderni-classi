@@ -1383,4 +1383,250 @@ Vogliamo determinare la superficie $S$ di un pavimento rettangolare.
 \label{tab:confronto_diretta_indiretta}
 \end{table}
 
+% ==============================================================================
+\chapter{Errore Relativo, Errore Percentuale, Cifre Significative e Misure Ripetute (Tavole 16--18)}
+% ==============================================================================
+
+\section{L'Errore Relativo e il Confronto tra Misure Diverse (Tavola 16)}
+
+L'incertezza assoluta $\Delta x$ esprime l'ampiezza dell'intervallo di indeterminatezza nella stessa unit\`a di misura della grandezza, ma da sola non basta per stabilire quanto una misura sia precisa, n\'e consente di confrontare misure effettuate su grandezze o con strumenti differenti. A tale scopo si introduce l'\textbf{errore relativo}.
+
+\begin{definizione}[Errore Relativo $\varepsilon_r$ (Tavola 16)]
+L'\textbf{errore relativo} $\varepsilon_r$, che quantifica il \textbf{grado di precisione} di una misura e consente di confrontare misure ottenute anche con strumenti diversi, \`e definito come il rapporto fra l'incertezza assoluta $\Delta x$ e il valore della grandezza $x_M$:
+\begin{equation}
+    \mathbf{\boxed{\varepsilon_r = \frac{\Delta x}{x_M}}}
+\end{equation}
+Poich\'e numeratore e denominatore hanno la medesima unit\`a di misura, questa si semplifica nel rapporto: l'errore relativo \`e pertanto una \textbf{grandezza adimensionale} (un numero puro, privo di unit\`a di misura).
+\end{definizione}
+
+\begin{avviso}[Criterio di Precisione]
+\textbf{Ad errore relativo minore corrisponde una misura pi\`u precisa.} Confrontare la precisione di due misure significa quindi confrontare i rispettivi errori relativi $\varepsilon_r$ (e non gli errori assoluti $\Delta x$).
+\end{avviso}
+
+\begin{metodo}[Esempio Svolto: Confronto tra Lunghezza di una Penna e Temperatura Corporea (Tavola 16)]
+\textbf{Quesito:} Quale delle seguenti misure \`e pi\`u precisa?
+\begin{itemize}[leftmargin=2em]
+    \item Lunghezza di una penna: $L = 16{,}7\,\mathrm{cm} \pm 0{,}1\,\mathrm{cm}$ (dove $x_M = 16{,}7\,\mathrm{cm}$ e $\Delta x = 0{,}1\,\mathrm{cm}$);
+    \item Temperatura corporea di una persona: $T = 37\,^\circ\mathrm{C} \pm 1\,^\circ\mathrm{C}$ (dove $x_M = 37\,^\circ\mathrm{C}$ e $\Delta x = 1\,^\circ\mathrm{C}$).
+\end{itemize}
+\textbf{Svolgimento:} Calcoliamo l'errore relativo di entrambe le misure, evidenziando la semplificazione delle unit\`a di misura:
+\[
+    \varepsilon_r(L) = \frac{\Delta L}{L_M} = \frac{0{,}1\,\mathrm{cm}}{16{,}7\,\mathrm{cm}} \approx \mathbf{0{,}006},
+    \qquad
+    \varepsilon_r(T) = \frac{\Delta T}{T_M} = \frac{1\,^\circ\mathrm{C}}{37\,^\circ\mathrm{C}} \approx \mathbf{0{,}027}
+\]
+\textbf{Conclusione:} Poich\'e $0{,}006 < 0{,}027$, risulta $\varepsilon_r(L) < \varepsilon_r(T)$: \textbf{la misura della lunghezza della penna \`e pi\`u precisa} rispetto alla misura della temperatura corporea.
+\end{metodo}
+
+\section{L'Errore Percentuale (Tavola 17)}
+
+Per rendere ancora pi\`u immediata la lettura del grado di precisione di una misura, si esprime l'errore relativo in forma percentuale.
+
+\begin{definizione}[Errore Percentuale $\varepsilon_{\%}$ (Tavola 17)]
+L'\textbf{errore percentuale} $\varepsilon_{\%}$ si ottiene moltiplicando l'errore relativo $\varepsilon_r$ per $100$ e aggiungendo il simbolo di percentuale $\%$:
+\begin{equation}
+    \mathbf{\boxed{\varepsilon_{\%} = (\varepsilon_r \cdot 100)\%}}
+\end{equation}
+\end{definizione}
+
+\begin{metodo}[Applicazione agli Esempi della Tavola 16 (Tavola 17)]
+Applicando la formula ai due casi precedenti si ottiene:
+\begin{itemize}[leftmargin=2em]
+    \item \textbf{Lunghezza della penna:}
+    \[
+        \varepsilon_{\%}(L) = (0{,}006 \cdot 100)\% = \mathbf{0{,}6\%}
+    \]
+    \item \textbf{Temperatura corporea:}
+    \[
+        \varepsilon_{\%}(T) = (0{,}027 \cdot 100)\% = \mathbf{2{,}7\%}
+    \]
+\end{itemize}
+La lettura percentuale conferma immediatamente che la misura della lunghezza della penna ($0{,}6\%$) \`e notevolmente pi\`u precisa di quella della temperatura corporea ($2{,}7\%$).
+\end{metodo}
+
+\section{Le Cifre Significative e le Regole per le Operazioni (Tavola 17)}
+
+Ogni misura sperimentale contiene un numero limitato di cifre dotate di effettivo significato fisico, determinato dalla sensibilit\`a dello strumento utilizzato.
+
+\begin{definizione}[Cifre Significative (Tavola 17)]
+Le \textbf{cifre significative} del valore di una grandezza sono \textbf{tutte le cifre certe fino alla prima cifra incerta compresa}.
+\end{definizione}
+
+Consideriamo ad esempio la misura di lunghezza $L = 12{,}5\,\mathrm{cm} \pm 0{,}1\,\mathrm{cm}$: l'intervallo di incertezza \`e $[12{,}4;\; 12{,}6]\,\mathrm{cm}$. Le cifre $1$ e $2$ non cambiano all'interno dell'intervallo e sono quindi \textbf{cifre certe}, mentre la cifra $5$ (dei decimi di centimetro) \`e la \textbf{prima cifra incerta} (pu\`o oscillare tra $4$ e $6$). La misura $12{,}5\,\mathrm{cm}$ possiede pertanto \textbf{3 cifre significative}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.05, >=stealth]
+    % Barra rappresentante la misura L = 12,5 cm +/- 0,1 cm
+    \fill[primaryBlue!6!white, draw=primaryBlue!90!black, line width=1.2pt, rounded corners=1.5pt]
+        (0, 0.9) rectangle (8.4, 1.45);
+    % Zona di incertezza tra 12,4 e 12,6
+    \fill[accentRed!18!white, draw=accentRed!85!black, line width=1.1pt]
+        (7.7, 0.9) rectangle (9.1, 1.45);
+    % Tacca centrale 12,5
+    \draw[line width=1.6pt, primaryBlue] (8.4, 0.75) -- (8.4, 1.6);
+    % Tacche 12,4 e 12,6
+    \draw[line width=1.1pt, accentRed] (7.7, 0.78) -- (7.7, 1.56);
+    \draw[line width=1.1pt, accentRed] (9.1, 0.78) -- (9.1, 1.56);
+
+    % Etichette sull'asta
+    \node[font=\small\bfseries, color=primaryBlue!90!black, fill=white, fill opacity=0.9, text opacity=1, inner sep=2pt]
+        at (3.85, 1.18) {$L = 12{,}5\,\mathrm{cm}$};
+    \node[font=\footnotesize\bfseries, color=accentRed!90!black, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt]
+        at (7.55, 0.42) {$12{,}4$};
+    \node[font=\footnotesize\bfseries, color=primaryBlue!90!black, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt]
+        at (8.4, 0.42) {$12{,}5$};
+    \node[font=\footnotesize\bfseries, color=accentRed!90!black, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt]
+        at (9.25, 0.42) {$12{,}6$};
+
+    % Quota intervallo +/- 0,1 cm
+    \draw[<->, line width=1.1pt, accentRed] (7.7, 1.85) -- (9.1, 1.85);
+    \node[font=\footnotesize\bfseries, color=accentRed!90!black, fill=white, fill opacity=0.9, text opacity=1, inner sep=2pt]
+        at (8.4, 2.22) {Incertezza $\pm 0{,}1\,\mathrm{cm}$ (cifra incerta: $5$)};
+
+    % Scomposizione cifre certe / incerta sotto lo schema
+    \draw[line width=1pt, slateBorder, fill=slateBg, rounded corners=4pt]
+        (0.0, -1.25) rectangle (9.8, -0.15);
+    \node[font=\large\bfseries, color=textDark] at (2.2, -0.78)
+        {$L = \textcolor{primaryBlue}{\underline{12}}{,}\textcolor{accentRed}{\underline{5}}\,\mathrm{cm}$};
+    \node[font=\footnotesize\bfseries, color=primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt]
+        at (5.35, -0.50) {Cifre certe: $1,\; 2$};
+    \node[font=\footnotesize\bfseries, color=accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt]
+        at (5.35, -0.98) {Prima cifra incerta: $5$};
+    \node[font=\small\bfseries, color=accentGreen!85!black, fill=white, fill opacity=0.9, text opacity=1, inner sep=2pt]
+        at (8.25, -0.74) {$\Longrightarrow\;\mathbf{3\text{ cifre significative}}$};
+\end{tikzpicture}
+\caption{Interpretazione geometrica delle cifre significative per la misura $L = 12{,}5\,\mathrm{cm} \pm 0{,}1\,\mathrm{cm}$ (Tavola 17): le cifre $1$ e $2$ sono certe, mentre il $5$ \`e la prima cifra incerta compresa nell'intervallo $[12{,}4;\; 12{,}6]\,\mathrm{cm}$.}
+\label{fig:cifre_significative_tav17}
+\end{figure}
+
+Quando si eseguono operazioni algebriche tra misure sperimentali, il risultato non pu\`o ostentare una precisione superiore a quella consentita dai dati di partenza. Valgono due regole distinte per addizioni/sottrazioni e per prodotti/quozienti.
+
+\begin{leggefisica}[Regole per il Risultato delle Operazioni tra Misure (Tavola 17)]
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Somma e Sottrazione:} Nel risultato di una somma o di una differenza si conservano soltanto le cifre ottenute sommando o sottraendo cifre significative; equivalentemente, il risultato si scrive con un \textbf{numero di cifre decimali pari al termine che ne ha di meno}.
+    \item \textbf{Prodotto e Quoziente:} Il risultato di un prodotto o di un quoziente viene riportato scrivendolo con un \textbf{numero di cifre significative pari a quello della misura che ne ha di meno}.
+\end{enumerate}
+\end{leggefisica}
+
+\begin{metodo}[Esempi Svolti sulle Operazioni con le Cifre Significative (Tavola 17)]
+\begin{itemize}[leftmargin=2em]
+    \item \textbf{Esempio 1 — Somma:} Calcoliamo $34{,}2 + 5{,}64$.
+    \begin{itemize}
+        \item $34{,}2$ ha \textbf{1 cifra decimale} (3 c.s.);
+        \item $5{,}64$ ha \textbf{2 cifre decimali} (3 c.s.).
+    \end{itemize}
+    Eseguendo il calcolo in colonna si ottiene $34{,}2 + 5{,}64 = 39{,}84$. Poich\'e il termine con meno cifre decimali ne ha una sola (i decimi), la cifra dei centesimi ($4$) non deriva dalla somma di due cifre significative e va scartata arrotondando ai decimi:
+    \[
+        34{,}2 + 5{,}64 = 39{,}84 \;\approx\; \mathbf{39{,}8} \quad (\text{1 cifra decimale})
+    \]
+
+    \item \textbf{Esempio 2 — Prodotto:} Calcoliamo $22{,}3 \times 7{,}4$.
+    \begin{itemize}
+        \item $22{,}3$ ha \textbf{3 cifre significative};
+        \item $7{,}4$ ha \textbf{2 cifre significative}.
+    \end{itemize}
+    Il calcolo aritmetico fornisce $22{,}3 \times 7{,}4 = 165{,}02$. Il risultato finale deve essere espresso con \textbf{2 cifre significative} (pari al fattore $7{,}4$); arrotondando $165{,}02$ a due cifre significative si passa a $170$, che in notazione scientifica si scrive univocamente come:
+    \[
+        22{,}3 \times 7{,}4 = 165{,}02 \;\approx\; \mathbf{1{,}7 \cdot 10^2} \quad (\text{2 cifre significative})
+    \]
+\end{itemize}
+\end{metodo}
+
+\section{Misure Ripetute, Valor Medio e Semidispersione (Tavola 18)}
+
+Quando si misura una grandezza soggetta a fluttuazioni casuali (come i tempi di reazione nell'uso di un cronometro manuale), ripetere la misura pi\`u volte fornisce valori leggermente diversi tra loro. In questo caso la migliore stima della grandezza \`e il \textbf{valor medio} e l'incertezza associata si valuta tramite la \textbf{semidispersione}.
+
+\begin{definizione}[Valor Medio e Semidispersione / Errore Massimo (Tavola 18)]
+Data una serie di $N$ misure ripetute $x_1, x_2, \dots, x_N$ della stessa grandezza fisica:
+\begin{enumerate}[leftmargin=2em]
+    \item Il \textbf{valor medio} $x_M$ \`e la media aritmetica dei valori rilevati:
+    \begin{equation}
+        \mathbf{\boxed{x_M = \frac{x_1 + x_2 + \dots + x_N}{N}}}
+    \end{equation}
+    \item La \textbf{semidispersione} (o \textbf{errore massimo}) $\Delta x$ \`e data dalla differenza, divisa per due, fra il valore massimo $x_{\max}$ e il valore minimo $x_{\min}$ della serie di misure:
+    \begin{equation}
+        \mathbf{\boxed{\Delta x = \frac{x_{\max} - x_{\min}}{2}}}
+    \end{equation}
+\end{enumerate}
+\end{definizione}
+
+\begin{avviso}[Regola di Arrotondamento degli Errori (Tavola 18)]
+\textbf{Gli errori ($\Delta x$) si arrotondano sempre per eccesso} (di norma a una sola cifra significativa). Una volta fissata la posizione decimale di $\Delta x$, il valor medio $x_M$ si arrotonda alla medesima posizione decimale.
+\end{avviso}
+
+\begin{problema}[Tempo di Caduta di una Penna dal Banco ($h = 1\,\mathrm{m}$) (Tavola 18)]
+\textbf{Esperimento:} Si misura cinque volte con un cronometro digitale (sensibilit\`a $\pm 0{,}01\,\mathrm{s}$) il tempo impiegato da una penna a cadere da un banco alto $h = 1\,\mathrm{m}$:
+\[
+    t_1 = 0{,}39\,\mathrm{s}, \quad
+    t_2 = 0{,}38\,\mathrm{s}, \quad
+    t_3 = 0{,}35\,\mathrm{s}, \quad
+    t_4 = 0{,}34\,\mathrm{s}, \quad
+    t_5 = 0{,}38\,\mathrm{s}
+\]
+(ciascuna lettura con sensibilit\`a $\pm 0{,}01\,\mathrm{s}$). Determinare il valor medio, l'errore massimo e la scrittura formale finale della misura.
+
+\textbf{Risoluzione passo-passo:}
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Calcolo del valor medio $T_M$:}
+    \begin{align*}
+        T_M &= \frac{t_1 + t_2 + t_3 + t_4 + t_5}{5}
+             = \frac{(0{,}39 + 0{,}38 + 0{,}35 + 0{,}34 + 0{,}38)\,\mathrm{s}}{5} \\
+            &= \frac{1{,}84\,\mathrm{s}}{5}
+             = 0{,}368\,\mathrm{s} \approx \mathbf{0{,}37\,\mathrm{s}}
+    \end{align*}
+    \item \textbf{Individuazione degli estremi e calcolo della semidispersione $\Delta x$:}
+    I valori estremi della serie sono $x_{\max} = 0{,}39\,\mathrm{s}$ e $x_{\min} = 0{,}34\,\mathrm{s}$ (dispersione totale $x_{\max} - x_{\min} = 0{,}05\,\mathrm{s}$). Pertanto:
+    \[
+        \Delta x = \frac{x_{\max} - x_{\min}}{2}
+                 = \frac{0{,}39\,\mathrm{s} - 0{,}34\,\mathrm{s}}{2}
+                 = \frac{0{,}05\,\mathrm{s}}{2}
+                 = 0{,}025\,\mathrm{s}
+    \]
+    Applicando la regola di arrotondamento per eccesso dell'incertezza alla prima cifra significativa (i centesimi di secondo):
+    \[
+        \Delta x = 0{,}025\,\mathrm{s} \;\longrightarrow\; \mathbf{0{,}03\,\mathrm{s}}
+    \]
+    \item \textbf{Scrittura formale della misura finale:}
+    Poich\'e $\Delta x = 0{,}03\,\mathrm{s}$ \`e espresso ai centesimi, anche il valor medio $T_M = 0{,}368\,\mathrm{s}$ va arrotondato ai centesimi ($0{,}37\,\mathrm{s}$):
+    \[
+        \mathbf{\boxed{T = (0{,}37 \pm 0{,}03)\,\mathrm{s}}}
+    \]
+\end{enumerate}
+\end{problema}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.15, >=stealth]
+    % Asse dei tempi (da 0.32 a 0.41 s; mappiamo t -> (t - 0.32)*100)
+    \draw[->, line width=1.3pt, textDark] (-0.6, 0) -- (9.8, 0) node[right, font=\small\bfseries] {$t\;(\mathrm{s})$};
+
+    % Fascia arancione della dispersione tra 0.34 (x=2) e 0.39 (x=7)
+    \fill[accentAmber!22!white] (2.0, -0.14) rectangle (7.0, 0.14);
+
+    % Arco superiore ampiezza 0,05 s
+    \draw[line width=1.1pt, accentRed!80!black] (2.0, 0.14) to[bend left=22] (7.0, 0.14);
+    \node[font=\small\bfseries, color=accentRed!85!black, fill=white, fill opacity=0.9, text opacity=1, inner sep=2pt]
+        at (4.5, 1.38) {Ampiezza $x_{\max} - x_{\min} = 0{,}05\,\mathrm{s}$};
+
+    % Linea verticale del valor medio T_M = 0.368 s (x = 4.8)
+    \draw[line width=1.6pt, accentRed] (4.8, -0.95) -- (4.8, 1.05);
+    \node[font=\footnotesize\bfseries, color=accentRed!90!black, fill=white, fill opacity=0.9, text opacity=1, inner sep=2pt]
+        at (4.8, -1.22) {$T_M = 0{,}368\,\mathrm{s} \approx 0{,}37\,\mathrm{s}$};
+
+    % Punti sperimentali: 0.34 (x=2), 0.35 (x=3), 0.38 (x=6, doppio), 0.39 (x=7)
+    \foreach \xpos/\lbl in {2.0/{0{,}34}, 3.0/{0{,}35}, 6.0/{0{,}38}, 7.0/{0{,}39}} {
+        \draw[line width=1.4pt, primaryBlue] (\xpos, -0.18) -- (\xpos, 0.18);
+        \fill[primaryBlue] (\xpos, 0) circle (2.6pt);
+        \node[font=\small\bfseries, color=primaryBlue!90!black, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt]
+            at (\xpos, -0.52) {$\lbl$};
+    }
+    % Indicazione di misura ripetuta due volte su 0,38
+    \node[font=\footnotesize\bfseries, color=primaryBlue!80!black, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt]
+        at (6.0, 0.45) {$(\times 2)$};
+\end{tikzpicture}
+\caption{Distribuzione delle cinque misure ripetute del tempo di caduta della penna sulla retta dei tempi (Tavola 18): estremi $x_{\min} = 0{,}34\,\mathrm{s}$ e $x_{\max} = 0{,}39\,\mathrm{s}$, ampiezza $0{,}05\,\mathrm{s}$ e valor medio $T_M = 0{,}368\,\mathrm{s} \approx 0{,}37\,\mathrm{s}$.}
+\label{fig:misure_ripetute_tav18}
+\end{figure}
+
 \end{document}

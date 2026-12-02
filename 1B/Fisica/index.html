@@ -411,6 +411,7 @@
     <a href="#esercizi">9. Esercizi del Libro</a>
     <a href="#volume-analisi">10. Volume &amp; Analisi Dimensionale</a>
     <a href="#misura-sensibilita">11. La Misura &amp; Sensibilità</a>
+    <a href="#errore-relativo-cifre">12. Errore Relativo, Cifre &amp; Misure Ripetute</a>
   </nav>
 
   <div class="main-container">
@@ -1176,6 +1177,216 @@
           </tr>
         </tbody>
       </table>
+    </div>
+
+    <!-- ================================================================ -->
+    <!-- SEZIONE 12: ERRORE RELATIVO, PERCENTUALE, CIFRE E MISURE RIPETUTE -->
+    <!-- ================================================================ -->
+    <h2 id="errore-relativo-cifre">12. Errore Relativo, Cifre Significative e Misure Ripetute (Tavole 16–18)</h2>
+
+    <h3>12.1 L'Errore Relativo e il Confronto tra Precisioni (Tavola 16)</h3>
+    <div class="card">
+      <div class="card-title" style="color: var(--col-primary);">Definizione di Errore Relativo $\varepsilon_r$</div>
+      <p style="margin: 0 0 10px 0;">
+        L'<strong>errore relativo</strong> $\varepsilon_r$ serve per quantificare il <strong>grado di precisione</strong> di una misura e permette di confrontare anche misure effettuate con strumenti diversi (e su grandezze differenti). È definito come il rapporto fra l'incertezza assoluta $\Delta x$ e il valore della grandezza $x_M$:
+      </p>
+      <div class="formula-box" style="font-size: 1.2em; border-color: var(--col-primary);">
+        $$\mathbf{\varepsilon_r = \frac{\Delta x}{x_M}}$$
+      </div>
+      <p style="margin: 8px 0 0 0;">
+        Poiché $\Delta x$ e $x_M$ hanno la stessa unità di misura, questa si semplifica nel rapporto: l'errore relativo è una <strong>grandezza adimensionale</strong> (un numero puro).
+      </p>
+    </div>
+
+    <div class="card danger">
+      <div class="card-title" style="color: var(--col-red);">Criterio di Precisione</div>
+      <p style="margin: 0;">
+        <strong>Ad errore relativo minore corrisponde una misura più precisa.</strong> Per confrontare la precisione di due misure occorre confrontare i loro errori relativi $\varepsilon_r$, non gli errori assoluti $\Delta x$.
+      </p>
+    </div>
+
+    <div class="card success">
+      <div class="card-title" style="color: var(--col-green);">Esempio Svolto (Tavola 16): Quale misura è più precisa?</div>
+      <p style="margin: 0 0 10px 0;">
+        Confrontiamo la lunghezza di una penna e la temperatura corporea di una persona:
+      </p>
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:16px; margin:12px 0;">
+        <div style="background:#FFFFFF; border:1px solid #CBD5E1; border-radius:8px; padding:14px;">
+          <strong>Lunghezza di una penna:</strong><br>
+          $L = 16{,}7\,\text{cm} \pm 0{,}1\,\text{cm}$
+          $$\varepsilon_r(L) = \frac{\Delta L}{L_M} = \frac{0{,}1\,\cancel{\text{cm}}}{16{,}7\,\cancel{\text{cm}}} \approx \mathbf{0{,}006}$$
+        </div>
+        <div style="background:#FFFFFF; border:1px solid #CBD5E1; border-radius:8px; padding:14px;">
+          <strong>Temperatura corporea:</strong><br>
+          $T = 37\,^\circ\text{C} \pm 1\,^\circ\text{C}$
+          $$\varepsilon_r(T) = \frac{\Delta T}{T_M} = \frac{1\,\cancel{^\circ\text{C}}}{37\,\cancel{^\circ\text{C}}} \approx \mathbf{0{,}027}$$
+        </div>
+      </div>
+      <p style="margin: 8px 0 0 0;">
+        <strong>Conclusione:</strong> Poiché $0{,}006 < 0{,}027$, risulta $\varepsilon_r(L) < \varepsilon_r(T)$: la misura della <strong>lunghezza della penna è più precisa</strong>.
+      </p>
+    </div>
+
+    <h3>12.2 L'Errore Percentuale (Tavola 17)</h3>
+    <div class="card">
+      <div class="card-title" style="color: var(--col-primary);">Definizione ed Applicazione di $\varepsilon_{\%}$</div>
+      <p style="margin: 0 0 10px 0;">
+        L'<strong>errore percentuale</strong> $\varepsilon_{\%}$ si ottiene moltiplicando l'errore relativo $\varepsilon_r$ per $100$ e aggiungendo il simbolo di percentuale $\%$:
+      </p>
+      <div class="formula-box" style="font-size: 1.18em; border-color: var(--col-primary);">
+        $$\mathbf{\varepsilon_{\%} = (\varepsilon_r \cdot 100)\%}$$
+      </div>
+      <p style="margin: 8px 0 0 0;">
+        Applicando la formula ai due esempi precedenti:
+        $$\varepsilon_{\%}(L) = (0{,}006 \cdot 100)\% = \mathbf{0{,}6\%}, \qquad \varepsilon_{\%}(T) = (0{,}027 \cdot 100)\% = \mathbf{2{,}7\%}$$
+      </p>
+    </div>
+
+    <h3>12.3 Le Cifre Significative e le Regole per le Operazioni (Tavola 17)</h3>
+    <div class="card">
+      <div class="card-title" style="color: var(--col-primary);">Definizione di Cifre Significative</div>
+      <p style="margin: 0 0 10px 0;">
+        Le <strong>cifre significative</strong> del valore di una grandezza sono <strong>tutte le cifre certe fino alla prima cifra incerta compresa</strong>.
+      </p>
+      <p style="margin: 0;">
+        Ad esempio, nella misura $L = 12{,}5\,\text{cm} \pm 0{,}1\,\text{cm}$ l'intervallo di incertezza è $[12{,}4;\; 12{,}6]\,\text{cm}$: le cifre <strong>1</strong> e <strong>2</strong> sono <em>cifre certe</em>, mentre la cifra <strong>5</strong> è la <em>prima cifra incerta</em>. La misura possiede quindi <strong>3 cifre significative</strong>.
+      </p>
+    </div>
+
+    <!-- Schema SVG Cifre Significative (Tavola 17) -->
+    <div class="figure-panel" style="background: #FFFFFF;">
+      <svg viewBox="0 0 680 215" style="width:100%; max-width:650px; height:auto;">
+        <!-- Barra lunghezza L = 12,5 cm -->
+        <rect x="40" y="62" width="460" height="36" rx="4" fill="#EFF6FF" stroke="#184C78" stroke-width="2" />
+        <!-- Fascia di incertezza [12,4 ; 12,6] -->
+        <rect x="460" y="62" width="80" height="36" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.8" />
+        <!-- Tacche 12,4 / 12,5 / 12,6 -->
+        <line x1="460" y1="54" x2="460" y2="106" stroke="#DC2626" stroke-width="2" />
+        <line x1="500" y1="50" x2="500" y2="110" stroke="#184C78" stroke-width="2.6" />
+        <line x1="540" y1="54" x2="540" y2="106" stroke="#DC2626" stroke-width="2" />
+
+        <text x="250" y="85" font-size="16" font-weight="bold" fill="#184C78" text-anchor="middle">L = 12,5 cm</text>
+        <text x="454" y="124" font-size="13" font-weight="bold" fill="#DC2626" text-anchor="middle">12,4</text>
+        <text x="500" y="124" font-size="13" font-weight="bold" fill="#184C78" text-anchor="middle">12,5</text>
+        <text x="546" y="124" font-size="13" font-weight="bold" fill="#DC2626" text-anchor="middle">12,6</text>
+
+        <!-- Quota intervallo +/- 0,1 cm -->
+        <line x1="460" y1="38" x2="540" y2="38" stroke="#DC2626" stroke-width="2" />
+        <polygon points="460,38 468,34 468,42" fill="#DC2626" />
+        <polygon points="540,38 532,34 532,42" fill="#DC2626" />
+        <rect x="375" y="8" width="250" height="24" rx="4" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1" />
+        <text x="500" y="24" font-size="12.5" font-weight="bold" fill="#B91C1C" text-anchor="middle">Incertezza ± 0,1 cm (cifra incerta: 5)</text>
+
+        <!-- Pannello riepilogo cifre certe e incerta -->
+        <rect x="40" y="142" width="600" height="60" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+        <text x="145" y="178" font-size="20" font-weight="bold" fill="#0F172A" text-anchor="middle">
+          L = <tspan fill="#184C78" text-decoration="underline">12</tspan>,<tspan fill="#DC2626" text-decoration="underline">5</tspan> cm
+        </text>
+        <text x="350" y="164" font-size="13.5" font-weight="bold" fill="#184C78" text-anchor="middle">Cifre certe: 1, 2</text>
+        <text x="350" y="188" font-size="13.5" font-weight="bold" fill="#DC2626" text-anchor="middle">Prima cifra incerta: 5</text>
+        <rect x="462" y="156" width="164" height="32" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2" />
+        <text x="544" y="177" font-size="13.5" font-weight="bold" fill="#166534" text-anchor="middle">3 cifre significative</text>
+      </svg>
+      <div class="figure-caption">Figura 6 (Tavola 17): Schema grafico delle cifre significative per la misura $L = 12{,}5\,\text{cm} \pm 0{,}1\,\text{cm}$ con intervallo $[12{,}4;\; 12{,}6]\,\text{cm}$.</div>
+    </div>
+
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap:18px; margin:20px 0;">
+      <div class="card comment" style="margin:0;">
+        <div class="card-title" style="color: var(--col-amber);">Somma e Sottrazione</div>
+        <p style="margin:0;">
+          Si conservano soltanto le cifre ottenute sommando o sottraendo cifre significative, cioè un <strong>numero di cifre decimali pari al termine che ne ha di meno</strong>.<br><br>
+          <em>Esempio (Tavola 17):</em>
+          $$34{,}2 + 5{,}64 = 39{,}84 \approx \mathbf{39{,}8}$$
+          ($34{,}2$ ha $1$ cifra decimale, quindi il risultato si arrotonda ai decimi).
+        </p>
+      </div>
+      <div class="card success" style="margin:0;">
+        <div class="card-title" style="color: var(--col-green);">Prodotto e Quoziente</div>
+        <p style="margin:0;">
+          Il risultato viene riportato con un <strong>numero di cifre significative pari a quello della misura che ne ha di meno</strong>.<br><br>
+          <em>Esempio (Tavola 17):</em>
+          $$22{,}3\text{ (3 c.s.)} \times 7{,}4\text{ (2 c.s.)} = 165{,}02 \approx \mathbf{1{,}7 \cdot 10^2}$$
+          (espresso in notazione scientifica con $2$ cifre significative).
+        </p>
+      </div>
+    </div>
+
+    <h3>12.4 Misure Ripetute, Valor Medio e Semidispersione (Tavola 18)</h3>
+    <div class="card">
+      <div class="card-title" style="color: var(--col-primary);">Valor Medio $x_M$ e Semidispersione (Errore Massimo) $\Delta x$</div>
+      <p style="margin: 0 0 10px 0;">
+        Ripetendo $N$ volte la stessa misura sperimentale ($x_1, x_2, \dots, x_N$), il valore più attendibile è il <strong>valor medio</strong> e l'incertezza associata si calcola tramite la <strong>semidispersione</strong> (o <strong>errore massimo</strong>):
+      </p>
+      <div class="formula-box" style="font-size: 1.15em; border-color: var(--col-primary);">
+        $$\mathbf{x_M = \frac{x_1 + x_2 + \dots + x_N}{N}}, \qquad \mathbf{\Delta x = \frac{x_{\max} - x_{\min}}{2}}$$
+      </div>
+      <p style="margin: 8px 0 0 0;">
+        <strong>Regola fondamentale (Tavola 18):</strong> gli errori $\Delta x$ si arrotondano <strong>sempre per eccesso</strong> (alla prima cifra significativa); il valor medio $x_M$ viene quindi arrotondato alla stessa posizione decimale di $\Delta x$.
+      </p>
+    </div>
+
+    <div class="card success">
+      <div class="card-title" style="color: var(--col-green);">Esperimento Svolto (Tavola 18): Caduta di una Penna dal Banco ($h = 1\,\text{m}$)</div>
+      <p style="margin: 0 0 8px 0;">
+        Si eseguono $5$ misurazioni del tempo di caduta con cronometro digitale (sensibilità $\pm 0{,}01\,\text{s}$):
+        $$t_1 = 0{,}39\,\text{s}, \quad t_2 = 0{,}38\,\text{s}, \quad t_3 = 0{,}35\,\text{s}, \quad t_4 = 0{,}34\,\text{s}, \quad t_5 = 0{,}38\,\text{s}$$
+      </p>
+      <ol style="margin: 8px 0 0 0;">
+        <li><strong>Valor medio:</strong>
+          $$T_M = \frac{0{,}39 + 0{,}38 + 0{,}35 + 0{,}34 + 0{,}38}{5}\,\text{s} = \frac{1{,}84\,\text{s}}{5} = 0{,}368\,\text{s} \approx \mathbf{0{,}37\,\text{s}}$$
+        </li>
+        <li><strong>Semidispersione (errore massimo):</strong> con $x_{\max} = 0{,}39\,\text{s}$ e $x_{\min} = 0{,}34\,\text{s}$ (ampiezza $0{,}05\,\text{s}$):
+          $$\Delta x = \frac{0{,}39\,\text{s} - 0{,}34\,\text{s}}{2} = \frac{0{,}05\,\text{s}}{2} = 0{,}025\,\text{s} \xrightarrow{\text{per eccesso}} \mathbf{0{,}03\,\text{s}}$$
+        </li>
+        <li><strong>Scrittura formale finale della misura:</strong>
+          $$\mathbf{T = (0{,}37 \pm 0{,}03)\,\text{s}}$$
+        </li>
+      </ol>
+    </div>
+
+    <!-- Schema SVG Retta dei Tempi (Tavola 18) -->
+    <div class="figure-panel" style="background: #FFFFFF;">
+      <svg viewBox="0 0 680 200" style="width:100%; max-width:650px; height:auto;">
+        <!-- Asse orizzontale dei tempi -->
+        <line x1="40" y1="110" x2="625" y2="110" stroke="#0F172A" stroke-width="2.2" />
+        <polygon points="625,110 615,105 615,115" fill="#0F172A" />
+        <text x="645" y="115" font-size="15" font-weight="bold" fill="#0F172A" text-anchor="middle">t (s)</text>
+
+        <!-- Fascia di dispersione [0.34, 0.39] -> mappatura x = 140 + (t - 0.34)*700 -->
+        <!-- 0.34 -> 140, 0.35 -> 210, 0.368 -> 336, 0.38 -> 420, 0.39 -> 490 -->
+        <rect x="140" y="98" width="350" height="24" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2" />
+
+        <!-- Linea di quota ampiezza 0,05 s -->
+        <line x1="140" y1="54" x2="490" y2="54" stroke="#DC2626" stroke-width="1.8" stroke-dasharray="5,4" />
+        <line x1="140" y1="54" x2="140" y2="98" stroke="#DC2626" stroke-width="1.5" />
+        <line x1="490" y1="54" x2="490" y2="98" stroke="#DC2626" stroke-width="1.5" />
+        <rect x="215" y="18" width="200" height="26" rx="5" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.2" />
+        <text x="315" y="36" font-size="13" font-weight="bold" fill="#B91C1C" text-anchor="middle">Ampiezza: 0,39 − 0,34 = 0,05 s</text>
+
+        <!-- Linea verticale del Valor Medio T_M = 0,368 s (x = 336) -->
+        <line x1="336" y1="62" x2="336" y2="162" stroke="#DC2626" stroke-width="3" />
+        <rect x="234" y="164" width="204" height="26" rx="5" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.2" />
+        <text x="336" y="182" font-size="13" font-weight="bold" fill="#B91C1C" text-anchor="middle">Tₘ = 0,368 s ≈ 0,37 s</text>
+
+        <!-- Punti sperimentali -->
+        <line x1="140" y1="96" x2="140" y2="124" stroke="#184C78" stroke-width="2.5" />
+        <circle cx="140" cy="110" r="5" fill="#184C78" />
+        <text x="140" y="144" font-size="13.5" font-weight="bold" fill="#184C78" text-anchor="middle">0,34</text>
+
+        <line x1="210" y1="96" x2="210" y2="124" stroke="#184C78" stroke-width="2.5" />
+        <circle cx="210" cy="110" r="5" fill="#184C78" />
+        <text x="210" y="144" font-size="13.5" font-weight="bold" fill="#184C78" text-anchor="middle">0,35</text>
+
+        <line x1="420" y1="96" x2="420" y2="124" stroke="#184C78" stroke-width="2.5" />
+        <circle cx="420" cy="110" r="5" fill="#184C78" />
+        <text x="420" y="144" font-size="13.5" font-weight="bold" fill="#184C78" text-anchor="middle">0,38</text>
+        <text x="420" y="88" font-size="11.5" font-weight="bold" fill="#184C78" text-anchor="middle">(×2)</text>
+
+        <line x1="490" y1="96" x2="490" y2="124" stroke="#184C78" stroke-width="2.5" />
+        <circle cx="490" cy="110" r="5" fill="#184C78" />
+        <text x="490" y="144" font-size="13.5" font-weight="bold" fill="#184C78" text-anchor="middle">0,39</text>
+      </svg>
+      <div class="figure-caption">Figura 7 (Tavola 18): Rappresentazione delle 5 misure ripetute sulla retta dei tempi, con estremi $0{,}34\,\text{s}$ e $0{,}39\,\text{s}$, ampiezza $0{,}05\,\text{s}$ e valor medio $T_M = 0{,}368\,\text{s} \approx 0{,}37\,\text{s}$.</div>
     </div>
 
   </div>
