@@ -2739,7 +2739,7 @@ $\tan x$ & $0$ & $\dfrac{\sqrt{3}}{3}$ & $1$ & $\sqrt{3}$ & $\nexists$ \\
         \draw[->, >=Latex, line width=0.9pt] (-0.3,0) -- (6.8,0) node[right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$x$};
         \draw[->, >=Latex, line width=0.9pt] (0,-1.3) -- (0,1.35) node[above, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$y$};
         % Sinusoide esatta su [0, 2pi]
-        \draw[line width=1.4pt, primaryBlue, domain=0:6.283, samples=120] plot (\x, {sin(\x r)});
+        \draw[line width=1.4pt, primaryBlue, smooth, domain=0:6.283185, samples=240] plot (\x, {sin(\x r)});
         % Retta y = sqrt(3)/2
         \draw[line width=1.1pt, alertRed, dashed] (-0.2, 0.866) -- (6.6, 0.866);
         \node at (5.45, 1.07) [font=\footnotesize\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] {$y = \frac{\sqrt{3}}{2}$};
