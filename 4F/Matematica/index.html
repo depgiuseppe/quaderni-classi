@@ -850,6 +850,8 @@
       <a href="#sec-17" class="nav-link">17. Reciproco Retta</a>
       <a href="#sec-18" class="nav-link">18. Secante & Cosecante</a>
       <a href="#sec-19" class="nav-link">19. Formule Goniometriche</a>
+      <a href="#sec-20" class="nav-link">20. Addizione Seno & Coseno</a>
+      <a href="#sec-21" class="nav-link">21. Addizione Tangente</a>
       
     </div>
   </nav>
@@ -860,9 +862,9 @@
          INTESTAZIONE UFFICIALE: QUADERNO DEL PROF
          ======================================================================= -->
     <header class="document-master-header">
-      <div class="doc-header-badge">Liceo Scientifico Statale «Leonardo da Vinci» – Maglie &bull; Classe 4F &bull; 31 Pagine Autentiche &bull; A.S. 2026/2027</div>
+      <div class="doc-header-badge">Liceo Scientifico Statale «Leonardo da Vinci» – Maglie &bull; Classe 4F &bull; 35 Pagine Autentiche &bull; A.S. 2026/2027</div>
       <h1 class="doc-header-title">Quaderno del Prof – Matematica 4F</h1>
-      <p class="doc-header-subtitle">Compendio Multimediale Interattivo su 31 Pagine Autentiche di Lezione: Esponenziali, Logaritmi e Goniometria</p>
+      <p class="doc-header-subtitle">Compendio Multimediale Interattivo su 35 Pagine Autentiche di Lezione: Esponenziali, Logaritmi e Goniometria</p>
 
       <!-- Pulsanti Navigazione Risorse e Download -->
       <div class="resource-links" style="margin-top: 16px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
@@ -2552,13 +2554,6 @@ exists\)</td><td style="text-align:left; color:#DC2626;">ASINTOTO VERTICALE (\(x
       </div>
     </section>
 
-    
-    
-
-
-  </div>
-
-
     <!-- =========================================================================
          SEZIONE 19: FORMULE GONIOMETRICHE E PRODOTTO SCALARE (TAVOLA 34)
          ========================================================================= -->
@@ -2659,6 +2654,168 @@ exists\)</td><td style="text-align:left; color:#DC2626;">ASINTOTO VERTICALE (\(x
         </div>
       </div>
     </section>
+
+    <!-- =========================================================================
+         SEZIONE 20: II DIMOSTRAZIONE DI cos(α - β) E ADDIZIONE SENO & COSENO (TAVOLA 34)
+         ========================================================================= -->
+    <section class="lesson-section" id="sec-20">
+      <div class="section-header">
+        <h2>🧭 II Dimostrazione di \(\cos(\alpha - \beta)\) e Formule Complete di Seno e Coseno <span class="section-badge">Modulo 5 – Tavola 34</span></h2>
+      </div>
+
+      <div class="grid-2col">
+        <div class="box-latex box-teo">
+          <div class="box-header">📐 Seconda Dimostrazione tramite Corde Congruenti \(\overline{PQ} = \overline{RA}\) (Tavola 34)</div>
+          <div class="box-body">
+            <p>Richiamando la formula della distanza tra due punti \(A(x_A, y_A)\) e \(B(x_B, y_B)\) nel piano cartesiano, \(\overline{AB} = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}\), consideriamo sulla circonferenza goniometrica i quattro punti:</p>
+            <ul style="margin-left:18px; line-height:1.7;">
+              <li>\(P(\cos\alpha, \sin\alpha)\) e \(Q(\cos\beta, \sin\beta)\),</li>
+              <li>\(A(1, 0)\) e \(R(\cos(\alpha - \beta), \sin(\alpha - \beta))\).</li>
+            </ul>
+            <p>Poiché le corde \(\overline{PQ}\) e \(\overline{RA}\) sottendono lo <strong>stesso angolo al centro</strong> \((\alpha - \beta)\), i triangoli isosceli \(OPQ\) e \(ORA\) sono congruenti e vale \(\overline{PQ}^2 = \overline{RA}^2\):</p>
+            \[ (x_P - x_Q)^2 + (y_P - y_Q)^2 = (x_R - x_A)^2 + (y_R - y_A)^2 \]
+            \[ (\cos\alpha - \cos\beta)^2 + (\sin\alpha - \sin\beta)^2 = \bigl(\cos(\alpha - \beta) - 1\bigr)^2 + \bigl(\sin(\alpha - \beta) - 0\bigr)^2 \]
+            <p>Sviluppando i quadrati e applicando tre volte la relazione fondamentale \(\cos^2\theta + \sin^2\theta = 1\) (per \(\alpha\), \(\beta\) e \(\alpha - \beta\)):</p>
+            \[ \underbrace{\cos^2\alpha + \sin^2\alpha}_{1} + \underbrace{\cos^2\beta + \sin^2\beta}_{1} - 2\cos\alpha\cos\beta - 2\sin\alpha\sin\beta = \underbrace{\cos^2(\alpha - \beta) + \sin^2(\alpha - \beta)}_{1} + 1 - 2\cos(\alpha - \beta) \]
+            \[ 2 - 2\cos\alpha\cos\beta - 2\sin\alpha\sin\beta = 2 - 2\cos(\alpha - \beta) \]
+            <p>Semplificando il termine \(2\) e dividendo entrambi i membri per \(-2\), si ottiene:</p>
+            \[ \mathbf{\cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta} \]
+          </div>
+        </div>
+
+        <div class="figure-panel" style="background:#FFFFFF; border:1px solid #CBD5E1; border-radius:10px; padding:18px; text-align:center;">
+          <svg viewBox="0 0 480 410" width="100%" xmlns="http://www.w3.org/2000/svg" style="background:#FFFFFF; font-family:system-ui, sans-serif; max-width:450px; height:auto; border-radius:8px;">
+            <!-- Assi cartesiani -->
+            <line x1="35" y1="210" x2="445" y2="210" stroke="#0F172A" stroke-width="1.5"/>
+            <polygon points="443,206 453,210 443,214" fill="#0F172A"/>
+            <text x="457" y="214" font-size="13" font-weight="bold" fill="#0F172A">x</text>
+            <line x1="230" y1="385" x2="230" y2="25" stroke="#0F172A" stroke-width="1.5"/>
+            <polygon points="226,27 230,17 234,27" fill="#0F172A"/>
+            <text x="238" y="24" font-size="13" font-weight="bold" fill="#0F172A">y</text>
+            <text x="215" y="226" font-size="12" fill="#64748B">O</text>
+
+            <!-- Circonferenza unitaria R = 140 -->
+            <circle cx="230" cy="210" r="140" fill="none" stroke="#2563EB" stroke-width="2"/>
+
+            <!-- Settori angolari congruenti (alpha - beta = 45°) -->
+            <path d="M 230 210 L 288 210 A 58 58 0 0 0 271.0 169.0 Z" fill="#0D9488" fill-opacity="0.14"/>
+            <path d="M 230 210 L 235.1 152.2 A 58 58 0 0 0 192.7 165.6 Z" fill="#0D9488" fill-opacity="0.14"/>
+
+            <!-- Raggi vettori verso P(130°), Q(85°), R(45°) -->
+            <line x1="230" y1="210" x2="140.0" y2="102.8" stroke="#2563EB" stroke-width="1.5"/>
+            <line x1="230" y1="210" x2="242.2" y2="70.5" stroke="#2563EB" stroke-width="1.5"/>
+            <line x1="230" y1="210" x2="329.0" y2="111.0" stroke="#0D9488" stroke-width="1.6"/>
+
+            <!-- Corde congruenti PQ e RA in rosso -->
+            <line x1="140.0" y1="102.8" x2="242.2" y2="70.5" stroke="#DC2626" stroke-width="2.8"/>
+            <line x1="329.0" y1="111.0" x2="370.0" y2="210.0" stroke="#DC2626" stroke-width="2.8"/>
+
+            <!-- Archi angolari -->
+            <path d="M 288.0 210.0 A 58 58 0 0 0 271.0 169.0" fill="none" stroke="#0D9488" stroke-width="1.8"/>
+            <path d="M 235.1 152.2 A 58 58 0 0 0 192.7 165.6" fill="none" stroke="#0D9488" stroke-width="1.8"/>
+            <path d="M 264.0 210.0 A 34 34 0 0 0 233.0 176.1" fill="none" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+            <!-- Etichette angoli con Halo Shield -->
+            <rect x="284" y="182" width="38" height="16" fill="#FFFFFF" fill-opacity="0.92" rx="2"/>
+            <text x="287" y="194" font-size="11.5" font-weight="bold" fill="#0D9488">α − β</text>
+            <rect x="192" y="131" width="38" height="16" fill="#FFFFFF" fill-opacity="0.92" rx="2"/>
+            <text x="195" y="143" font-size="11.5" font-weight="bold" fill="#0D9488">α − β</text>
+            <rect x="242" y="168" width="14" height="15" fill="#FFFFFF" fill-opacity="0.92" rx="2"/>
+            <text x="245" y="179" font-size="11" font-weight="bold" fill="#7C3AED">β</text>
+
+            <!-- Punti A, R, Q, P -->
+            <circle cx="370.0" cy="210.0" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+            <circle cx="329.0" cy="111.0" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+            <circle cx="242.2" cy="70.5" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+            <circle cx="140.0" cy="102.8" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+
+            <!-- Etichette punti con Halo Shield -->
+            <rect x="373" y="218" width="52" height="18" fill="#FFFFFF" fill-opacity="0.94" rx="3"/>
+            <text x="376" y="231" font-size="12" font-weight="bold" fill="#1D4ED8">A(1, 0)</text>
+
+            <rect x="334" y="88" width="142" height="18" fill="#FFFFFF" fill-opacity="0.94" rx="3"/>
+            <text x="337" y="101" font-size="10.8" font-weight="bold" fill="#0D9488">R(cos(α−β), sin(α−β))</text>
+
+            <rect x="245" y="46" width="96" height="18" fill="#FFFFFF" fill-opacity="0.94" rx="3"/>
+            <text x="248" y="59" font-size="11.2" font-weight="bold" fill="#1D4ED8">Q(cos β, sin β)</text>
+
+            <rect x="22" y="80" width="98" height="18" fill="#FFFFFF" fill-opacity="0.94" rx="3"/>
+            <text x="25" y="93" font-size="11.2" font-weight="bold" fill="#1D4ED8">P(cos α, sin α)</text>
+
+            <!-- Badge congruenza corde -->
+            <rect x="68" y="302" width="92" height="24" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.2" rx="5"/>
+            <text x="80" y="318" font-size="12.5" font-weight="bold" fill="#DC2626">PQ = RA</text>
+          </svg>
+          <div style="font-size:13px; color:#475569; margin-top:8px; font-style:italic;">
+            <strong>Schema delle Corde Congruenti (Tavola 34):</strong> Le corde rosse \(\overline{PQ}\) e \(\overline{RA}\) sottendono il medesimo angolo al centro \(\alpha - \beta\) sulla circonferenza unitaria.
+          </div>
+        </div>
+      </div>
+
+      <div class="box-latex box-def" style="margin-top:24px;">
+        <div class="box-header">🔗 Derivazione Completa delle Formule di Addizione e Sottrazione di Seno e Coseno (Tavola 34)</div>
+        <div class="box-body">
+          <p>Dalla formula di sottrazione del coseno appena dimostrata si ricavano immediatamente tutte le altre formule sfruttando parità/disparità (\(\cos(-\beta) = \cos\beta\), \(\sin(-\beta) = -\sin\beta\)) e gli angoli complementari (\(\sin\theta = \cos\left(\frac{\pi}{2} - \theta\right)\)):</p>
+          <ol style="margin-left:18px; line-height:1.8;">
+            <li><strong>Addizione del coseno \(\cos(\alpha + \beta)\):</strong>
+              \[ \cos(\alpha + \beta) = \cos\bigl(\alpha - (-\beta)\bigr) = \cos\alpha\cos(-\beta) + \sin\alpha\sin(-\beta) = \mathbf{\cos\alpha\cos\beta - \sin\alpha\sin\beta} \]
+            </li>
+            <li><strong>Addizione del seno \(\sin(\alpha + \beta)\):</strong>
+              \[ \sin(\alpha + \beta) = \cos\left(\frac{\pi}{2} - (\alpha + \beta)\right) = \cos\left(\left(\frac{\pi}{2} - \alpha\right) - \beta\right) = \underbrace{\cos\left(\frac{\pi}{2} - \alpha\right)}_{\sin\alpha}\cos\beta + \underbrace{\sin\left(\frac{\pi}{2} - \alpha\right)}_{\cos\alpha}\sin\beta = \mathbf{\sin\alpha\cos\beta + \cos\alpha\sin\beta} \]
+            </li>
+            <li><strong>Sottrazione del seno \(\sin(\alpha - \beta)\):</strong>
+              \[ \sin(\alpha - \beta) = \sin\bigl(\alpha + (-\beta)\bigr) = \sin\alpha\cos(-\beta) + \cos\alpha\sin(-\beta) = \mathbf{\sin\alpha\cos\beta - \cos\alpha\sin\beta} \]
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="box-latex box-docente" style="margin-top:20px;">
+        <div class="box-header">📋 Quadro Sinottico Compatto (Tavola 34)</div>
+        <div class="box-body">
+          \[ \mathbf{\sin(\alpha \pm \beta) = \sin\alpha\cos\beta \pm \cos\alpha\sin\beta} \qquad \text{(funzioni miste, segno concorde)} \]
+          \[ \mathbf{\cos(\alpha \pm \beta) = \cos\alpha\cos\beta \mp \sin\alpha\sin\beta} \qquad \text{(funzioni omogenee, segno discorde)} \]
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SEZIONE 21: FORMULE DI ADDIZIONE E SOTTRAZIONE DELLA TANGENTE (TAVOLA 35)
+         ========================================================================= -->
+    <section class="lesson-section" id="sec-21">
+      <div class="section-header">
+        <h2>📈 Formule di Addizione e Sottrazione della Tangente <span class="section-badge">Modulo 5 – Tavola 35</span></h2>
+      </div>
+
+      <div class="grid-2col">
+        <div class="box-latex box-teo">
+          <div class="box-header">📏 Dimostrazione di \(\tan(\alpha + \beta)\) (Tavola 35)</div>
+          <div class="box-body">
+            <p>Sotto le <strong>Condizioni di Esistenza</strong> \(\alpha, \beta, \alpha + \beta \neq \frac{\pi}{2} + k\pi\) (\(k \in \mathbb{Z}\)), risulta \(\cos\alpha \neq 0\), \(\cos\beta \neq 0\) e \(\cos(\alpha + \beta) \neq 0\). Partendo dalla definizione \(\tan(\alpha + \beta) = \frac{\sin(\alpha + \beta)}{\cos(\alpha + \beta)}\):</p>
+            \[ \tan(\alpha + \beta) = \frac{\sin(\alpha + \beta)}{\cos(\alpha + \beta)} = \frac{\sin\alpha\cos\beta + \cos\alpha\sin\beta}{\cos\alpha\cos\beta - \sin\alpha\sin\beta} \]
+            <p>Dividendo numeratore e denominatore per \(\cos\alpha\cos\beta \neq 0\):</p>
+            \[ \tan(\alpha + \beta) = \frac{\dfrac{\sin\alpha\cos\beta}{\cos\alpha\cos\beta} + \dfrac{\cos\alpha\sin\beta}{\cos\alpha\cos\beta}}{\dfrac{\cos\alpha\cos\beta}{\cos\alpha\cos\beta} - \dfrac{\sin\alpha\sin\beta}{\cos\alpha\cos\beta}} = \mathbf{\frac{\tan\alpha + \tan\beta}{1 - \tan\alpha\tan\beta}} \]
+            <p style="margin-top:8px;"><strong>C.E. tassative:</strong> \(\alpha, \beta, \alpha + \beta \neq \frac{\pi}{2} + k\pi\) (\(k \in \mathbb{Z}\)).</p>
+          </div>
+        </div>
+
+        <div class="box-latex box-def">
+          <div class="box-header">➖ Formula di Sottrazione \(\tan(\alpha - \beta)\) e Riepilogo (Tavola 35)</div>
+          <div class="box-body">
+            <p>Sostituendo \(\beta \to -\beta\) nella formula di addizione e sfruttando la disparità della tangente (\(\tan(-\beta) = -\tan\beta\)), si ottiene:</p>
+            \[ \tan(\alpha - \beta) = \tan\bigl(\alpha + (-\beta)\bigr) = \frac{\tan\alpha + \tan(-\beta)}{1 - \tan\alpha\tan(-\beta)} = \mathbf{\frac{\tan\alpha - \tan\beta}{1 + \tan\alpha\tan\beta}} \]
+            <p style="margin-top:8px;"><strong>C.E. tassative:</strong> \(\alpha, \beta, \alpha - \beta \neq \frac{\pi}{2} + k\pi\) (\(k \in \mathbb{Z}\)).</p>
+            <hr style="border:none; border-top:1px solid #CBD5E1; margin:14px 0;">
+            <p><strong>Forma compatta:</strong></p>
+            \[ \mathbf{\tan(\alpha \pm \beta) = \frac{\tan\alpha \pm \tan\beta}{1 \mp \tan\alpha\tan\beta}} \qquad \left(\alpha, \beta, \alpha \pm \beta \neq \frac{\pi}{2} + k\pi,\; k \in \mathbb{Z}\right) \]
+            <p style="margin-top:10px;"><strong>Esempio applicativo (\(\tan 75^\circ\)):</strong></p>
+            \[ \tan 75^\circ = \tan(45^\circ + 30^\circ) = \frac{1 + \frac{\sqrt{3}}{3}}{1 - \frac{\sqrt{3}}{3}} = \frac{3 + \sqrt{3}}{3 - \sqrt{3}} = \mathbf{2 + \sqrt{3}} \]
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
 
   <!-- =========================================================================
        SCRIPT KATEX LOCALE E CDN PER RENDERING FORMULE

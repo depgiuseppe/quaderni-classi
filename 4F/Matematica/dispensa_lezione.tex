@@ -16,6 +16,7 @@
 % Matematica avanzata
 \usepackage{amsmath,amssymb,amsthm,mathtools,bm}
 \usepackage{mathrsfs}
+\usepackage{cancel}
 
 % Tabelle e impaginazione
 \usepackage{booktabs}
@@ -1065,11 +1066,11 @@ L'insieme completo delle soluzioni della disequazione $f(x) \ge g(x)$ è dunque:
   % Assi cartesiani continui integri (mai spezzati o sovrascritti)
   \draw[->, line width=1.1pt, color=black] (-3.8,0) -- (8.8,0) node[right, font=\small] {$x$};
   \draw[->, line width=1.1pt, color=black] (0,-2.6) -- (0,4.6) node[above, font=\small] {$y$};
-  \node[fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt, below left=2pt, font=\scriptsize] at (0,0) {$O$};
+  \node[fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt, below left=2pt, font=\small] at (0,0) {$O$};
 
   % Asse di simmetria verticale x = 1 tratteggiato
   \draw[dashed, line width=0.85pt, gray!70] (1,-2.6) -- (1,4.4);
-  \node[fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, font=\scriptsize, text=gray!80!black] at (1, 4.3) {Asse $x=1$};
+  \node[fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, font=\small, text=gray!80!black] at (1, 4.3) {Asse $x=1$};
 
   % Retta secante y = 1/2 x - 1 (vettoriale continua pura tra estremi, MAI tramite plot discreto)
   \draw[accentAmber, line width=1.5pt] (-3.2, -2.6) -- (8.6, 3.3);
@@ -1086,7 +1087,7 @@ L'insieme completo delle soluzioni della disequazione $f(x) \ge g(x)$ è dunque:
 
   % Punti notevoli evidenziati con nodi Halo Shield anti-sovrapposizione
   \filldraw[accentRed] (1, -0.83) circle (2.2pt);
-  \node[fill=white, fill opacity=0.92, text opacity=1, inner sep=2pt, below right=3pt, font=\scriptsize, text=accentRed] at (1, -0.83) {$V(1, -0{,}83)$};
+  \node[fill=white, fill opacity=0.92, text opacity=1, inner sep=2pt, below right=3pt, font=\small, text=accentRed] at (1, -0.83) {$V(1, -0{,}83)$};
 
   \filldraw[accentGreen!80!black] (2, 0) circle (2.5pt);
   \node[fill=white, fill opacity=0.92, text opacity=1, inner sep=2pt, above right=4pt, font=\footnotesize, text=accentGreen!80!black] at (2, 0) {$P_1(2, 0)$};
@@ -1108,7 +1109,7 @@ L'insieme completo delle soluzioni della disequazione $f(x) \ge g(x)$ è dunque:
   \draw[line width=2.5pt, accentGreen!85!black, ->] (0.74, -0.45) -- (-3.6, -0.45);
   \draw[line width=1.1pt, accentGreen!85!black] (0.74, -0.32) -- (0.74, -0.58);
   \node[fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, font=\bfseries\footnotesize, text=accentGreen!85!black, below=2pt] at (-1.6, -0.45) {$(-\infty, \alpha]$};
-  \node[fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, font=\scriptsize, text=accentGreen!85!black, above=2pt] at (0.74, -0.45) {$\alpha \approx 0{,}74$};
+  \node[fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, font=\small, text=accentGreen!85!black, above=2pt] at (0.74, -0.45) {$\alpha \approx 0{,}74$};
 \end{tikzpicture}
 \caption{Risoluzione grafica analitica della disequazione $f(x) \ge g(x)$: la curva simmetrica $y = f(x)$ (in blu) sovrasta la retta secante $y = g(x)$ (in ambra) nelle due regioni campite in verde. L'insieme delle soluzioni $\mathcal{S} = (-\infty, \alpha] \cup [2, 6]$ è proiettato sul canale analitico inferiore, preservando la totale continuità e leggibilità degli assi cartesiani.}
 \label{fig:grafico_esercizio_4_2}
@@ -2169,7 +2170,7 @@ La retta $y = x$ forma con il semiasse positivo delle ascisse un angolo fondamen
     
     % Frecce di simmetria rispetto a y=x
     \draw[<->, >=Latex, line width=0.8pt, alertRed] ({0.75*cos(24)}, {0.75*sin(24)}) to[bend right=25] ({0.75*cos(66)}, {0.75*sin(66)});
-    \node at (0.75, 0.75) [font=\scriptsize\bfseries, color=alertRed, fill=white, inner sep=1pt] {$\sigma_{y=x}$};
+    \node at (0.75, 0.75) [font=\small\bfseries, color=alertRed, fill=white, inner sep=1pt] {$\sigma_{y=x}$};
 \end{tikzpicture}
 \caption{Dimostrazione geometrica di pagina 31 tramite simmetria assiale rispetto alla bisettrice $y = x$: i punti $P(\cos\alpha, \sin\alpha)$ e $P'(\cos(\frac{\pi}{2}-\alpha), \sin(\frac{\pi}{2}-\alpha))$ sono speculari rispetto alla retta $y = x$, scambiando le rispettive coordinate cartesiane: $(x, y) \mapsto (y, x)$.}
 \label{fig:simmetria_bisettrice_complementari}
@@ -2264,7 +2265,7 @@ $-3$ & $-6$ & $-\frac{1}{6}$ & Ramo asintotico a $0^-$ \\
     \node at (-0.2,-0.2) [font=\small] {$O$};
     
     % Asintoto verticale tratteggiato in rosso x = 0
-    \draw[line width=1.1pt, alertRed, dashed] (0, -4.2) -- (0, 4.2) node[above right, font=\scriptsize\bfseries, color=alertRed] {$x = 0$};
+    \draw[line width=1.1pt, alertRed, dashed] (0, -4.2) -- (0, 4.2) node[above right, font=\small\bfseries, color=alertRed] {$x = 0$};
     
     % Linee guida punteggiate per i punti fissi y = 1 e y = -1
     \draw[thin, dotted, gray!60] (-4.2, 1) -- (4.2, 1);
@@ -2281,11 +2282,11 @@ $-3$ & $-6$ & $-\frac{1}{6}$ & Ramo asintotico a $0^-$ \\
     % Punti fissi di intersezione
     \fill[primaryBlue] (0.5, 1) circle (2pt);
     \fill[alertRed] (0.5, 1) circle (1.2pt);
-    \node at (1.0, 1.25) [font=\scriptsize\bfseries, color=alertRed] {$\left(\frac{1}{2}, \, 1\right)$};
+    \node at (1.0, 1.25) [font=\small\bfseries, color=alertRed] {$\left(\frac{1}{2}, \, 1\right)$};
     
     \fill[primaryBlue] (-0.5, -1) circle (2pt);
     \fill[alertRed] (-0.5, -1) circle (1.2pt);
-    \node at (-1.0, -1.25) [font=\scriptsize\bfseries, color=alertRed] {$\left(-\frac{1}{2}, \, -1\right)$};
+    \node at (-1.0, -1.25) [font=\small\bfseries, color=alertRed] {$\left(-\frac{1}{2}, \, -1\right)$};
 \end{tikzpicture}
 \caption{Rappresentazione cartesiana comparativa del reciproco di una retta (Tavola 32): la retta $y = 2x$ (blu) e la sua curva reciproca $y' = \frac{1}{2x}$ (rosso). Sono evidenziati i punti fissi di intersezione in $\left(\pm\frac{1}{2}, \, \pm 1\right)$, l'asintoto verticale tratteggiato in $x = 0$ generato dall'annullamento della retta originaria, e l'asintoto orizzontale $y = 0$.}
 \label{fig:reciproco_retta_iperbole}
@@ -2417,8 +2418,8 @@ Nei grafici cartesiani seguenti, le curve di $\sec\alpha$ e $\csc\alpha$ sono tr
 \centering
 \begin{tikzpicture}[scale=0.75]
     % Assi
-    \draw[->, >=Latex, line width=0.9pt] (-3.8, 0) -- (4.2, 0) node[right, font=\scriptsize\bfseries] {$\alpha$};
-    \draw[->, >=Latex, line width=0.9pt] (0, -3.2) -- (0, 3.5) node[above, font=\scriptsize\bfseries] {$y$};
+    \draw[->, >=Latex, line width=0.9pt] (-3.8, 0) -- (4.2, 0) node[right, font=\small\bfseries] {$\alpha$};
+    \draw[->, >=Latex, line width=0.9pt] (0, -3.2) -- (0, 3.5) node[above, font=\small\bfseries] {$y$};
     
     % Asintoti verticali secante a +/- pi/2 e +/- 3pi/2
     \foreach \x in {-1.5*pi, -0.5*pi, 0.5*pi, 1.5*pi} {
@@ -2430,16 +2431,16 @@ Nei grafici cartesiani seguenti, le curve di $\sec\alpha$ e $\csc\alpha$ sono tr
     \draw[thin, dotted, gray!60] (-3.8, -1) -- (4, -1);
     
     % Tacche asse x
-    \node at (0.5*pi, -0.28) [font=\tiny] {$\frac{\pi}{2}$};
-    \node at (pi, -0.28) [font=\tiny] {$\pi$};
-    \node at (1.5*pi, -0.28) [font=\tiny] {$\frac{3\pi}{2}$};
-    \node at (-0.5*pi, -0.28) [font=\tiny] {$-\frac{\pi}{2}$};
-    \node at (-pi, -0.28) [font=\tiny] {$-\pi$};
-    \node at (-1.5*pi, -0.28) [font=\tiny] {$-\frac{3\pi}{2}$};
+    \node at (0.5*pi, -0.28) [font=\small] {$\frac{\pi}{2}$};
+    \node at (pi, -0.28) [font=\small] {$\pi$};
+    \node at (1.5*pi, -0.28) [font=\small] {$\frac{3\pi}{2}$};
+    \node at (-0.5*pi, -0.28) [font=\small] {$-\frac{\pi}{2}$};
+    \node at (-pi, -0.28) [font=\small] {$-\pi$};
+    \node at (-1.5*pi, -0.28) [font=\small] {$-\frac{3\pi}{2}$};
     
     % Funzione cos(alpha) in rosso
     \draw[line width=1.1pt, alertRed, samples=80, domain=-3.8:4.0] plot (\x, {cos(\x r)});
-    \node at (3.8, 1.2) [font=\tiny\bfseries, color=alertRed] {$\cos\alpha$};
+    \node at (3.8, 1.2) [font=\small\bfseries, color=alertRed] {$\cos\alpha$};
     
     % Rami di sec(alpha) in nero spesso
     % Ramo centrale (-pi/2, pi/2)
@@ -2451,7 +2452,7 @@ Nei grafici cartesiani seguenti, le curve di $\sec\alpha$ e $\csc\alpha$ sono tr
     \draw[line width=1.3pt, black, samples=60, domain=-2.95:-1.78] plot (\x, {1/cos(\x r)});
     \draw[line width=1.3pt, black, samples=60, domain=-4.0:-3.35] plot (\x, {1/cos(\x r)});
     
-    \node at (0, 3.2) [font=\scriptsize\bfseries] {$\sec\alpha = \frac{1}{\cos\alpha}$};
+    \node at (0, 3.2) [font=\small\bfseries] {$\sec\alpha = \frac{1}{\cos\alpha}$};
 \end{tikzpicture}
 \caption*{Grafico di $\sec\alpha$ sovrapposto a $\cos\alpha$}
 \end{minipage}
@@ -2460,8 +2461,8 @@ Nei grafici cartesiani seguenti, le curve di $\sec\alpha$ e $\csc\alpha$ sono tr
 \centering
 \begin{tikzpicture}[scale=0.75]
     % Assi
-    \draw[->, >=Latex, line width=0.9pt] (-3.8, 0) -- (4.2, 0) node[right, font=\scriptsize\bfseries] {$\alpha$};
-    \draw[->, >=Latex, line width=0.9pt] (0, -3.2) -- (0, 3.5) node[above, font=\scriptsize\bfseries] {$y$};
+    \draw[->, >=Latex, line width=0.9pt] (-3.8, 0) -- (4.2, 0) node[right, font=\small\bfseries] {$\alpha$};
+    \draw[->, >=Latex, line width=0.9pt] (0, -3.2) -- (0, 3.5) node[above, font=\small\bfseries] {$y$};
     
     % Asintoti verticali cosecante a 0, +/- pi, +/- 2pi
     \foreach \x in {-pi, 0, pi} {
@@ -2473,14 +2474,14 @@ Nei grafici cartesiani seguenti, le curve di $\sec\alpha$ e $\csc\alpha$ sono tr
     \draw[thin, dotted, gray!60] (-3.8, -1) -- (4, -1);
     
     % Tacche asse x
-    \node at (0.5*pi, -0.28) [font=\tiny] {$\frac{\pi}{2}$};
-    \node at (pi, -0.28) [font=\tiny] {$\pi$};
-    \node at (-0.5*pi, -0.28) [font=\tiny] {$-\frac{\pi}{2}$};
-    \node at (-pi, -0.28) [font=\tiny] {$-\pi$};
+    \node at (0.5*pi, -0.28) [font=\small] {$\frac{\pi}{2}$};
+    \node at (pi, -0.28) [font=\small] {$\pi$};
+    \node at (-0.5*pi, -0.28) [font=\small] {$-\frac{\pi}{2}$};
+    \node at (-pi, -0.28) [font=\small] {$-\pi$};
     
     % Funzione sin(alpha) in rosso
     \draw[line width=1.1pt, alertRed, samples=80, domain=-3.8:4.0] plot (\x, {sin(\x r)});
-    \node at (3.8, 0.4) [font=\tiny\bfseries, color=alertRed] {$\sin\alpha$};
+    \node at (3.8, 0.4) [font=\small\bfseries, color=alertRed] {$\sin\alpha$};
     
     % Rami di csc(alpha) in nero spesso
     % Ramo (0, pi)
@@ -2492,7 +2493,7 @@ Nei grafici cartesiani seguenti, le curve di $\sec\alpha$ e $\csc\alpha$ sono tr
     % Ramo (-2pi, -pi)
     \draw[line width=1.3pt, black, samples=60, domain=-4.0:-3.48] plot (\x, {1/sin(\x r)});
     
-    \node at (1.5, 3.2) [font=\scriptsize\bfseries] {$\csc\alpha = \frac{1}{\sin\alpha}$};
+    \node at (1.5, 3.2) [font=\small\bfseries] {$\csc\alpha = \frac{1}{\sin\alpha}$};
 \end{tikzpicture}
 \caption*{Grafico di $\csc\alpha$ sovrapposto a $\sin\alpha$}
 \end{minipage}
@@ -2501,5 +2502,343 @@ Nei grafici cartesiani seguenti, le curve di $\sec\alpha$ e $\csc\alpha$ sono tr
 \end{figure}
 
 \newpage
+
+
+% ==============================================================================
+% CAPITOLO 8: FORMULE GONIOMETRICHE DI ADDIZIONE E SOTTRAZIONE (TAVOLE 34-35)
+% ==============================================================================
+\chapter{Formule Goniometriche di Addizione e Sottrazione (Tavole 34--35)}
+
+Con la lezione documentata alla Tavola 34 del quaderno di classe 4F ha inizio lo studio sistematico delle \textbf{formule goniometriche}, necessarie per esprimere le funzioni circolari della somma e della differenza di due angoli ($\alpha \pm \beta$) in funzione del seno e del coseno dei singoli angoli $\alpha$ e $\beta$.
+
+\section{Attenzione al Tranello: Non Linearit\`a della Funzione Coseno (Tavola 34)}
+
+\begin{attenzione}[Falsa Linearit\`a della Differenza: $\cos(\alpha - \beta) \neq \cos\alpha - \cos\beta$ (Tavola 34)]
+Come evidenziato in apertura della Tavola 34, la funzione coseno \textbf{non} gode della propriet\`a distributiva rispetto alla sottrazione (o all'addizione) degli archi:
+\begin{equation}
+    \mathbf{\cos(\alpha - \beta) \neq \cos\alpha - \cos\beta} \qquad \text{\textbf{\color{alertRed}[FALSO!]}}
+\end{equation}
+\textbf{Verifica immediata con controesempio numerico:}\\
+Scegliendo due archi notevoli del primo quadrante, ad esempio $\alpha = 60^\circ$ e $\beta = 30^\circ$:
+\begin{itemize}
+    \item Il coseno dell'angolo differenza vale:
+    \begin{equation}
+        \cos(60^\circ - 30^\circ) = \cos 30^\circ = \frac{\sqrt{3}}{2} \approx 0{,}866 > 0
+    \end{equation}
+    \item La differenza algebrica dei singoli coseni restituisce invece un valore negativo:
+    \begin{equation}
+        \cos 60^\circ - \cos 30^\circ = \frac{1}{2} - \frac{\sqrt{3}}{2} = \frac{1 - \sqrt{3}}{2} \approx -0{,}366 \neq \frac{\sqrt{3}}{2}
+    \end{equation}
+\end{itemize}
+\end{attenzione}
+
+\section{Dimostrazione della Formula di Sottrazione del Coseno tramite Prodotto Scalare (Tavola 34)}
+
+Per ricavare l'espressione esatta di $\cos(\alpha - \beta)$, il quaderno del docente (Tavola 34) impiega l'elegante metodo geometrico-vettoriale basato sul \textbf{prodotto scalare tra due vettori di modulo unitario} sulla circonferenza goniometrica.
+
+\begin{teorema}[Formula di Sottrazione del Coseno (Tavola 34)]
+Per ogni coppia di angoli orientati $\alpha, \beta \in \mathbb{R}$, il coseno dell'angolo differenza $(\alpha - \beta)$ \`e uguale alla somma del prodotto dei coseni e del prodotto dei seni dei due angoli:
+\begin{equation}
+    \mathbf{\cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta}
+\end{equation}
+\end{teorema}
+
+\begin{dimostrazione}[Dimostrazione tramite il Prodotto Scalare di Due Vettori di Modulo Unitario (Tavola 34)]
+Nel piano cartesiano ortogonale $Oxy$, consideriamo due vettori applicati nell'origine, $\vec{a}$ e $\vec{b}$, entrambi di \textbf{modulo unitario}:
+\begin{equation}
+    |\vec{a}| = |\vec{b}| = 1
+\end{equation}
+che formano con il semiasse positivo delle ascisse rispettivamente gli angoli orientati $\alpha$ e $\beta$ (con $\alpha > \beta$). L'angolo compreso tra i due vettori $\vec{a}$ e $\vec{b}$ \`e pertanto pari a $(\alpha - \beta)$.
+
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Scomposizione cartesiana dei vettori tramite i teoremi sui triangoli rettangoli:}\\
+    Ricordando che in ogni triangolo rettangolo di ipotenusa $i$ e angolo acuto $\alpha$ i cateti valgono $c_1 = i\cdot\cos\alpha$ (cateto adiacente) e $c_2 = i\cdot\sin\alpha$ (cateto opposto, come richiamato nello schema in basso a destra della Tavola 34), le componenti cartesiane dei due vettori $\vec{a} = (a_x, a_y)$ e $\vec{b} = (b_x, b_y)$ sono:
+    \begin{equation}
+        \begin{cases} a_x = |\vec{a}|\cos\alpha = 1 \cdot \cos\alpha = \cos\alpha \\ a_y = |\vec{a}|\sin\alpha = 1 \cdot \sin\alpha = \sin\alpha \end{cases}
+        \qquad
+        \begin{cases} b_x = |\vec{b}|\cos\beta = 1 \cdot \cos\beta = \cos\beta \\ b_y = |\vec{b}|\sin\beta = 1 \cdot \sin\beta = \sin\beta \end{cases}
+    \end{equation}
+
+    \item \textbf{Calcolo geometrico del prodotto scalare $\vec{a} \cdot \vec{b}$:}\\
+    Per definizione geometrica, il prodotto scalare tra due vettori \`e pari al prodotto dei loro moduli per il coseno dell'angolo compreso $(\alpha - \beta)$:
+    \begin{equation}
+        \vec{a} \cdot \vec{b} = |\vec{a}| \cdot |\vec{b}| \cdot \cos(\alpha - \beta) = 1 \cdot 1 \cdot \cos(\alpha - \beta) = \mathbf{\cos(\alpha - \beta)}
+    \end{equation}
+
+    \item \textbf{Calcolo analitico del prodotto scalare per componenti cartesiane:}\\
+    In coordinate cartesiane ortogonali, il prodotto scalare \`e uguale alla somma dei prodotti delle componenti omonime:
+    \begin{align}
+        \vec{a} \cdot \vec{b} &= a_x \cdot b_x + a_y \cdot b_y \\
+        &= |\vec{a}|\cos\alpha \cdot |\vec{b}|\cos\beta + |\vec{a}|\sin\alpha \cdot |\vec{b}|\sin\beta \\
+        &= 1\cdot\cos\alpha \cdot 1\cdot\cos\beta + 1\cdot\sin\alpha \cdot 1\cdot\sin\beta = \mathbf{\cos\alpha\cos\beta + \sin\alpha\sin\beta}
+    \end{align}
+
+    \item \textbf{Conclusione per transitivit\`a:}\\
+    Eguagliando l'espressione geometrica e quella cartesiana del medesimo prodotto scalare $\vec{a} \cdot \vec{b}$, resta dimostrata l'identit\`a fondamentale:
+    \begin{equation}
+        \mathbf{\cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta}
+    \end{equation}
+\end{enumerate}
+\end{dimostrazione}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=2.2]
+    \draw[step=0.5cm, gray!15, very thin] (-1.3,-1.3) grid (1.4,1.4);
+    \draw[->, >=Latex, line width=0.95pt] (-1.25,0) -- (1.45,0) node[right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$x$};
+    \draw[->, >=Latex, line width=0.95pt] (0,-1.25) -- (0,1.45) node[above, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$y$};
+    \node at (-0.14,-0.14) [font=\small, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$O$};
+
+    % Circonferenza unitaria
+    \draw[line width=1.1pt, primaryBlue] (0,0) circle (1);
+    \node at (-0.88, 1.05) [font=\small\bfseries, color=primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$|\vec{a}| = |\vec{b}| = 1$};
+
+    \coordinate (O) at (0,0);
+    \coordinate (B) at ({cos(25)}, {sin(25)});
+    \coordinate (A) at ({cos(68)}, {sin(68)});
+
+    % Proiezioni tratteggiate sugli assi (ax, bx, ay, by) come alla Tavola 34
+    \draw[dashed, gray!65] (B) -- ({cos(25)}, 0) node[below, font=\small\bfseries, color=primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$b_x$};
+    \draw[dashed, gray!65] (B) -- (0, {sin(25)}) node[left, font=\small\bfseries, color=primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$b_y$};
+    \draw[dashed, gray!65] (A) -- ({cos(68)}, 0) node[below, font=\small\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$a_x$};
+    \draw[dashed, gray!65] (A) -- (0, {sin(68)}) node[left, font=\small\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$a_y$};
+
+    % Vettori a e b
+    \draw[->, >=Latex, line width=1.5pt, alertRed] (O) -- (B);
+    \node at (1.32, 0.45) [font=\small\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$\vec{b} = (b_x, b_y)$};
+    \draw[->, >=Latex, line width=1.5pt, accentTeal] (O) -- (A);
+    \node at (0.76, 1.15) [font=\small\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$\vec{a} = (a_x, a_y)$};
+
+    % Archi per beta, alpha e alpha - beta
+    \draw[line width=0.9pt, alertRed] (0.34,0) arc (0:25:0.34);
+    \node at (0.45, 0.11) [font=\small\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.1pt, rounded corners=1pt] {$\beta$};
+
+    \draw[line width=0.9pt, accentTeal] (0.50,0) arc (0:68:0.50);
+    \node at (0.35, 0.42) [font=\small\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.1pt, rounded corners=1pt] {$\alpha$};
+
+    \draw[line width=1.2pt, examplePurple] ({0.70*cos(25)}, {0.70*sin(25)}) arc (25:68:0.70);
+    \node at ({0.85*cos(46.5)}, {0.85*sin(46.5)}) [font=\small\bfseries, color=examplePurple, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt, rounded corners=1pt] {$\alpha - \beta$};
+\end{tikzpicture}
+\caption{Rappresentazione geometrica e cartesiana dei vettori unitari $\vec{a} = (a_x, a_y)$ e $\vec{b} = (b_x, b_y)$ sulla circonferenza goniometrica (Tavola 34 del quaderno): l'uguaglianza tra $\vec{a}\cdot\vec{b} = |\vec{a}||\vec{b}|\cos(\alpha-\beta)$ e $\vec{a}\cdot\vec{b} = a_x b_x + a_y b_y$ dimostra $\cos(\alpha-\beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta$.}
+\label{fig:dimostrazione_cos_diff_4f}
+\end{figure}
+
+\section{Seconda Dimostrazione della Formula di Sottrazione del Coseno tramite Corde Congruenti (Tavola 34)}
+
+Nella parte inferiore della Tavola 34 del quaderno \`e sviluppata una \textbf{seconda dimostrazione} puramente analitico-geometrica di $\cos(\alpha - \beta)$, basata sulla congruenza di due corde sulla circonferenza goniometrica e sulla formula della distanza tra due punti nel piano cartesiano.
+
+\begin{dimostrazione}[II Dimostrazione tramite Corde Congruenti $\overline{PQ} = \overline{RA}$ (Tavola 34)]
+Richiamiamo preliminarmente che, dati due punti qualsiasi $A(x_A, y_A)$ e $B(x_B, y_B)$ nel piano cartesiano ortogonale, la lunghezza del segmento $\overline{AB}$ \`e:
+\begin{equation}
+    \overline{AB} = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2} \implies \overline{AB}^2 = (x_B - x_A)^2 + (y_B - y_A)^2.
+\end{equation}
+Consideriamo ora sulla circonferenza goniometrica (di centro $O(0,0)$ e raggio $r = 1$) i quattro punti seguenti:
+\begin{itemize}[leftmargin=2em]
+    \item $P(\cos\alpha, \sin\alpha)$, corrispondente all'angolo orientato $\alpha$;
+    \item $Q(\cos\beta, \sin\beta)$, corrispondente all'angolo orientato $\beta$;
+    \item $A(1, 0)$, origine degli archi sul semiasse positivo delle ascisse;
+    \item $R(\cos(\alpha - \beta), \sin(\alpha - \beta))$, corrispondente all'angolo differenza $\alpha - \beta$.
+\end{itemize}
+Sulla circonferenza goniometrica, le corde $\overline{PQ}$ e $\overline{RA}$ sottendono lo \textbf{stesso angolo al centro} di ampiezza $(\alpha - \beta)$; di conseguenza, i triangoli isosceli $OPQ$ e $ORA$ sono congruenti (per il primo criterio di congruenza, avendo due lati pari al raggio unitario e l'angolo compreso congruente) e pertanto le due corde hanno la medesima lunghezza:
+\begin{equation}
+    \overline{PQ} = \overline{RA} \iff \overline{PQ}^2 = \overline{RA}^2.
+\end{equation}
+Sostituendo le coordinate cartesiane dei quattro punti nella formula della distanza al quadrato:
+\begin{align}
+    (x_P - x_Q)^2 + (y_P - y_Q)^2 &= (x_R - x_A)^2 + (y_R - y_A)^2 \\
+    (\cos\alpha - \cos\beta)^2 + (\sin\alpha - \sin\beta)^2 &= \bigl(\cos(\alpha - \beta) - 1\bigr)^2 + \bigl(\sin(\alpha - \beta) - 0\bigr)^2.
+\end{align}
+Sviluppando i quadrati di binomio in entrambi i membri otteniamo:
+\begin{multline}
+    \cos^2\alpha - 2\cos\alpha\cos\beta + \cos^2\beta + \sin^2\alpha - 2\sin\alpha\sin\beta + \sin^2\beta \\
+    = \cos^2(\alpha - \beta) - 2\cos(\alpha - \beta) + 1 + \sin^2(\alpha - \beta).
+\end{multline}
+Applichiamo tre volte la \textbf{prima relazione fondamentale della goniometria} ($\cos^2\theta + \sin^2\theta = 1$, rispettivamente per $\theta = \alpha$, $\theta = \beta$ e $\theta = \alpha - \beta$):
+\begin{multline}
+    (\cos^2\alpha + \sin^2\alpha) + (\cos^2\beta + \sin^2\beta) - 2\cos\alpha\cos\beta - 2\sin\alpha\sin\beta \\
+    = \bigl(\cos^2(\alpha - \beta) + \sin^2(\alpha - \beta)\bigr) + 1 - 2\cos(\alpha - \beta)
+\end{multline}
+da cui segue immediatamente:
+\begin{align}
+    1 + 1 - 2\cos\alpha\cos\beta - 2\sin\alpha\sin\beta &= 1 + 1 - 2\cos(\alpha - \beta) \\
+    2 - 2\cos\alpha\cos\beta - 2\sin\alpha\sin\beta &= 2 - 2\cos(\alpha - \beta).
+\end{align}
+Eliminando il termine $2$ da ambo i membri e dividendo tutto per $-2$, si giunge nuovamente alla formula di sottrazione del coseno:
+\begin{equation}
+    \mathbf{\cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta}.
+\end{equation}
+\end{dimostrazione}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=2.45]
+    % Sfondo griglia leggera
+    \draw[step=0.5cm, gray!15, very thin] (-1.35,-1.25) grid (1.45,1.35);
+
+    % Assi cartesiani
+    \draw[->, >=Latex, line width=0.95pt] (-1.3,0) -- (1.45,0) node[right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$x$};
+    \draw[->, >=Latex, line width=0.95pt] (0,-1.2) -- (0,1.35) node[above, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$y$};
+    \node at (-0.12,-0.12) [font=\small, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$O$};
+
+    % Circonferenza unitaria
+    \draw[line width=1.1pt, primaryBlue] (0,0) circle (1);
+
+    % Coordinate dei punti: alpha = 130°, beta = 85°, alpha - beta = 45°
+    \coordinate (O) at (0,0);
+    \coordinate (A) at (1,0);
+    \coordinate (R) at ({cos(45)}, {sin(45)});
+    \coordinate (Q) at ({cos(85)}, {sin(85)});
+    \coordinate (P) at ({cos(130)}, {sin(130)});
+
+    % Settori angolari evidenziati (alpha - beta congruenti)
+    \fill[accentTeal!14] (O) -- (0.42,0) arc (0:45:0.42) -- cycle;
+    \fill[accentTeal!14] (O) -- ({0.42*cos(85)}, {0.42*sin(85)}) arc (85:130:0.42) -- cycle;
+
+    % Raggi vettori
+    \draw[line width=0.95pt, primaryBlue!85] (O) -- (P);
+    \draw[line width=0.95pt, primaryBlue!85] (O) -- (Q);
+    \draw[line width=0.95pt, accentTeal!90] (O) -- (R);
+
+    % Corde congruenti PQ e RA
+    \draw[line width=1.7pt, alertRed] (P) -- (Q);
+    \draw[line width=1.7pt, alertRed] (R) -- (A);
+
+    % Archi per gli angoli
+    \draw[line width=1.0pt, accentTeal] (0.42,0) arc (0:45:0.42);
+    \node at ({0.56*cos(22.5)}, {0.56*sin(22.5)}) [font=\footnotesize\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt, rounded corners=1pt] {$\alpha - \beta$};
+
+    \draw[line width=1.0pt, accentTeal] ({0.42*cos(85)}, {0.42*sin(85)}) arc (85:130:0.42);
+    \node at ({0.58*cos(107.5)}, {0.58*sin(107.5)}) [font=\footnotesize\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt, rounded corners=1pt] {$\alpha - \beta$};
+
+    \draw[line width=0.8pt, examplePurple, dashed] (0.24,0) arc (0:85:0.24);
+    \node at ({0.30*cos(64)}, {0.30*sin(64)}) [font=\footnotesize\bfseries, color=examplePurple, fill=white, fill opacity=0.9, text opacity=1, inner sep=0.8pt, rounded corners=1pt] {$\beta$};
+
+    % Punti marcati sulla circonferenza
+    \fill[alertRed] (A) circle (1.8pt);
+    \fill[alertRed] (R) circle (1.8pt);
+    \fill[alertRed] (Q) circle (1.8pt);
+    \fill[alertRed] (P) circle (1.8pt);
+
+    % Etichette dei punti con Halo Shield
+    \node at (1.17, -0.15) [font=\small\bfseries, color=primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$A(1, 0)$};
+    \node at (1.16, 0.80) [font=\footnotesize\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$R(\cos(\alpha-\beta),\sin(\alpha-\beta))$};
+    \node at (0.22, 1.15) [font=\footnotesize\bfseries, color=primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$Q(\cos\beta, \sin\beta)$};
+    \node at (-0.98, 0.92) [font=\footnotesize\bfseries, color=primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$P(\cos\alpha, \sin\alpha)$};
+
+    % Etichetta congruenza corde
+    \node at (-0.75, -0.68) [font=\small\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=2pt, rounded corners=2pt, draw=alertRed!40] {$\overline{PQ} = \overline{RA}$};
+\end{tikzpicture}
+\caption{Seconda dimostrazione della formula di sottrazione del coseno (Tavola 34): le corde rosse $\overline{PQ}$ e $\overline{RA}$ sottendono il medesimo angolo al centro $\alpha - \beta$ sulla circonferenza unitaria; imponendo $\overline{PQ}^2 = \overline{RA}^2$ si ricava $\cos(\alpha-\beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta$.}
+\label{fig:seconda_dimostrazione_corde_4f}
+\end{figure}
+
+\section{Derivazione Completa delle Formule di Addizione e Sottrazione di Seno e Coseno (Tavola 34)}
+
+A partire dall'identit\`a fondamentale $\cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta$ appena dimostrata con due metodi indipendenti, si deducono immediatamente le altre tre formule di addizione e sottrazione per seno e coseno sfruttando le propriet\`a di parit\`a/disparit\`a e gli angoli complementari (Tavola 34).
+
+\begin{teorema}[Formule di Addizione e Sottrazione di Seno e Coseno (Tavola 34)]
+Per ogni coppia di angoli reali $\alpha, \beta \in \mathbb{R}$ valgono le seguenti quattro identit\`a goniometriche:
+\begin{align}
+    \cos(\alpha - \beta) &= \cos\alpha\cos\beta + \sin\alpha\sin\beta, \\
+    \cos(\alpha + \beta) &= \cos\alpha\cos\beta - \sin\alpha\sin\beta, \\
+    \sin(\alpha + \beta) &= \sin\alpha\cos\beta + \cos\alpha\sin\beta, \\
+    \sin(\alpha - \beta) &= \sin\alpha\cos\beta - \cos\alpha\sin\beta.
+\end{align}
+\end{teorema}
+
+\begin{dimostrazione}[Deduzione Algebrica delle Tre Formule Derivate (Tavola 34)]
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Formula di addizione del coseno $\cos(\alpha + \beta)$:}\\
+    Riscriviamo la somma come differenza con l'angolo opposto $-\beta$ e applichiamo la formula di sottrazione del coseno, ricordando che il coseno \`e una funzione pari ($\cos(-\beta) = \cos\beta$) e il seno \`e una funzione dispari ($\sin(-\beta) = -\sin\beta$):
+    \begin{align}
+        \cos(\alpha + \beta) &= \cos\bigl(\alpha - (-\beta)\bigr) \\
+        &= \cos\alpha\cos(-\beta) + \sin\alpha\sin(-\beta) \\
+        &= \mathbf{\cos\alpha\cos\beta - \sin\alpha\sin\beta}.
+    \end{align}
+
+    \item \textbf{Formula di addizione del seno $\sin(\alpha + \beta)$:}\\
+    Ricordando dagli angoli complementari (Tavola 30) che $\sin\theta = \cos\left(\frac{\pi}{2} - \theta\right)$ e $\cos\left(\frac{\pi}{2} - \alpha\right) = \sin\alpha$, $\sin\left(\frac{\pi}{2} - \alpha\right) = \cos\alpha$, applichiamo la formula di sottrazione del coseno raggruppando $\left(\frac{\pi}{2} - \alpha\right)$ come primo angolo:
+    \begin{align}
+        \sin(\alpha + \beta) &= \cos\left(\frac{\pi}{2} - (\alpha + \beta)\right) = \cos\left(\left(\frac{\pi}{2} - \alpha\right) - \beta\right) \\
+        &= \underbrace{\cos\left(\frac{\pi}{2} - \alpha\right)}_{\sin\alpha}\cos\beta + \underbrace{\sin\left(\frac{\pi}{2} - \alpha\right)}_{\cos\alpha}\sin\beta \\
+        &= \mathbf{\sin\alpha\cos\beta + \cos\alpha\sin\beta}.
+    \end{align}
+
+    \item \textbf{Formula di sottrazione del seno $\sin(\alpha - \beta)$:}\\
+    Sostituendo $\beta$ con $-\beta$ nella formula di addizione del seno appena ottenuta:
+    \begin{align}
+        \sin(\alpha - \beta) &= \sin\bigl(\alpha + (-\beta)\bigr) \\
+        &= \sin\alpha\cos(-\beta) + \cos\alpha\sin(-\beta) \\
+        &= \mathbf{\sin\alpha\cos\beta - \cos\alpha\sin\beta}.
+    \end{align}
+\end{enumerate}
+\end{dimostrazione}
+
+\begin{metodo}[Quadro Sinottico Compatto -- Regola Mnemonica dei Segni (Tavola 34)]
+Come evidenziato nel riquadro finale della Tavola 34, le quattro identit\`a si riassumono in forma compatta:
+\begin{align}
+    \sin(\alpha \pm \beta) &= \sin\alpha\cos\beta \pm \cos\alpha\sin\beta && \text{(funzioni \textbf{miste}, segno \textbf{concorde})} \\
+    \cos(\alpha \pm \beta) &= \cos\alpha\cos\beta \mp \sin\alpha\sin\beta && \text{(funzioni \textbf{omogenee}, segno \textbf{discorde})}
+\end{align}
+\end{metodo}
+
+\section{Formule di Addizione e Sottrazione della Tangente (Tavola 35)}
+
+Alla Tavola 35 del quaderno vengono ricavate le formule di addizione e sottrazione per la funzione tangente a partire dalla seconda relazione fondamentale $\tan\theta = \frac{\sin\theta}{\cos\theta}$, prestando particolare attenzione alle \textbf{Condizioni di Esistenza (C.E.)}.
+
+\begin{teorema}[Formule di Addizione e Sottrazione della Tangente (Tavola 35)]
+Per ogni coppia di angoli $\alpha, \beta \in \mathbb{R}$ compatibili con le Condizioni di Esistenza, valgono le seguenti identit\`a:
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Formula di addizione della tangente:}
+    \begin{equation}
+        \mathbf{\tan(\alpha + \beta) = \frac{\tan\alpha + \tan\beta}{1 - \tan\alpha\tan\beta}}
+        \qquad \text{con C.E.: } \alpha, \beta, \alpha + \beta \neq \frac{\pi}{2} + k\pi \; (k \in \mathbb{Z}).
+    \end{equation}
+    \item \textbf{Formula di sottrazione della tangente:}
+    \begin{equation}
+        \mathbf{\tan(\alpha - \beta) = \frac{\tan\alpha - \tan\beta}{1 + \tan\alpha\tan\beta}}
+        \qquad \text{con C.E.: } \alpha, \beta, \alpha - \beta \neq \frac{\pi}{2} + k\pi \; (k \in \mathbb{Z}).
+    \end{equation}
+\end{enumerate}
+\end{teorema}
+
+\begin{dimostrazione}[Dimostrazione per Divisione per $\cos\alpha\cos\beta \neq 0$ (Tavola 35)]
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Dimostrazione di $\tan(\alpha + \beta)$:}\\
+    Sotto le condizioni $\alpha, \beta, \alpha + \beta \neq \frac{\pi}{2} + k\pi$ ($k \in \mathbb{Z}$), esistono sia $\tan\alpha$, sia $\tan\beta$, sia $\tan(\alpha + \beta)$, e risulta in particolare $\cos\alpha \neq 0$, $\cos\beta \neq 0$ e $\cos(\alpha + \beta) \neq 0$. Applicando la definizione di tangente e le formule di addizione di seno e coseno:
+    \begin{equation}
+        \tan(\alpha + \beta) = \frac{\sin(\alpha + \beta)}{\cos(\alpha + \beta)} = \frac{\sin\alpha\cos\beta + \cos\alpha\sin\beta}{\cos\alpha\cos\beta - \sin\alpha\sin\beta}.
+    \end{equation}
+    Poich\'e $\cos\alpha\cos\beta \neq 0$, dividiamo sia il numeratore sia il denominatore per il prodotto $\cos\alpha\cos\beta$ (propriet\`a invariantiva delle frazioni):
+    \begin{align}
+        \tan(\alpha + \beta) &= \frac{\dfrac{\sin\alpha\cos\beta + \cos\alpha\sin\beta}{\cos\alpha\cos\beta}}{\dfrac{\cos\alpha\cos\beta - \sin\alpha\sin\beta}{\cos\alpha\cos\beta}}
+        = \frac{\dfrac{\sin\alpha\,\cancel{\cos\beta}}{\cos\alpha\,\cancel{\cos\beta}} + \dfrac{\cancel{\cos\alpha}\,\sin\beta}{\cancel{\cos\alpha}\,\cos\beta}}{\dfrac{\cancel{\cos\alpha\cos\beta}}{\cancel{\cos\alpha\cos\beta}} - \dfrac{\sin\alpha}{\cos\alpha}\cdot\dfrac{\sin\beta}{\cos\beta}} \\[4pt]
+        &= \mathbf{\frac{\tan\alpha + \tan\beta}{1 - \tan\alpha\tan\beta}}.
+    \end{align}
+    Si osserva che la condizione $\cos(\alpha + \beta) \neq 0$ garantisce automaticamente che il denominatore finale $1 - \tan\alpha\tan\beta$ sia diverso da zero.
+
+    \item \textbf{Dimostrazione di $\tan(\alpha - \beta)$:}\\
+    Sostituendo $\beta$ con $-\beta$ nella formula di addizione e sfruttando la disparit\`a della tangente ($\tan(-\beta) = -\tan\beta$), sotto le C.E. $\alpha, \beta, \alpha - \beta \neq \frac{\pi}{2} + k\pi$ ($k \in \mathbb{Z}$), si ottiene:
+    \begin{equation}
+        \tan(\alpha - \beta) = \tan\bigl(\alpha + (-\beta)\bigr) = \frac{\tan\alpha + \tan(-\beta)}{1 - \tan\alpha\tan(-\beta)} = \mathbf{\frac{\tan\alpha - \tan\beta}{1 + \tan\alpha\tan\beta}}.
+    \end{equation}
+\end{enumerate}
+\end{dimostrazione}
+
+\begin{metodo}[Forma Compatta per la Tangente (Tavola 35)]
+Le due identit\`a possono essere memorizzate con un'unica espressione compatta:
+\begin{equation}
+    \tan(\alpha \pm \beta) = \frac{\tan\alpha \pm \tan\beta}{1 \mp \tan\alpha\tan\beta}, \qquad \text{C.E.: } \alpha, \beta, \alpha \pm \beta \neq \frac{\pi}{2} + k\pi \; (k \in \mathbb{Z}).
+\end{equation}
+Al numeratore il segno \`e \textbf{concorde} con quello dell'argomento $(\alpha \pm \beta)$, mentre al denominatore il segno \`e \textbf{discorde}.
+\end{metodo}
+
+\begin{esempio}[Calcolo Esatto di $\tan 75^\circ$ tramite la Formula di Addizione]
+Scrivendo $75^\circ = 45^\circ + 30^\circ$ (entrambi angoli notevoli con $\tan 45^\circ = 1$ e $\tan 30^\circ = \frac{\sqrt{3}}{3}$), si ottiene:
+\begin{align}
+    \tan 75^\circ &= \tan(45^\circ + 30^\circ) = \frac{\tan 45^\circ + \tan 30^\circ}{1 - \tan 45^\circ\tan 30^\circ} = \frac{1 + \frac{\sqrt{3}}{3}}{1 - 1\cdot\frac{\sqrt{3}}{3}} = \frac{3 + \sqrt{3}}{3 - \sqrt{3}} \\
+    &= \frac{(3 + \sqrt{3})^2}{(3 - \sqrt{3})(3 + \sqrt{3})} = \frac{9 + 6\sqrt{3} + 3}{9 - 3} = \frac{12 + 6\sqrt{3}}{6} = \mathbf{2 + \sqrt{3}}.
+\end{align}
+\end{esempio}
 
 \end{document}
