@@ -452,6 +452,7 @@
       <a href="#sec-simulatore">Simulatore Interattivo</a>
       <a href="#sec-problemi">Problemi dal Testo</a>
       <a href="#sec-stato-propagazione">Stato &amp; Propagazione</a>
+      <a href="#sec-primo-principio">Lavoro &amp; 1° Principio</a>
     </div>
   </nav>
 
@@ -1937,6 +1938,264 @@
           drawCond();
         })();
       </script>
+    </section>
+
+    <!-- Sezione 9: Lavoro Termodinamico e Primo Principio della Termodinamica (Tavole 22-23) -->
+    <section id="sec-primo-principio">
+      <h2>9. Lavoro Termodinamico e Primo Principio della Termodinamica (Tavole 22–23)</h2>
+      <p>Alle Tavole 22 e 23 del quaderno di classe 4B viene introdotto il calcolo geometrico del <strong>lavoro termodinamico</strong> nel piano di Clapeyron $(V, p)$, la definizione microscopica di <strong>energia interna</strong> $U$ e il <strong>Primo Principio della Termodinamica</strong> con le sue applicazioni fondamentali alle trasformazioni isocore e isoterme.</p>
+
+      <!-- Card 1: Lavoro Termodinamico nel Piano di Clapeyron -->
+      <div class="card">
+        <div class="card-title">Il Lavoro Termodinamico nel Piano di Clapeyron $(V, p)$ — Tavola 22</div>
+        <p>Quando un gas in un cilindro con pistone mobile passa da uno stato iniziale $A$ a uno stato finale $B$, compie un lavoro $L > 0$ se si espande ($\Delta V > 0$) o subisce un lavoro ($L < 0$) se viene compresso ($\Delta V < 0$). Nel piano $(V, p)$ il lavoro coincide sempre con l'<strong>area sottesa dalla trasformazione</strong>:</p>
+        <ul>
+          <li><strong>1. Trasformazione Isobara ($p = p_0 = \text{cost.}$):</strong>
+            $$\mathbf{L = p_0 \cdot \Delta V = p_0 \cdot (V_B - V_A)}$$
+            Corrisponde esattamente all'<strong>area del rettangolo</strong> di base $\Delta V$ e altezza $p_0$.
+          </li>
+          <li style="margin-top:10px;"><strong>2. Trasformazione a Pressione Variabile (Metodo delle Suddivisioni):</strong>
+            Suddividendo l'intervallo di volume $[V_A, V_B]$ in $n$ intervallini $\Delta V_1, \Delta V_2, \dots, \Delta V_n$ sempre più piccoli, in ciascuno dei quali la pressione $p_i$ può considerarsi costante, il lavoro è la somma delle aree dei singoli rettangoli elementari:
+            $$\mathbf{L = p_1 \cdot \Delta V_1 + p_2 \cdot \Delta V_2 + \dots + p_n \cdot \Delta V_n}$$
+            Al diminuire dell'ampiezza degli intervallini $\Delta V_i$, tale somma coincide geometricamente con l'<strong>area sottesa dalla curva</strong> tra $V_A$ e $V_B$.
+          </li>
+          <li style="margin-top:10px;"><strong>3. Trasformazione Isocora ($V = \text{cost.}$, $\Delta V = 0$):</strong>
+            Nel piano $(V, p)$ è un segmento verticale di base nulla: il pistone non si sposta e il lavoro è nullo:
+            $$\mathbf{L = 0}$$
+          </li>
+          <li style="margin-top:10px;"><strong>4. Trasformazione Isoterma ($T = \text{cost.}$):</strong>
+            Nel piano $(V, p)$ è un arco di <strong>iperbole equilatera</strong> ($p \cdot V = nRT = \text{cost.}$). L'area sottesa tra $V_A$ e $V_B$ è data dalla formula operativa:
+            $$\mathbf{L = n \, R \, T \, \ln\!\left(\frac{V_B}{V_A}\right)}$$
+          </li>
+        </ul>
+
+        <!-- Griglia 2x2 SVG dei 4 casi nel Piano (V, p) — Tema Chiaro #FFFFFF -->
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:16px; margin-top:20px;">
+          <!-- SVG 1: Isobara -->
+          <svg viewBox="0 0 380 240" style="width:100%; height:auto; background:#FFFFFF; border:1px solid #CBD5E1; border-radius:8px; font-family:system-ui, sans-serif;">
+            <rect x="0" y="0" width="380" height="240" fill="#FFFFFF"/>
+            <text x="190" y="22" font-size="13" font-weight="bold" fill="#DC2626" text-anchor="middle">1. Trasformazione Isobara (p = p₀)</text>
+            <!-- Area sottesa -->
+            <rect x="95" y="75" width="200" height="130" fill="#FED7AA" fill-opacity="0.7"/>
+            <!-- Assi -->
+            <line x1="30" y1="205" x2="355" y2="205" stroke="#0F172A" stroke-width="1.6"/>
+            <polygon points="353,201 364,205 353,209" fill="#0F172A"/>
+            <text x="368" y="209" font-size="12" font-weight="bold" fill="#0F172A">V</text>
+            <line x1="45" y1="220" x2="45" y2="38" stroke="#0F172A" stroke-width="1.6"/>
+            <polygon points="41,40 45,29 49,40" fill="#0F172A"/>
+            <text x="53" y="40" font-size="12" font-weight="bold" fill="#0F172A">p</text>
+            <!-- Proiezioni -->
+            <line x1="45" y1="75" x2="95" y2="75" stroke="#184C78" stroke-dasharray="4,4"/>
+            <line x1="95" y1="75" x2="95" y2="205" stroke="#64748B" stroke-dasharray="4,4"/>
+            <line x1="295" y1="75" x2="295" y2="205" stroke="#64748B" stroke-dasharray="4,4"/>
+            <!-- Segmento isobaro A -> B -->
+            <line x1="95" y1="75" x2="295" y2="75" stroke="#184C78" stroke-width="2.6"/>
+            <polygon points="195,70 207,75 195,80" fill="#184C78"/>
+            <circle cx="95" cy="75" r="4" fill="#184C78"/>
+            <circle cx="295" cy="75" r="4" fill="#184C78"/>
+            <!-- Etichette con Halo Shield -->
+            <text x="38" y="79" font-size="12" font-weight="bold" fill="#184C78" text-anchor="end">p₀</text>
+            <text x="86" y="66" font-size="12" font-weight="bold" fill="#0F172A">A</text>
+            <text x="298" y="66" font-size="12" font-weight="bold" fill="#0F172A">B</text>
+            <text x="95" y="222" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">V_A</text>
+            <text x="295" y="222" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">V_B</text>
+            <text x="195" y="226" font-size="11.5" font-weight="bold" fill="#184C78" text-anchor="middle">← ΔV →</text>
+            <rect x="135" y="128" width="120" height="24" fill="#FFFFFF" fill-opacity="0.92" rx="4" stroke="#EA580C" stroke-width="1"/>
+            <text x="195" y="144" font-size="12.5" font-weight="bold" fill="#DC2626" text-anchor="middle">L = p₀ · ΔV</text>
+          </svg>
+
+          <!-- SVG 2: Pressione Variabile -->
+          <svg viewBox="0 0 380 240" style="width:100%; height:auto; background:#FFFFFF; border:1px solid #CBD5E1; border-radius:8px; font-family:system-ui, sans-serif;">
+            <rect x="0" y="0" width="380" height="240" fill="#FFFFFF"/>
+            <text x="190" y="22" font-size="13" font-weight="bold" fill="#DC2626" text-anchor="middle">2. Pressione Variabile (Area Sottesa)</text>
+            <!-- Area sottesa (poligono analitico) -->
+            <polygon points="85,205 85,105 105,82 125,74 145,88 165,108 185,112 205,98 225,78 245,65 265,62 285,72 305,88 305,205" fill="#FED7AA" fill-opacity="0.7"/>
+            <!-- Rettangoli elementari tratteggiati Delta V_i -->
+            <rect x="85" y="94" width="24" height="111" fill="none" stroke="#DC2626" stroke-width="1" stroke-dasharray="3,2"/>
+            <rect x="109" y="76" width="24" height="129" fill="none" stroke="#DC2626" stroke-width="1" stroke-dasharray="3,2"/>
+            <rect x="133" y="84" width="24" height="121" fill="none" stroke="#DC2626" stroke-width="1" stroke-dasharray="3,2"/>
+            <rect x="157" y="106" width="24" height="99" fill="none" stroke="#DC2626" stroke-width="1" stroke-dasharray="3,2"/>
+            <!-- Assi -->
+            <line x1="30" y1="205" x2="355" y2="205" stroke="#0F172A" stroke-width="1.6"/>
+            <polygon points="353,201 364,205 353,209" fill="#0F172A"/>
+            <text x="368" y="209" font-size="12" font-weight="bold" fill="#0F172A">V</text>
+            <line x1="45" y1="220" x2="45" y2="38" stroke="#0F172A" stroke-width="1.6"/>
+            <polygon points="41,40 45,29 49,40" fill="#0F172A"/>
+            <text x="53" y="40" font-size="12" font-weight="bold" fill="#0F172A">p</text>
+            <!-- Curva liscia -->
+            <polyline points="85,105 105,82 125,74 145,88 165,108 185,112 205,98 225,78 245,65 265,62 285,72 305,88" fill="none" stroke="#184C78" stroke-width="2.6"/>
+            <line x1="305" y1="88" x2="305" y2="205" stroke="#64748B" stroke-dasharray="4,4"/>
+            <circle cx="85" cy="105" r="4" fill="#184C78"/>
+            <circle cx="305" cy="88" r="4" fill="#184C78"/>
+            <text x="74" y="99" font-size="12" font-weight="bold" fill="#0F172A">A</text>
+            <text x="311" y="84" font-size="12" font-weight="bold" fill="#0F172A">B</text>
+            <text x="85" y="222" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">V_A</text>
+            <text x="305" y="222" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">V_B</text>
+            <text x="140" y="222" font-size="10.5" font-weight="bold" fill="#DC2626" text-anchor="middle">ΔV₁ ΔV₂ ...</text>
+            <rect x="190" y="138" width="110" height="24" fill="#FFFFFF" fill-opacity="0.92" rx="4" stroke="#EA580C" stroke-width="1"/>
+            <text x="245" y="154" font-size="11.5" font-weight="bold" fill="#DC2626" text-anchor="middle">L = area sottesa</text>
+          </svg>
+
+          <!-- SVG 3: Isocora -->
+          <svg viewBox="0 0 380 240" style="width:100%; height:auto; background:#FFFFFF; border:1px solid #CBD5E1; border-radius:8px; font-family:system-ui, sans-serif;">
+            <rect x="0" y="0" width="380" height="240" fill="#FFFFFF"/>
+            <text x="190" y="22" font-size="13" font-weight="bold" fill="#DC2626" text-anchor="middle">3. Trasformazione Isocora (ΔV = 0)</text>
+            <!-- Assi -->
+            <line x1="30" y1="205" x2="355" y2="205" stroke="#0F172A" stroke-width="1.6"/>
+            <polygon points="353,201 364,205 353,209" fill="#0F172A"/>
+            <text x="368" y="209" font-size="12" font-weight="bold" fill="#0F172A">V</text>
+            <line x1="45" y1="220" x2="45" y2="38" stroke="#0F172A" stroke-width="1.6"/>
+            <polygon points="41,40 45,29 49,40" fill="#0F172A"/>
+            <text x="53" y="40" font-size="12" font-weight="bold" fill="#0F172A">p</text>
+            <!-- Segmento verticale isocoro -->
+            <line x1="150" y1="165" x2="150" y2="205" stroke="#94A3B8" stroke-dasharray="4,4"/>
+            <line x1="150" y1="165" x2="150" y2="65" stroke="#184C78" stroke-width="2.6"/>
+            <polygon points="145,118 150,106 155,118" fill="#184C78"/>
+            <circle cx="150" cy="165" r="4" fill="#184C78"/>
+            <circle cx="150" cy="65" r="4" fill="#184C78"/>
+            <text x="135" y="170" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="end">A</text>
+            <text x="135" y="70" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="end">B</text>
+            <text x="150" y="222" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">V_A = V_B</text>
+            <rect x="215" y="102" width="90" height="28" fill="#FFFFFF" fill-opacity="0.95" rx="5" stroke="#DC2626" stroke-width="1.4"/>
+            <text x="260" y="121" font-size="13.5" font-weight="bold" fill="#DC2626" text-anchor="middle">L = 0</text>
+          </svg>
+
+          <!-- SVG 4: Isoterma (Iperbole Equilatera Analitica p = k/V) -->
+          <svg viewBox="0 0 380 240" style="width:100%; height:auto; background:#FFFFFF; border:1px solid #CBD5E1; border-radius:8px; font-family:system-ui, sans-serif;">
+            <rect x="0" y="0" width="380" height="240" fill="#FFFFFF"/>
+            <text x="190" y="22" font-size="13" font-weight="bold" fill="#DC2626" text-anchor="middle">4. Trasformazione Isoterma (T = cost.)</text>
+            <!-- Area sottesa dall'iperbole analitica tra x=95 (A) e x=295 (B) -->
+            <polygon points="95,205 95,55 105,80 115,97.9 125,111.3 135,121.7 145,130 160,139.8 175,147.3 195,155 215,160.9 235,165.5 255,169.3 275,172.4 295,175 295,205" fill="#FED7AA" fill-opacity="0.7"/>
+            <!-- Assi -->
+            <line x1="30" y1="205" x2="355" y2="205" stroke="#0F172A" stroke-width="1.6"/>
+            <polygon points="353,201 364,205 353,209" fill="#0F172A"/>
+            <text x="368" y="209" font-size="12" font-weight="bold" fill="#0F172A">V</text>
+            <line x1="45" y1="220" x2="45" y2="38" stroke="#0F172A" stroke-width="1.6"/>
+            <polygon points="41,40 45,29 49,40" fill="#0F172A"/>
+            <text x="53" y="40" font-size="12" font-weight="bold" fill="#0F172A">p</text>
+            <!-- Curva iperbole equilatera analitica -->
+            <polyline points="90,38.3 95,55 105,80 115,97.9 125,111.3 135,121.7 145,130 160,139.8 175,147.3 195,155 215,160.9 235,165.5 255,169.3 275,172.4 295,175 315,177.2 330,178.7" fill="none" stroke="#184C78" stroke-width="2.6"/>
+            <line x1="95" y1="55" x2="95" y2="205" stroke="#64748B" stroke-dasharray="4,4"/>
+            <line x1="295" y1="175" x2="295" y2="205" stroke="#64748B" stroke-dasharray="4,4"/>
+            <circle cx="95" cy="55" r="4" fill="#184C78"/>
+            <circle cx="295" cy="175" r="4" fill="#184C78"/>
+            <text x="104" y="55" font-size="12" font-weight="bold" fill="#0F172A">A</text>
+            <text x="295" y="165" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">B</text>
+            <text x="95" y="222" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">V_A</text>
+            <text x="295" y="222" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">V_B</text>
+            <rect x="160" y="72" width="175" height="28" fill="#FFFFFF" fill-opacity="0.95" rx="5" stroke="#DC2626" stroke-width="1.3"/>
+            <text x="247" y="90" font-size="12" font-weight="bold" fill="#DC2626" text-anchor="middle">L = n·R·T·ln(V_B / V_A)</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Card 2: Energia Interna U e Primo Principio della Termodinamica -->
+      <div class="card">
+        <div class="card-title">L'Energia Interna $U$ e il Primo Principio della Termodinamica — Tavole 22–23</div>
+        <p><strong>Definizione di Energia Interna ($U$):</strong> L'energia interna di un corpo è la somma dell'energia cinetica di agitazione termica (valutata nel sistema di riferimento del centro di massa) e dell'energia potenziale di interazione (in assenza di forze conservative esterne) di tutte le particelle costituenti:</p>
+        <p>$$\mathbf{U = \sum K_i + \sum U_i}$$</p>
+        <p>Nel caso di un <strong>gas perfetto</strong>, le forze intermolecolari sono trascurabili ($\sum U_i = 0$) e l'energia interna coincide con la somma delle energie cinetiche delle $N$ particelle:</p>
+        <p>$$\mathbf{U = \sum K_i = N \cdot K_m}$$</p>
+        <p>dove $K_m$ è l'<strong>energia cinetica media</strong> di ciascuna particella, che dipende <strong>esclusivamente dalla temperatura assoluta $T$</strong>.</p>
+
+        <!-- SVG Cilindro con pistone mobile riscaldato dal basso -->
+        <div style="margin: 18px 0; text-align: center;">
+          <svg viewBox="0 0 640 240" style="width:100%; max-width:600px; height:auto; background:#FFFFFF; border:1px solid #CBD5E1; border-radius:8px; font-family:system-ui, sans-serif;">
+            <rect x="0" y="0" width="640" height="240" fill="#FFFFFF"/>
+            <!-- Cilindro -->
+            <rect x="75" y="95" width="130" height="90" fill="#DBEAFE" fill-opacity="0.65"/>
+            <polyline points="75,45 75,185 205,185 205,45" fill="none" stroke="#991B1B" stroke-width="3"/>
+            <!-- Particelle di gas -->
+            <circle cx="100" cy="120" r="2.5" fill="#184C78"/>
+            <circle cx="130" cy="155" r="2.5" fill="#184C78"/>
+            <circle cx="165" cy="115" r="2.5" fill="#184C78"/>
+            <circle cx="180" cy="160" r="2.5" fill="#184C78"/>
+            <circle cx="115" cy="170" r="2.5" fill="#184C78"/>
+            <circle cx="155" cy="145" r="2.5" fill="#184C78"/>
+            <!-- Pistone mobile -->
+            <rect x="77" y="78" width="126" height="17" fill="#CBD5E1" stroke="#0F172A" stroke-width="1.6"/>
+            <line x1="133" y1="78" x2="133" y2="28" stroke="#0F172A" stroke-width="2.4"/>
+            <line x1="147" y1="78" x2="147" y2="28" stroke="#0F172A" stroke-width="2.4"/>
+            <!-- Freccia Lavoro L -->
+            <line x1="175" y1="72" x2="175" y2="30" stroke="#16A34A" stroke-width="3"/>
+            <polygon points="169,34 175,20 181,34" fill="#16A34A"/>
+            <text x="190" y="42" font-size="12.5" font-weight="bold" fill="#16A34A">L (lavoro compiuto)</text>
+            <!-- Resistenza / Fiamma e Calore Q -->
+            <polyline points="82,196 92,190 102,202 112,190 122,202 132,190 142,202 152,190 162,202 172,190 182,202 192,190 198,196" fill="none" stroke="#DC2626" stroke-width="2"/>
+            <line x1="110" y1="226" x2="110" y2="207" stroke="#DC2626" stroke-width="2.6"/>
+            <polygon points="105,210 110,200 115,210" fill="#DC2626"/>
+            <line x1="170" y1="226" x2="170" y2="207" stroke="#DC2626" stroke-width="2.6"/>
+            <polygon points="165,210 170,200 175,210" fill="#DC2626"/>
+            <text x="140" y="228" font-size="13" font-weight="bold" fill="#DC2626" text-anchor="middle">Q</text>
+            <!-- Etichetta Delta U -->
+            <rect x="103" y="128" width="74" height="22" fill="#FFFFFF" fill-opacity="0.92" rx="4" stroke="#184C78" stroke-width="1"/>
+            <text x="140" y="143" font-size="12" font-weight="bold" fill="#184C78" text-anchor="middle">Gas (ΔU)</text>
+            <!-- Riquadro Bilancio Energetico -->
+            <rect x="275" y="48" width="335" height="145" fill="#F8FAFC" stroke="#184C78" stroke-width="1.6" rx="8"/>
+            <text x="442" y="74" font-size="13.5" font-weight="bold" fill="#184C78" text-anchor="middle">Primo Principio della Termodinamica</text>
+            <text x="442" y="102" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">Q = L + ΔU   ⇔   ΔU = Q − L</text>
+            <text x="292" y="130" font-size="12" fill="#334155">• Q = calore assorbito dal sistema (J)</text>
+            <text x="292" y="152" font-size="12" fill="#334155">• L = lavoro compiuto dal sistema sull'ambiente (J)</text>
+            <text x="292" y="174" font-size="12" fill="#334155">• ΔU = variazione di energia interna del sistema (J)</text>
+          </svg>
+        </div>
+
+        <p><strong>Enunciato del Primo Principio della Termodinamica:</strong> La variazione $\Delta U$ dell'energia interna di ogni sistema termodinamico, qualunque sia la trasformazione che esso subisce, è uguale alla differenza fra la quantità di calore $Q$ che il sistema assorbe dall'ambiente e il lavoro $L$ che compie sull'ambiente:</p>
+        <p>$$\mathbf{Q = L + \Delta U} \qquad \Longleftrightarrow \qquad \mathbf{\Delta U = Q - L}$$</p>
+      </div>
+
+      <!-- Card 3: Applicazioni del Primo Principio -->
+      <div class="card">
+        <div class="card-title">Applicazioni del Primo Principio alle Trasformazioni Fondamentali — Tavola 23</div>
+        <ul>
+          <li><strong>1° Caso — Trasformazione Isocora ($\Delta V = 0 \implies L = 0$):</strong>
+            Sostituendo $L = 0$ in $\Delta U = Q - L$, si ottiene:
+            $$\mathbf{\Delta U = Q}$$
+            <em>Tutto il calore fornito al sistema si trasforma integralmente in aumento dell'energia interna</em> (e quindi della temperatura).
+          </li>
+          <li style="margin-top:12px;"><strong>2° Caso — Trasformazione Isoterma di un Gas Perfetto ($T = \text{cost.} \implies \Delta U = 0$):</strong>
+            Poiché per un gas perfetto $U$ dipende solo da $T$, a temperatura costante la variazione di energia interna è nulla ($\Delta U = 0$). Sostituendo in $\Delta U = Q - L$, si ottiene:
+            $$\mathbf{Q = L}$$
+            <em>Tutto il calore fornito al gas viene integralmente convertito in lavoro compiuto dal gas sull'ambiente</em> ($Q = L = n R T \ln\frac{V_B}{V_A}$).
+          </li>
+        </ul>
+
+        <!-- Tabella Riepilogativa -->
+        <table style="width:100%; border-collapse:collapse; margin-top:16px; font-size:0.93rem;">
+          <thead>
+            <tr style="background:#F1F5F9; border-bottom:2px solid #CBD5E1; text-align:left;">
+              <th style="padding:10px;">Trasformazione</th>
+              <th style="padding:10px;">Condizione</th>
+              <th style="padding:10px;">Lavoro $L$</th>
+              <th style="padding:10px;">$\Delta U$</th>
+              <th style="padding:10px;">Primo Principio ($\Delta U = Q - L$)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #E2E8F0;">
+              <td style="padding:10px; font-weight:700; color:#184C78;">Isobara</td>
+              <td style="padding:10px;">$p = p_0$</td>
+              <td style="padding:10px;">$p_0 (V_B - V_A)$</td>
+              <td style="padding:10px;">$\neq 0$</td>
+              <td style="padding:10px;">$Q = \Delta U + p_0 \Delta V$</td>
+            </tr>
+            <tr style="border-bottom:1px solid #E2E8F0; background:#F8FAFC;">
+              <td style="padding:10px; font-weight:700; color:#184C78;">Isocora</td>
+              <td style="padding:10px;">$\Delta V = 0$</td>
+              <td style="padding:10px;">$0$</td>
+              <td style="padding:10px;">$\neq 0$</td>
+              <td style="padding:10px;"><strong>$\Delta U = Q$</strong> (calore $\to$ energia interna)</td>
+            </tr>
+            <tr>
+              <td style="padding:10px; font-weight:700; color:#184C78;">Isoterma</td>
+              <td style="padding:10px;">$T = \text{cost.}$</td>
+              <td style="padding:10px;">$n R T \ln\!\left(\dfrac{V_B}{V_A}\right)$</td>
+              <td style="padding:10px;">$0$</td>
+              <td style="padding:10px;"><strong>$Q = L$</strong> (calore $\to$ lavoro)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
   </div>
 

@@ -372,8 +372,8 @@ Il diagramma $(V, p)$ costituisce la rappresentazione geometrica fondamentale pe
   \draw[very thick, accentGreen] (3.2, 0.6) -- (3.2, 4.6) node[above, font=\footnotesize\bfseries] {Isocora ($V = \text{cost}$)};
 
   % Asintoti cartesiani
-  \node[above, gray!70, font=\scriptsize] at (0.3, 4.8) {Asintoto $V = 0$};
-  \node[right, gray!70, font=\scriptsize] at (5.8, 0.2) {Asintoto $p = 0$};
+  \node[above, gray!70, font=\small] at (0.3, 4.8) {Asintoto $V = 0$};
+  \node[right, gray!70, font=\small] at (5.8, 0.2) {Asintoto $p = 0$};
 
   % Punti notevoli
   \fill[accentRed] (3.2, 3.2) circle (2.5pt) node[above right, font=\footnotesize, fill=white, inner sep=1pt] {$P_0$};
@@ -569,7 +569,7 @@ Joule realizz\`o un calorimetro a pareti adiabatiche isolanti al cui interno era
   \draw[thick, slateBorder!120] (-2.8, 3.5) -- (-2.8, 1.8);
   \draw[thick, fill=primaryBlue!30] (-3.1, 1.2) rectangle (-2.5, 1.8);
   \node[font=\footnotesize\bfseries, primaryBlue] at (-2.8, 1.5) {$m$};
-  \draw[->, thick, accentRed] (-3.4, 1.8) -- (-3.4, 1.0) node[midway, left, font=\scriptsize\bfseries] {$h, \, \vec{g}$};
+  \draw[->, thick, accentRed] (-3.4, 1.8) -- (-3.4, 1.0) node[midway, left, font=\small\bfseries] {$h, \, \vec{g}$};
 
   % Carrucola destra
   \draw[thick, fill=slateBorder!40] (2.5, 3.5) circle (0.3);
@@ -577,7 +577,7 @@ Joule realizz\`o un calorimetro a pareti adiabatiche isolanti al cui interno era
   \draw[thick, slateBorder!120] (2.8, 3.5) -- (2.8, 1.8);
   \draw[thick, fill=primaryBlue!30] (2.5, 1.2) rectangle (3.1, 1.8);
   \node[font=\footnotesize\bfseries, primaryBlue] at (2.8, 1.5) {$m$};
-  \draw[->, thick, accentRed] (3.4, 1.8) -- (3.4, 1.0) node[midway, right, font=\scriptsize\bfseries] {$h, \, \vec{g}$};
+  \draw[->, thick, accentRed] (3.4, 1.8) -- (3.4, 1.0) node[midway, right, font=\small\bfseries] {$h, \, \vec{g}$};
 
   % Cavi verso il tamburo centrale
   \draw[thick, slateBorder!120] (-2.2, 3.5) -- (-0.2, 2.7);
@@ -591,14 +591,14 @@ Joule realizz\`o un calorimetro a pareti adiabatiche isolanti al cui interno era
   \draw[very thick, primaryBlue] (-1.8, 1.0) -- (-1.8, -1.5) -- (1.8, -1.5) -- (1.8, 1.0);
   \draw[thick, dashed, slateBorder] (-2.0, 1.2) -- (-2.0, -1.7) -- (2.0, -1.7) -- (2.0, 1.2);
   \fill[primaryBlue!15] (-1.75, 0.7) rectangle (1.75, -1.45);
-  \node[font=\scriptsize\sffamily, primaryBlue] at (-1.0, 0.4) {Acqua ($m_w$)};
+  \node[font=\small\sffamily, primaryBlue] at (-1.0, 0.4) {Acqua ($m_w$)};
 
   % Palette rotanti sull'albero
   \draw[very thick, accentAmber] (-1.2, 0.0) -- (1.2, 0.0);
   \draw[very thick, accentAmber] (-1.2, -0.6) -- (1.2, -0.6);
   \draw[very thick, accentAmber] (-1.2, -1.1) -- (1.2, -1.1);
   \draw[->, thick, accentAmber] (0.5, 2.1) arc (0:220:0.5 and 0.2);
-  \node[right, font=\scriptsize\bfseries, accentAmber] at (0.6, 2.1) {$\omega$};
+  \node[right, font=\small\bfseries, accentAmber] at (0.6, 2.1) {$\omega$};
 
   % Termometro
   \draw[thick, fill=white] (1.2, 1.8) -- (1.2, -0.8);
@@ -606,11 +606,11 @@ Joule realizz\`o un calorimetro a pareti adiabatiche isolanti al cui interno era
   \draw[fill=accentRed] (1.15, -0.8) rectangle (1.45, -1.2);
   \draw[thick, fill=accentRed] (1.3, -1.2) circle (0.2);
   \draw[line width=1.5pt, accentRed] (1.3, -1.0) -- (1.3, 0.8);
-  \node[right, font=\scriptsize\bfseries, accentRed] at (1.5, 1.2) {Termometro ($\Delta T$)};
+  \node[right, font=\small\bfseries, accentRed] at (1.5, 1.2) {Termometro ($\Delta T$)};
 
   % Didascalie energetiche
-  \node[draw=primaryBlue, fill=white, rounded corners=2pt, font=\scriptsize\bfseries, align=center] at (-2.8, -0.3) {Lavoro gravitazionale:\\$W = 2\,mgh$};
-  \node[draw=accentAmber, fill=white, rounded corners=2pt, font=\scriptsize\bfseries, align=center] at (0, -2.2) {Dissipazione per attrito viscoso:\\$Q = W \implies \mathbf{1\,\text{cal} \approx 4{,}186\,\text{J}}$};
+  \node[draw=primaryBlue, fill=white, rounded corners=2pt, font=\small\bfseries, align=center] at (-2.8, -0.3) {Lavoro gravitazionale:\\$W = 2\,mgh$};
+  \node[draw=accentAmber, fill=white, rounded corners=2pt, font=\small\bfseries, align=center] at (0, -2.2) {Dissipazione per attrito viscoso:\\$Q = W \implies \mathbf{1\,\text{cal} \approx 4{,}186\,\text{J}}$};
 \end{tikzpicture}
 \par\vspace{1.5mm}{\small\textbf{Figura 5.1:} \textit{Apparato sperimentale del mulinello di Joule: le masse gravi $m$ scendono di una quota $h$, cedendo energia potenziale gravitazionale $W = 2mgh$. L'albero ruota vorticosamente e le palette dissipano l'energia per attrito viscoso nell'acqua, producendo un innalzamento termico $\Delta T$ misurato dal termometro.}}
 \end{center}
@@ -669,17 +669,17 @@ Quando due corpi a temperature differenti $T_1$ e $T_2$ ($T_1 < T_2$) vengono po
   % Recipiente calorimetrico
   \draw[line width=2pt, primaryBlue] (-2.5, 2.2) -- (-2.5, -0.5) -- (2.5, -0.5) -- (2.5, 2.2);
   \draw[line width=1pt, dashed, slateBorder] (-2.7, 2.4) -- (-2.7, -0.7) -- (2.7, -0.7) -- (2.7, 2.4);
-  \node[font=\tiny\sffamily, slateBorder!120] at (0, -0.9) {Isolamento adiabatico ideale ($Q_{\text{esterno}} = 0$)};
+  \node[font=\small\sffamily, slateBorder!120] at (0, -0.9) {Isolamento adiabatico ideale ($Q_{\text{esterno}} = 0$)};
 
   % Acqua 1 (fredda)
   \fill[primaryBlue!20] (-2.45, 0.8) rectangle (2.45, -0.45);
   \node[font=\footnotesize\bfseries, primaryBlue] at (-1.3, 0.2) {Massa $m_1$, Calore sp. $c_1$};
-  \node[font=\scriptsize\bfseries, primaryBlue] at (-1.3, -0.15) {Temp. iniziale $T_1$ (Fredda)};
+  \node[font=\small\bfseries, primaryBlue] at (-1.3, -0.15) {Temp. iniziale $T_1$ (Fredda)};
 
   % Corpo / Acqua 2 (calda) introdotta
   \draw[very thick, fill=accentRed!25] (0.3, 0.9) rectangle (2.1, 1.9);
   \node[font=\footnotesize\bfseries, accentRed] at (1.2, 1.55) {Massa $m_2$, Calore sp. $c_2$};
-  \node[font=\scriptsize\bfseries, accentRed] at (1.2, 1.2) {Temp. iniziale $T_2 > T_1$};
+  \node[font=\small\bfseries, accentRed] at (1.2, 1.2) {Temp. iniziale $T_2 > T_1$};
 
   % Frecce di flusso termico
   \draw[->, ultra thick, accentAmber, decorate, decoration={snake, amplitude=1.5pt, pre length=3pt, post length=3pt}] (1.2, 0.85) -- (1.2, 0.0) node[midway, right, font=\footnotesize\bfseries, accentAmber] {$Q_{\text{ceduto}}$};
@@ -712,6 +712,34 @@ Nel caso notevole in cui i corpi siano composti dalla \textbf{stessa sostanza} (
 T_{\text{eq}} = \frac{c \, (m_1 T_1 + m_2 T_2)}{c \, (m_1 + m_2)} \implies \mathbf{T_{\text{eq}} = \frac{m_1 T_1 + m_2 T_2}{m_1 + m_2}}
 \]
 La temperatura finale \`e esattamente la \textbf{media ponderata} delle temperature iniziali pesata sulle rispettive masse.
+
+
+\begin{boxlibro}[Esempi Numerici di Mescolamento ed Equivalenza Calorimetrica (Tavola 18)]
+Negli appunti di lezione alla Tavola 18 vengono svolti due casi numerici fondamentali a confronto diretto e un esercizio di equivalenza dimensionale sul calore specifico:
+\begin{enumerate}[leftmargin=2em]
+  \item \textbf{1\textdegree\ Caso — Stessa sostanza, diverse masse, differente temperatura (acqua + acqua):}\\
+  Si mescolano $m_1 = 2\,\text{kg}$ d'acqua alla temperatura $T_1 = 40\,^\circ\text{C}$ con $m_2 = 1\,\text{kg}$ d'acqua alla temperatura $T_2 = 60\,^\circ\text{C}$ (massa totale nel recipiente finale $m_{\text{tot}} = 3\,\text{kg}$):
+  \[
+  T_e = \frac{m_1 T_1 + m_2 T_2}{m_1 + m_2} = \frac{2\,\text{kg}\cdot 40\,^\circ\text{C} + 1\,\text{kg}\cdot 60\,^\circ\text{C}}{3\,\text{kg}} = \frac{140}{3}\,^\circ\text{C} \approx \mathbf{46{,}6\,^\circ\text{C}} \quad (46{,}7\,^\circ\text{C})
+  \]
+
+  \item \textbf{2\textdegree\ Caso — Diverse sostanze, diverse masse, differente temperatura (detergente + acqua):}\\
+  Si mescolano $m_1 = 2\,\text{kg}$ di detergente liquido (\textit{svelto}, calore specifico $c_1 = 3700\,\frac{\text{J}}{\text{kg}\cdot^\circ\text{C}}$) a $T_1 = 40\,^\circ\text{C}$ con $m_2 = 1\,\text{kg}$ d'acqua ($c_2 = 4186\,\frac{\text{J}}{\text{kg}\cdot^\circ\text{C}}$) a $T_2 = 60\,^\circ\text{C}$:
+  \[
+  T_e = \frac{m_1 c_1 T_1 + m_2 c_2 T_2}{m_1 c_1 + m_2 c_2} = \frac{2\,\text{kg}\cdot 3700\,\frac{\text{J}}{\text{kg}\cdot^\circ\text{C}}\cdot 40\,^\circ\text{C} + 1\,\text{kg}\cdot 4186\,\frac{\text{J}}{\text{kg}\cdot^\circ\text{C}}\cdot 60\,^\circ\text{C}}{2\,\text{kg}\cdot 3700\,\frac{\text{J}}{\text{kg}\cdot^\circ\text{C}} + 1\,\text{kg}\cdot 4186\,\frac{\text{J}}{\text{kg}\cdot^\circ\text{C}}} = \frac{547\,160}{11\,586}\,^\circ\text{C} \approx \mathbf{47{,}2\,^\circ\text{C}}
+  \]
+  Poich\'e il detergente ha un calore specifico inferiore a quello dell'acqua ($c_1 < c_2$), la sua inerzia termica \`e minore e la temperatura di equilibrio si sposta pi\`u in alto rispetto al primo caso ($47{,}2\,^\circ\text{C} > 46{,}7\,^\circ\text{C}$).
+
+  \item \textbf{Quesito c. — Equivalenza delle unit\`a del calore specifico:}
+  \begin{center}
+  \includegraphics[width=0.72\textwidth]{immagini/es_c_conversione_cal.png}
+  \end{center}
+  Ricordando che $1\,\text{cal} = 4{,}186\,\text{J} \approx 4{,}2 \cdot 10^{-3}\,\text{kJ}$, $1\,\text{g} = 10^{-3}\,\text{kg}$ e che un intervallo unitario di temperatura coincide in Celsius e in Kelvin ($\Delta T(1\,^\circ\text{C}) = \Delta T(1\,\text{K})$):
+  \[
+  1\,\frac{\text{cal}}{\text{g}\cdot^\circ\text{C}} = \frac{1 \cdot 4{,}2 \cdot 10^{-3}\,\text{kJ}}{10^{-3}\,\text{kg} \cdot \text{K}} = \mathbf{4{,}2\,\frac{\text{kJ}}{\text{kg}\cdot\text{K}}} = \mathbf{4{,}2 \cdot 10^3\,\frac{\text{J}}{\text{kg}\cdot\text{K}}}
+  \]
+\end{enumerate}
+\end{boxlibro}
 
 \section{Il Kilowattora nei Consumi Energetici e nella Pratica Civile}
 Nelle applicazioni civili, industriali e nella fatturazione dell'energia elettrica, l'unit\`a di misura del Sistema Internazionale (il Joule) risulta straordinariamente piccola. Si impiega pertanto il \textbf{Kilowattora} ($\text{kWh}$), definito come l'energia assorbita o erogata da un dispositivo della potenza costante di $1\,\text{kW}$ ($1000\,\text{W}$) per la durata di un'ora ($3600\,\text{s}$):
@@ -785,12 +813,12 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
       \draw[<->, thick, primaryBlue] (-0.3,0) -- (-0.3,2.4) node[midway, left, font=\footnotesize\bfseries] {$V_A = 5{,}0\,\text{L}$};
       \fill[accentAmber!25] (-0.2,-0.5) rectangle (2.6,0);
       \draw[thick, accentAmber] (-0.2,-0.5) rectangle (2.6,0);
-      \node[font=\scriptsize\bfseries, accentAmber!90!black] at (1.2,-0.25) {Bagno $T = 608\,\text{K}$};
-      \node[draw=primaryBlue, fill=white, rounded corners=2pt, font=\scriptsize\bfseries, primaryBlue, align=center] at (1.2,4.1) {STATO $A$ (Iniziale)\\$p_A = 10{,}0\,\text{atm}$};
+      \node[font=\small\bfseries, accentAmber!90!black] at (1.2,-0.25) {Bagno $T = 608\,\text{K}$};
+      \node[draw=primaryBlue, fill=white, rounded corners=2pt, font=\small\bfseries, primaryBlue, align=center] at (1.2,4.1) {STATO $A$ (Iniziale)\\$p_A = 10{,}0\,\text{atm}$};
     \end{scope}
 
-    \draw[->, ultra thick, accentAmber] (3.0,1.8) -- (4.2,1.8) node[midway, above, font=\scriptsize\bfseries, align=center] {Compressione\\Isoterma};
-    \node[below, font=\tiny\sffamily, slateBorder] at (3.6,1.6) {$T = \text{cost}$};
+    \draw[->, ultra thick, accentAmber] (3.0,1.8) -- (4.2,1.8) node[midway, above, font=\small\bfseries, align=center] {Compressione\\Isoterma};
+    \node[below, font=\small\sffamily, slateBorder] at (3.6,1.6) {$T = \text{cost}$};
 
     % Cilindro e pistone - Stato B (Compresso)
     \begin{scope}[shift={(4.8,0)}]
@@ -803,12 +831,12 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
       \draw[thick, slateBorder!120] (0.05,1.2) rectangle (2.35,1.5);
       \draw[ultra thick, slateBorder!120] (1.2,1.5) -- (1.2,2.8);
       \draw[ultra thick, slateBorder!120] (0.7,2.8) -- (1.7,2.8);
-      \draw[->, line width=1.5pt, accentRed] (1.2,3.5) -- (1.2,2.9) node[above, font=\scriptsize\bfseries] {$\vec{F}_{\text{ext}}$};
+      \draw[->, line width=1.5pt, accentRed] (1.2,3.5) -- (1.2,2.9) node[above, font=\small\bfseries] {$\vec{F}_{\text{ext}}$};
       \draw[<->, thick, accentRed] (-0.3,0) -- (-0.3,1.2) node[midway, left, font=\footnotesize\bfseries] {$V_B = 2{,}5\,\text{L}$};
       \fill[accentAmber!25] (-0.2,-0.5) rectangle (2.6,0);
       \draw[thick, accentAmber] (-0.2,-0.5) rectangle (2.6,0);
-      \node[font=\scriptsize\bfseries, accentAmber!90!black] at (1.2,-0.25) {Bagno $T = 608\,\text{K}$};
-      \node[draw=accentRed, fill=white, rounded corners=2pt, font=\scriptsize\bfseries, accentRed, align=center] at (1.2,4.1) {STATO $B$ (Compresso)\\$p_B = 20{,}0\,\text{atm}$};
+      \node[font=\small\bfseries, accentAmber!90!black] at (1.2,-0.25) {Bagno $T = 608\,\text{K}$};
+      \node[draw=accentRed, fill=white, rounded corners=2pt, font=\small\bfseries, accentRed, align=center] at (1.2,4.1) {STATO $B$ (Compresso)\\$p_B = 20{,}0\,\text{atm}$};
     \end{scope}
   \end{tikzpicture}
   \par\vspace{1.5mm}{\small\textbf{Figura 6.2:} \textit{Schema della situazione fisica dell'Esercizio 15: compressione quasi-statica del cilindro a contatto con il bagno termico a $T = 608\,\text{K}$. Al dimezzarsi del volume ($V_B = V_A/2$), la frequenza degli urti molecolari e la pressione raddoppiano ($p_B = 2p_A$).}}
@@ -927,8 +955,8 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
     \draw[thick, gray!60] (0, 3) -- (5, 3);
     \draw[thick, gray!60] (0, 0) -- (0, 3);
 
-    \node[font=\scriptsize\sffamily, slateBorder] at (1.4, 2.7) {Gas $H_2$ ($\rho = 0{,}180\,\text{kg/m}^3$)};
-    \node[font=\scriptsize\sffamily, slateBorder] at (1.4, 2.3) {$T = 400{,}15\,\text{K}$ ($127^\circ\text{C}$)};
+    \node[font=\small\sffamily, slateBorder] at (1.4, 2.7) {Gas $H_2$ ($\rho = 0{,}180\,\text{kg/m}^3$)};
+    \node[font=\small\sffamily, slateBorder] at (1.4, 2.3) {$T = 400{,}15\,\text{K}$ ($127^\circ\text{C}$)};
 
     \foreach \x/\y in {0.8/0.6, 1.5/1.4, 2.2/0.7, 1.0/1.9, 3.0/2.2, 3.8/0.9, 2.5/1.7} {
       \fill[primaryBlue!40] (\x, \y) circle (2pt);
@@ -949,7 +977,7 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
     \draw[->, line width=1.8pt, accentAmber] (col) -- (3.8, 1.5) node[left, font=\footnotesize\bfseries] {$\Delta \vec{p}_x = -2mv_x$};
     \draw[->, line width=2pt, accentGreen!80!black] (5.0, 0.8) -- (5.8, 0.8) node[right, font=\footnotesize\bfseries] {$\vec{F}_{\text{parete}}$};
 
-    \node[draw=primaryBlue, fill=white, rounded corners=3pt, font=\scriptsize\bfseries, align=center] at (2.5, -0.6) {Relazione macroscopica: $p = \dfrac{\rho R T}{M} \approx \mathbf{2{,}96 \cdot 10^5\,\text{Pa}}$};
+    \node[draw=primaryBlue, fill=white, rounded corners=3pt, font=\small\bfseries, align=center] at (2.5, -0.6) {Relazione macroscopica: $p = \dfrac{\rho R T}{M} \approx \mathbf{2{,}96 \cdot 10^5\,\text{Pa}}$};
   \end{tikzpicture}
   \par\vspace{1.5mm}{\small\textbf{Figura 6.5:} \textit{Schema cinetico dell'Esercizio 26: urto elastico della molecola di idrogeno $H_2$ contro la parete. L'inversione della quantit\`a di moto microscopica genera la forza media e la pressione macroscopica $p = \frac{\rho R T}{M}$.}}
   \end{center}
@@ -1041,12 +1069,12 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
     \draw[line width=2.5pt, slateBorder!120] (1.9, 4.0) -- (3.0, 4.0);
 
     \node[font=\footnotesize\bfseries, slateBorder!120] at (1.5, 3.5) {$V = \text{costante}$};
-    \node[font=\scriptsize, slateBorder] at (1.5, 3.1) {Gas $CO_2$ confinato};
+    \node[font=\small, slateBorder] at (1.5, 3.1) {Gas $CO_2$ confinato};
 
     \foreach \x in {0.2, 0.6, 1.0, 1.4, 1.8, 2.2, 2.6} {
       \draw[accentRed, fill=accentAmber, thick] (\x, -0.4) .. controls (\x-0.1, -0.1) and (\x, 0.1) .. (\x+0.1, -0.1) .. controls (\x+0.2, 0.2) .. (\x+0.2, -0.4) -- cycle;
     }
-    \node[below, font=\scriptsize\bfseries, accentRed] at (1.5, -0.5) {INCENDIO: $Q_{\text{assorbito}} \implies T_1(333\,\text{K}) \to T_2(473\,\text{K})$};
+    \node[below, font=\small\bfseries, accentRed] at (1.5, -0.5) {INCENDIO: $Q_{\text{assorbito}} \implies T_1(333\,\text{K}) \to T_2(473\,\text{K})$};
 
     \draw[->, line width=1.5pt, accentRed] (1.5, 2.0) -- (0.2, 2.0);
     \draw[->, line width=1.5pt, accentRed] (1.5, 2.0) -- (2.8, 2.0);
@@ -1061,11 +1089,11 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
     \fill[white, draw=primaryBlue, line width=1.5pt] (1.5, 5.2) circle (0.7);
     \draw[thick, gray!50] (1.0, 5.2) arc (180:0:0.5);
     \draw[->, line width=1.5pt, accentRed] (1.5, 5.2) -- (1.85, 5.55);
-    \node[font=\tiny\bfseries, slateBorder] at (1.5, 4.8) {bar};
-    \node[font=\tiny, primaryBlue] at (1.1, 5.3) {$13{,}5$};
-    \node[font=\tiny, accentRed] at (1.9, 5.3) {$19{,}2$};
+    \node[font=\small\bfseries, slateBorder] at (1.5, 4.8) {bar};
+    \node[font=\small, primaryBlue] at (1.1, 5.3) {$13{,}5$};
+    \node[font=\small, accentRed] at (1.9, 5.3) {$19{,}2$};
 
-    \node[draw=accentRed, fill=white, rounded corners=3pt, font=\scriptsize\bfseries, accentRed, align=left] at (5.5, 2.0) {
+    \node[draw=accentRed, fill=white, rounded corners=3pt, font=\small\bfseries, accentRed, align=left] at (5.5, 2.0) {
       \textbf{Aumento Termico Isocoro:}\\
       $p_2 = p_1 \cdot \dfrac{T_2}{T_1}$\\[1mm]
       $p_1 = 13{,}5\,\text{bar} \to \mathbf{p_2 = 19{,}2\,\text{bar}}$\\[1mm]
@@ -1165,13 +1193,13 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
     \coordinate (hit) at (0.3, 2.0);
     \draw[dashed, slateBorder, thick] (3.5, 3.5) -- (hit);
     \draw[->, line width=1.8pt, primaryBlue] (2.8, 3.2) -- (1.5, 2.6) node[midway, above right, font=\footnotesize\bfseries] {$\vec{v}$ ($8\,\text{m/s}$)};
-    \fill[primaryBlue] (2.8, 3.2) circle (3pt) node[above, font=\scriptsize] {$m = 5\,\text{g}$};
+    \fill[primaryBlue] (2.8, 3.2) circle (3pt) node[above, font=\small] {$m = 5\,\text{g}$};
 
     \draw[thick, accentAmber] (1.3, 2.0) arc (180:135:1.0);
     \node[font=\footnotesize\bfseries, accentAmber] at (1.1, 2.3) {$\theta = 45^\circ$};
 
-    \draw[->, thick, primaryBlue] (2.8, 3.2) -- (1.7, 3.2) node[above, font=\tiny] {$v_x = v\cos\theta$};
-    \draw[->, thick, primaryBlue] (1.7, 3.2) -- (1.7, 2.1) node[left, font=\tiny] {$v_y = v\sin\theta$};
+    \draw[->, thick, primaryBlue] (2.8, 3.2) -- (1.7, 3.2) node[above, font=\small] {$v_x = v\cos\theta$};
+    \draw[->, thick, primaryBlue] (1.7, 3.2) -- (1.7, 2.1) node[left, font=\small] {$v_y = v\sin\theta$};
 
     \draw[dashed, slateBorder, thick] (hit) -- (3.5, 0.5);
     \draw[->, line width=1.8pt, accentRed] (hit) -- (1.8, 1.25) node[midway, below right, font=\footnotesize\bfseries] {$\vec{v}'$};
@@ -1182,7 +1210,7 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
 
     \draw[->, line width=2.5pt, accentGreen!80!black] (0.3, 2.0) -- (-1.8, 2.0) node[left, font=\footnotesize\bfseries, align=center] {$\vec{F}_{\text{media}}$\\sulla parete};
 
-    \node[draw=primaryBlue, fill=white, rounded corners=3pt, font=\scriptsize, align=left] at (4.8, 2.0) {
+    \node[draw=primaryBlue, fill=white, rounded corners=3pt, font=\small, align=left] at (4.8, 2.0) {
       \textbf{Bilancio Impulso e Pressione:}\\
       $\Delta p_x = 2mv\cos 45^\circ \approx 0{,}0566\,\text{N}\cdot\text{s}$\\[1mm]
       $J_{\text{tot}} = N \cdot \Delta p_x \approx 28{,}28\,\text{N}\cdot\text{s}$\\[1mm]
@@ -1295,19 +1323,19 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
     \draw[dashed, slateBorder!40] (1.2, 1.0) -- (1.2, 3.5);
 
     \node[font=\footnotesize\bfseries, primaryBlue] at (1.8, 0.4) {$V = 2{,}00\,\text{m}^3$};
-    \node[font=\scriptsize, slateBorder] at (1.8, 0.1) {$p = 1\,\text{atm},\; T = 300{,}15\,\text{K}$};
+    \node[font=\small, slateBorder] at (1.8, 0.1) {$p = 1\,\text{atm},\; T = 300{,}15\,\text{K}$};
 
     \coordinate (O) at (1.6, 1.8);
     \draw[line width=3pt, gray!80] (1.2, 1.8) -- (2.0, 1.8);
-    \fill[primaryBlue] (1.2, 1.8) circle (4pt) node[left, font=\tiny\bfseries] {$N$};
-    \fill[primaryBlue] (2.0, 1.8) circle (4pt) node[right, font=\tiny\bfseries] {$N$};
+    \fill[primaryBlue] (1.2, 1.8) circle (4pt) node[left, font=\small\bfseries] {$N$};
+    \fill[primaryBlue] (2.0, 1.8) circle (4pt) node[right, font=\small\bfseries] {$N$};
 
-    \draw[->, line width=1.5pt, accentRed] (1.6, 1.8) -- (2.6, 1.8) node[right, font=\tiny\bfseries] {$v_x$};
-    \draw[->, line width=1.5pt, accentGreen!80!black] (1.6, 1.8) -- (1.6, 2.7) node[above, font=\tiny\bfseries] {$v_y$};
-    \draw[->, line width=1.5pt, accentAmber] (1.6, 1.8) -- (2.2, 2.3) node[above right, font=\tiny\bfseries] {$v_z$};
+    \draw[->, line width=1.5pt, accentRed] (1.6, 1.8) -- (2.6, 1.8) node[right, font=\small\bfseries] {$v_x$};
+    \draw[->, line width=1.5pt, accentGreen!80!black] (1.6, 1.8) -- (1.6, 2.7) node[above, font=\small\bfseries] {$v_y$};
+    \draw[->, line width=1.5pt, accentAmber] (1.6, 1.8) -- (2.2, 2.3) node[above right, font=\small\bfseries] {$v_z$};
 
-    \draw[->, thick, primaryBlue] (1.6, 1.3) arc (-90:90:0.3 and 0.5) node[midway, right, font=\tiny\bfseries] {$\omega_1$};
-    \draw[->, thick, primaryBlue] (2.1, 1.8) arc (0:180:0.5 and 0.25) node[midway, above, font=\tiny\bfseries] {$\omega_2$};
+    \draw[->, thick, primaryBlue] (1.6, 1.3) arc (-90:90:0.3 and 0.5) node[midway, right, font=\small\bfseries] {$\omega_1$};
+    \draw[->, thick, primaryBlue] (2.1, 1.8) arc (0:180:0.5 and 0.25) node[midway, above, font=\small\bfseries] {$\omega_2$};
 
     \foreach \x/\y in {0.6/0.8, 0.8/2.0, 2.5/0.9, 3.3/1.7, 2.8/2.7, 1.0/1.2} {
       \fill[primaryBlue!50] (\x, \y) circle (2pt);
@@ -1315,7 +1343,7 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
       \draw[primaryBlue!80, ultra thin] (\x, \y) -- (\x+0.1, \y+0.05);
     }
 
-    \node[draw=primaryBlue, fill=white, rounded corners=3pt, font=\scriptsize, align=left] at (6.5, 1.8) {
+    \node[draw=primaryBlue, fill=white, rounded corners=3pt, font=\small, align=left] at (6.5, 1.8) {
       \textbf{Molecola Biatomica $N_2$ ($l = 5$):}\\
       $\bullet$ $3$ gradi traslazionali ($v_x, v_y, v_z$)\\[1mm]
       $\bullet$ $2$ gradi rotazionali ($\omega_1, \omega_2$)\\[1mm]
@@ -1423,7 +1451,7 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
       \node[font=\footnotesize, primaryBlue] at (1.2, 1.0) {Massa $m$};
       \node[font=\footnotesize\bfseries, primaryBlue] at (1.2, 0.6) {$c_{Al} = 2\,c_{Fe}$};
       \draw[->, ultra thick, accentRed, decorate, decoration={snake, amplitude=2pt, pre length=4pt, post length=4pt}] (1.2, 3.4) -- (1.2, 2.3) node[midway, right, font=\footnotesize\bfseries, accentRed] {$Q_{Al} = 120\,\text{J}$};
-      \node[draw=primaryBlue, fill=white, rounded corners=2pt, font=\scriptsize\bfseries, align=center] at (1.2, -0.6) {$\Delta T_{Al} = 30\,{^\circ}\text{C} = 30\,\text{K}$};
+      \node[draw=primaryBlue, fill=white, rounded corners=2pt, font=\small\bfseries, align=center] at (1.2, -0.6) {$\Delta T_{Al} = 30\,{^\circ}\text{C} = 30\,\text{K}$};
     \end{scope}
 
     \node[font=\Huge\bfseries, slateBorder!120] at (3.6, 1.1) {vs};
@@ -1435,7 +1463,7 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
       \node[font=\footnotesize, slateBorder!180] at (1.2, 1.0) {Massa $m$ (identica)};
       \node[font=\footnotesize\bfseries, slateBorder!180] at (1.2, 0.6) {$c_{Fe} = \frac{1}{2}\,c_{Al}$};
       \draw[->, ultra thick, accentAmber, decorate, decoration={snake, amplitude=2pt, pre length=4pt, post length=4pt}] (1.2, 3.4) -- (1.2, 2.3) node[midway, right, font=\footnotesize\bfseries, accentAmber] {$Q_{Fe} = ?$};
-      \node[draw=accentGreen, fill=white, rounded corners=2pt, font=\scriptsize\bfseries, align=center] at (1.2, -0.6) {$\Delta T_{Fe} = 15\,{^\circ}\text{C} = 15\,\text{K}$\\($\frac{1}{2}$ rispetto ad $Al$)};
+      \node[draw=accentGreen, fill=white, rounded corners=2pt, font=\small\bfseries, align=center] at (1.2, -0.6) {$\Delta T_{Fe} = 15\,{^\circ}\text{C} = 15\,\text{K}$\\($\frac{1}{2}$ rispetto ad $Al$)};
     \end{scope}
 
     % Bilancio analitico sottostante
@@ -1531,26 +1559,26 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
     % Oblò circolare
     \draw[line width=2pt, slateBorder!120, fill=white] (2.1, 2.0) circle (1.4);
     \fill[primaryBlue!20] (0.85, 1.6) arc (195:345:1.3) -- (3.35, 1.6) -- cycle;
-    \draw[thick, primaryBlue] (0.85, 1.6) -- (3.35, 1.6) node[midway, above, font=\scriptsize\bfseries, primaryBlue] {Acqua: $V = 15\,\text{L} \implies m = 15\,\text{kg}$};
-    \node[font=\tiny\bfseries, primaryBlue] at (2.1, 1.1) {$T_i = 10\,{^\circ}\text{C} \xrightarrow{\Delta T = 40\,\text{K}} T_f = 50\,{^\circ}\text{C}$};
+    \draw[thick, primaryBlue] (0.85, 1.6) -- (3.35, 1.6) node[midway, above, font=\small\bfseries, primaryBlue] {Acqua: $V = 15\,\text{L} \implies m = 15\,\text{kg}$};
+    \node[font=\small\bfseries, primaryBlue] at (2.1, 1.1) {$T_i = 10\,{^\circ}\text{C} \xrightarrow{\Delta T = 40\,\text{K}} T_f = 50\,{^\circ}\text{C}$};
 
     % Resistenza elettrica scaldante
     \draw[line width=2pt, accentRed, decorate, decoration={coil, aspect=0.7, segment length=4mm, amplitude=3mm}] (1.2, 0.6) -- (3.0, 0.6);
-    \node[below, font=\tiny\bfseries, accentRed] at (2.1, 0.3) {Resistenza scaldante (Effetto Joule)};
+    \node[below, font=\small\bfseries, accentRed] at (2.1, 0.3) {Resistenza scaldante (Effetto Joule)};
 
     % Display comandi lavatrice
     \draw[thick, fill=slateBorder!40] (0.4, 3.4) rectangle (3.8, 3.8);
-    \node[font=\scriptsize\bfseries, primaryBlue] at (2.1, 3.6) {LAVAGGIO $50\,{^\circ}\text{C}$ -- CICLO ECO};
+    \node[font=\small\bfseries, primaryBlue] at (2.1, 3.6) {LAVAGGIO $50\,{^\circ}\text{C}$ -- CICLO ECO};
 
     % Flusso energia e contatore kWh
-    \draw[->, ultra thick, accentAmber] (5.2, 2.0) -- (4.3, 2.0) node[midway, above, font=\scriptsize\bfseries, align=center] {Energia\\Elettrica};
+    \draw[->, ultra thick, accentAmber] (5.2, 2.0) -- (4.3, 2.0) node[midway, above, font=\small\bfseries, align=center] {Energia\\Elettrica};
     
     \begin{scope}[shift={(5.4, 0.8)}]
       \draw[thick, primaryBlue, fill=white, rounded corners=3pt] (0,0) rectangle (2.8, 2.4);
       \node[font=\footnotesize\bfseries, primaryBlue] at (1.4, 2.1) {Contatore kWh};
       \draw[fill=black] (0.3, 1.1) rectangle (2.5, 1.7);
       \node[font=\small\bfseries\ttfamily, accentGreen] at (1.4, 1.4) {0000.70 kWh};
-      \node[font=\scriptsize, align=center] at (1.4, 0.6) {$Q = 2{,}51 \cdot 10^6\,\text{J}$\\$E \approx 0{,}70\,\text{kWh}$};
+      \node[font=\small, align=center] at (1.4, 0.6) {$Q = 2{,}51 \cdot 10^6\,\text{J}$\\$E \approx 0{,}70\,\text{kWh}$};
     \end{scope}
   \end{tikzpicture}
   \par\vspace{1.5mm}{\small\textbf{Figura 6.14:} \textit{Schema termomeccanico dell'Esercizio 8: la resistenza elettrica a immersione riscalda $15\,\text{L}$ di acqua liquida producendo un salto termico $\Delta T = 40\,\text{K}$. L'energia assorbita \`e pari a $2{,}51 \cdot 10^6\,\text{J}$, equivalente a circa $0{,}70\,\text{kWh}$ registrati dal contatore elettrico.}}
@@ -1655,11 +1683,11 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
       \draw[thick, primaryBlue] (0, -0.4) -- (0.3, -0.6);
       \draw[thick, primaryBlue] (0, -0.8) -- (-0.2, -1.3);
       \draw[thick, primaryBlue] (0, -0.8) -- (0.2, -1.3);
-      \node[above, font=\scriptsize\bfseries, primaryBlue] at (0, 0.25) {$m = 65\,\text{kg}$};
+      \node[above, font=\small\bfseries, primaryBlue] at (0, 0.25) {$m = 65\,\text{kg}$};
       % Vettore peso
-      \draw[->, line width=1.5pt, accentRed] (0, -0.5) -- (0, -1.5) node[right, font=\scriptsize\bfseries] {$\vec{P} = m\vec{g}$};
+      \draw[->, line width=1.5pt, accentRed] (0, -0.5) -- (0, -1.5) node[right, font=\small\bfseries] {$\vec{P} = m\vec{g}$};
       % Vettore forza muscolare
-      \draw[->, line width=1.5pt, accentGreen] (0, -0.5) -- (0, 0.5) node[left, font=\scriptsize\bfseries] {$\vec{F}_{\text{musc}}$};
+      \draw[->, line width=1.5pt, accentGreen] (0, -0.5) -- (0, 0.5) node[left, font=\small\bfseries] {$\vec{F}_{\text{musc}}$};
     \end{scope}
 
     % Diagramma a barre dell'energia
@@ -1668,20 +1696,20 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
       % Spesa totale (100%)
       \fill[primaryBlue!30] (0, 0) rectangle (0.8, 3.0);
       \draw[thick, primaryBlue] (0, 0) rectangle (0.8, 3.0);
-      \node[above, font=\scriptsize\bfseries, primaryBlue] at (0.4, 3.0) {$E_{\text{tot}} \approx 9{,}5\,\text{kJ}$};
-      \node[font=\tiny\bfseries, primaryBlue, align=center] at (0.4, 1.5) {Spesa\\Metabolica\\$100\%$};
+      \node[above, font=\small\bfseries, primaryBlue] at (0.4, 3.0) {$E_{\text{tot}} \approx 9{,}5\,\text{kJ}$};
+      \node[font=\small\bfseries, primaryBlue, align=center] at (0.4, 1.5) {Spesa\\Metabolica\\$100\%$};
 
       % Lavoro utile (20%)
       \fill[accentGreen!35] (1.2, 0) rectangle (2.0, 0.6);
       \draw[thick, accentGreen] (1.2, 0) rectangle (2.0, 0.6);
-      \node[above, font=\scriptsize\bfseries, accentGreen] at (1.6, 0.6) {$L \approx 1{,}9\,\text{kJ}$};
-      \node[font=\tiny\bfseries, accentGreen] at (1.6, 0.3) {$20\%$ Utile};
+      \node[above, font=\small\bfseries, accentGreen] at (1.6, 0.6) {$L \approx 1{,}9\,\text{kJ}$};
+      \node[font=\small\bfseries, accentGreen] at (1.6, 0.3) {$20\%$ Utile};
 
       % Calore dissipato (80%)
       \fill[accentAmber!35] (2.2, 0) rectangle (3.0, 2.4);
       \draw[thick, accentAmber] (2.2, 0) rectangle (3.0, 2.4);
-      \node[above, font=\scriptsize\bfseries, accentAmber] at (2.6, 2.4) {$Q \approx 7{,}6\,\text{kJ}$};
-      \node[font=\tiny\bfseries, accentAmber, align=center] at (2.6, 1.2) {$80\%$\\Dissipato\\in Calore};
+      \node[above, font=\small\bfseries, accentAmber] at (2.6, 2.4) {$Q \approx 7{,}6\,\text{kJ}$};
+      \node[font=\small\bfseries, accentAmber, align=center] at (2.6, 1.2) {$80\%$\\Dissipato\\in Calore};
     \end{scope}
   \end{tikzpicture}
   \par\vspace{1.5mm}{\small\textbf{Figura 6.15:} \textit{Bilancio biomeccanico dell'Esercizio 10: per salire il dislivello $h = 3{,}0\,\text{m}$, la persona compie un lavoro meccanico contro la gravit\`a pari a $L = mgh \approx 1{,}9\,\text{kJ}$. Poich\'e il rendimento muscolare \`e del $20\%$ ($k = 5$), l'organismo consuma $E_{\text{tot}} \approx 9{,}5\,\text{kJ}$ e dissipa ben $7{,}6\,\text{kJ}$ sotto forma di calore corporeo.}}
@@ -1740,5 +1768,477 @@ In questa sezione sono raccolti tutti e soli i problemi assegnati ed effettivame
   \end{itemize}
 \end{enumerate}
 \end{problema}
+
+
+% ==============================================================================
+% CAPITOLO 7: CAMBIAMENTI DI STATO E PROPAGAZIONE DEL CALORE (TAVOLA 21)
+% ==============================================================================
+\chapter{Cambiamenti di Stato e Propagazione del Calore (Tavola 21)}
+
+Con la lezione documentata alla Tavola 21 del quaderno di classe 4B, lo studio della calorimetria si estende a due fenomeni fondamentali della fisica termica: le \textbf{transizioni di fase} (cambiamenti di stato di aggregazione della materia, in cui lo scambio di calore avviene a temperatura costante) e i meccanismi fisici di \textbf{propagazione del calore} nello spazio (\textbf{conduzione}, \textbf{convezione} e \textbf{irraggiamento}).
+
+\section{I Cambiamenti di Stato e il Calore Latente (Tavola 21)}
+
+Quando una sostanza pura si trova all'interno di una singola fase di aggregazione (\textit{solido}, \textit{liquido} oppure \textit{gas/aeriforme}), la somministrazione di una quantit\`a di calore $Q$ determina un incremento della sua energia cinetica media microscopica e, conseguentemente, un innalzamento di temperatura governato dalla legge fondamentale della calorimetria:
+\[
+Q = m \cdot c \cdot \Delta T
+\]
+Tuttavia, non appena la sostanza raggiunge la temperatura critica di transizione di fase (ad esempio la temperatura di fusione $T_f = 273\,\text{K} = 0\,^\circ\text{C}$ o di ebollizione $T_e = 373\,\text{K} = 100\,^\circ\text{C}$ per l'acqua a pressione atmosferica standard), \textbf{la temperatura cessa di aumentare} finch\'e l'intera massa $m$ non ha completato il passaggio di stato.
+
+\begin{leggefisica}[Calore Latente di Fusione ($L_f$) e di Vaporizzazione ($L_v$) — Tavola 21]
+Durante un cambiamento di stato a pressione costante, la temperatura $T$ del sistema rimane rigorosamente costante (\textit{sosta termica}). La quantit\`a di calore $Q$ necessaria per far cambiare stato a una massa $m$ di sostanza pura \`e direttamente proporzionale alla massa stessa:
+\begin{equation}
+  \mathbf{Q = m \cdot L_f} \quad (\text{Fusione / Solidificazione}), \qquad \mathbf{Q = m \cdot L_v} \quad (\text{Vaporizzazione / Condensazione})
+\end{equation}
+dove:
+\begin{itemize}[leftmargin=*]
+  \item $L_f$ \`e il \textbf{calore latente di fusione}, misurato nel Sistema Internazionale in $\text{J/kg}$: rappresenta l'energia necessaria per fondere completamente $1\,\text{kg}$ di sostanza solida gi\`a portata alla temperatura di fusione;
+  \item $L_v$ \`e il \textbf{calore latente di vaporizzazione}, misurato in $\text{J/kg}$ (o in $\text{J/mol}$ se riferito a una mole): rappresenta l'energia necessaria per trasformare in vapore $1\,\text{kg}$ (o $1\,\text{mol}$) di liquido gi\`a alla temperatura di ebollizione.
+\end{itemize}
+\textbf{Valori sperimentali per il ghiaccio e per l'acqua (Tavola 21):}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Per il ghiaccio a $T = 273\,\text{K}$ ($0\,^\circ\text{C}$):}
+  \[
+  L_f = 3{,}34 \cdot 10^5\,\frac{\text{J}}{\text{kg}} = 334\,\frac{\text{kJ}}{\text{kg}}
+  \]
+  \item \textbf{Per l'acqua a $T = 373\,\text{K}$ ($100\,^\circ\text{C}$):}
+  \[
+  L_v = 2{,}26 \cdot 10^6\,\frac{\text{J}}{\text{kg}} = 2260\,\frac{\text{kJ}}{\text{kg}} \qquad \left(\text{pari al calore latente molare } L_{v,\text{mol}} = 4{,}06 \cdot 10^4\,\frac{\text{J}}{\text{mol}} = 40{,}6\,\frac{\text{kJ}}{\text{mol}}\right)
+  \]
+\end{itemize}
+\end{leggefisica}
+
+\begin{commento}[Meccanismo Microscopico del Calore Latente: Perch\'e la Temperatura Non Sale?]
+Dal punto di vista microscopico e molecolare, durante un passaggio di stato il calore fornito dall'esterno \textbf{non} viene impiegato per accrescere l'energia cinetica traslazionale media delle molecole ($\langle K \rangle = \frac{3}{2}k_B T$, da cui la costanza della temperatura $T$), bens\`i viene interamente speso per \textbf{compiere lavoro contro le forze di coesione intermolecolari} (legami a idrogeno nell'acqua), aumentando l'\textbf{energia potenziale interna} $U_{\text{pot}}$ del reticolo cristallino (nella fusione) o separando definitivamente le molecole (nella vaporizzazione).
+\end{commento}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.05, >=Latex]
+  % Griglia leggera
+  \draw[step=0.5cm, gray!15, very thin] (0,0) grid (12.5,6.2);
+  % Assi
+  \draw[->, line width=1.1pt] (0,0.5) -- (12.8,0.5) node[right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$Q\,(\text{J})$};
+  \draw[->, line width=1.1pt] (0.8,0) -- (0.8,6.4) node[above, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$T\,(\text{K})$};
+
+  % Quote di temperatura sull'asse y: 253 K, 273 K, 373 K, 1300 K
+  \draw[dashed, gray!70] (0.8, 1.2) -- (1.2, 1.2);
+  \node[left, font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (0.75, 1.2) {$253\,\text{K}$};
+
+  \draw[dashed, gray!70] (0.8, 2.2) -- (4.5, 2.2);
+  \node[left, font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (0.75, 2.2) {$273\,\text{K}$};
+
+  \draw[dashed, gray!70] (0.8, 4.0) -- (9.8, 4.0);
+  \node[left, font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (0.75, 4.0) {$373\,\text{K}$};
+
+  \draw[dashed, gray!70] (0.8, 5.6) -- (11.5, 5.6);
+  \node[right, font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (11.6, 5.6) {$T = 1300\,\text{K}$};
+
+  % Tracciato spezzato della curva termica (Tavola 21)
+  % 1. Solido (da 253 K a 273 K)
+  \draw[line width=1.6pt, primaryBlue] (1.2, 1.2) -- (2.2, 2.2);
+  \node[font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt, rotate=45] at (1.55, 1.85) {solido};
+
+  % 2. Sosta termica di Fusione a 273 K
+  \draw[line width=2.2pt, accentGreen] (2.2, 2.2) -- (4.5, 2.2);
+  \draw[dashed, gray!80] (2.2, 0.5) -- (2.2, 2.2);
+  \draw[dashed, gray!80] (4.5, 0.5) -- (4.5, 2.2);
+  \node[font=\small\bfseries, accentGreen, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] at (3.35, 1.45) {$Q = m \cdot L_f$};
+  \draw[->, thick, accentGreen] (3.35, 1.7) -- (3.35, 2.15);
+
+  % 3. Liquido (da 273 K a 373 K)
+  \draw[line width=1.6pt, primaryBlue] (4.5, 2.2) -- (6.5, 4.0);
+  \node[font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt, rotate=41] at (5.35, 3.35) {liquido};
+
+  % 4. Sosta termica di Vaporizzazione a 373 K
+  \draw[line width=2.2pt, accentAmber] (6.5, 4.0) -- (9.8, 4.0);
+  \draw[dashed, gray!80] (6.5, 0.5) -- (6.5, 4.0);
+  \draw[dashed, gray!80] (9.8, 0.5) -- (9.8, 4.0);
+  \node[font=\small\bfseries, accentAmber, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] at (8.15, 2.8) {$Q = m \cdot L_v$};
+  \draw[->, thick, accentAmber] (8.15, 3.05) -- (8.15, 3.95);
+
+  % 5. Gas / Vapore (da 373 K a 1300 K)
+  \draw[line width=1.6pt, primaryBlue] (9.8, 4.0) -- (11.5, 5.6);
+  \node[font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt, rotate=43] at (10.5, 5.0) {gas};
+
+  % Annotazioni didattiche superiori (Tavola 21)
+  \node[font=\small\bfseries, accentRed, fill=white, fill opacity=0.95, text opacity=1, inner sep=2pt, draw=accentRed, rounded corners=2pt] (qmc) at (3.2, 5.5) {Tratti obliqui: $Q = m \cdot c \cdot \Delta T$};
+  \node[font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.95, text opacity=1, inner sep=2pt, draw=primaryBlue, rounded corners=2pt] (pass) at (7.8, 5.5) {Tratti orizzontali: Passaggi di stato ($T = \text{cost}$)};
+\end{tikzpicture}
+\par\vspace{1.5mm}{\small\textbf{Figura 7.1:} \textit{Curva termica di riscaldamento e passaggi di stato dell'acqua nel piano $(Q, T)$ (Tavola 21 del quaderno): nei tratti inclinati (solido, liquido, gas) vale $Q = mc\Delta T$; nei tratti orizzontali isotermi a $273\,\text{K}$ (fusione) e $373\,\text{K}$ (vaporizzazione) il calore fornito $Q = mL$ rompe i legami intermolecolari a temperatura costante.}}
+\end{center}
+
+\section{La Propagazione del Calore: Conduzione e Irraggiamento (Tavola 21)}
+
+Il calore si propaga spontaneamente dai corpi a temperatura maggiore verso i corpi a temperatura minore attraverso tre distinti meccanismi fisici: \textbf{conduzione} (nei solidi, senza trasporto di materia), \textbf{convezione} (nei fluidi, con trasporto macroscopico di materia tramite correnti convettive) e \textbf{irraggiamento} (tramite onde elettromagnetiche, anche nel vuoto perfetto). Alla Tavola 21 vengono formalizzate le leggi quantitative della conduzione e dell'irraggiamento.
+
+\subsection{Conduzione Termica attraverso una Parete Piana (Legge di Fourier)}
+
+Consideriamo una parete solida omogenea di area trasversale $A$ e spessore $d$, le cui due facce opposte siano mantenute a temperature costanti $T_1$ e $T_2$, con $T_1 < T_2$ (salto termico $\Delta T = T_2 - T_1 > 0$).
+
+\begin{leggefisica}[Legge della Conduzione Termica di Fourier — Tavola 21]
+La quantit\`a di calore $Q$ che attraversa per conduzione una lastra piana di superficie $A$ e spessore $d$ in un intervallo di tempo $\Delta t$ \`e direttamente proporzionale all'area $A$, alla differenza di temperatura $\Delta T = T_2 - T_1$ e al tempo $\Delta t$, ed \`e inversamente proporzionale allo spessore $d$:
+\begin{equation}
+  \mathbf{Q = \frac{h \cdot A \cdot \Delta T \cdot \Delta t}{d}} \qquad \left(\text{potenza termica condotta: } \mathcal{P}_{\text{cond}} = \frac{Q}{\Delta t} = \frac{h \cdot A \cdot \Delta T}{d}\right)
+\end{equation}
+dove il coefficiente caratteristico del materiale $h$ (spesso indicato nei manuali anche con $\lambda$ o $k$) \`e la \textbf{conducibilit\`a termica} (o coefficiente di conducibilit\`a termica).
+\end{leggefisica}
+
+\begin{commento}[Analisi Dimensionale SI e Significato Fisico della Conducibilit\`a Termica $h$]
+Esplicitando $h$ dalla legge di Fourier e sostituendo le unit\`a del Sistema Internazionale (con $\frac{Q}{\Delta t}$ misurato in $\text{J/s} = \text{W}$):
+\[
+h = \frac{Q \cdot d}{A \cdot \Delta T \cdot \Delta t} \implies [h] = \frac{\text{J} \cdot \text{m}}{\text{m}^2 \cdot \text{K} \cdot \text{s}} = \frac{\text{J/s}}{\text{K} \cdot \text{m}} = \mathbf{\left[\frac{\text{W}}{\text{K}\cdot\text{m}}\right]}
+\]
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Buoni conduttori termici (metalli):} possiedono valori elevati di $h$ (es. rame $h \approx 390\,\text{W/(K}\cdot\text{m)}$, alluminio $h \approx 237\,\text{W/(K}\cdot\text{m)}$) grazie alla presenza degli elettroni di conduzione liberi che trasferiscono rapidamente l'energia cinetica;
+  \item \textbf{Isolanti termici (coibenti):} possiedono valori piccolissimi di $h$ (es. poliuretano, lana di roccia, legno, aria ferma $h \approx 0{,}024\text{--}0{,}15\,\text{W/(K}\cdot\text{m)}$), impiegati nei cappotti termici edilizi e nei doppi vetri per minimizzare le dispersioni invernali aumentando lo spessore $d$ e riducendo $h$.
+\end{itemize}
+\end{commento}
+
+\subsection{Irraggiamento Termico ed Emissione Elettromagnetica (Legge di Stefan-Boltzmann)}
+
+A differenza della conduzione e della convezione, che richiedono necessariamente un mezzo materiale, l'\textbf{irraggiamento termico} avviene anche nel \textbf{vuoto} (come l'energia solare che giunge sulla Terra attraversando $150\,\text{milioni di km}$ di spazio vuoto): ogni corpo a temperatura assoluta $T > 0\,\text{K}$ emette spontaneamente radiazione elettromagnetica (prevalentemente nell'infrarosso a temperatura ambiente, e nel visibile ad alte temperature come nel filamento incandescente o nelle stelle) a causa dell'agitazione termica delle cariche elettriche atomiche e molecolari.
+
+\begin{leggefisica}[Legge di Stefan-Boltzmann per l'Irraggiamento — Tavola 21]
+L'energia termica $Q$ emessa sotto forma di onde elettromagnetiche da un corpo di superficie $A$ a temperatura assoluta $T$ (espressa \textbf{tassativamente in Kelvin}) in un intervallo di tempo $\Delta t$ \`e proporzionale alla \textbf{quarta potenza della temperatura assoluta} ($T^4$):
+\begin{equation}
+  \mathbf{Q = e \cdot \sigma \cdot A \cdot T^4 \cdot \Delta t} \qquad \left(\text{potenza irraggiata: } \mathcal{P}_{\text{irr}} = \frac{Q}{\Delta t} = e \cdot \sigma \cdot A \cdot T^4\right)
+\end{equation}
+Decostruzione termine a termine (Tavola 21):
+\begin{itemize}[leftmargin=*]
+  \item $e \in [0, \, 1]$ \`e l'\textbf{emittivit\`a} della superficie (numero puro adimensionale che dipende dalla natura e dal colore della superficie: $e = 1$ per l'emettitore/assorbitore perfetto detto \textbf{corpo nero}; $e \approx 0$ per superfici speculari e argentate altamente riflettenti);
+  \item $\sigma$ \`e la \textbf{costante universale di Stefan-Boltzmann}:
+  \[
+  \sigma = 5{,}67 \cdot 10^{-8}\,\frac{\text{W}}{\text{m}^2 \cdot \text{K}^4}
+  \]
+  \item $A$ \`e l'area della superficie radiante ($\text{m}^2$);
+  \item $T$ \`e la \textbf{temperatura assoluta in Kelvin} ($\text{K}$);
+  \item $\Delta t$ \`e l'intervallo di tempo ($\text{s}$).
+\end{itemize}
+\end{leggefisica}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  % Pannello Sinistro: Conduzione attraverso parete di spessore d e area A (Tavola 21)
+  \begin{scope}[xshift=0cm]
+    \node[font=\small\sffamily\bfseries, primaryBlue] at (2.8, 4.6) {Conduzione Termica (Fourier)};
+    % Zona fredda T1 a sinistra
+    \fill[primaryBlue!10] (0.3, 0.5) rectangle (2.1, 3.8);
+    \node[font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] at (1.2, 3.4) {$T_1$ (Freddo)};
+    % Zona calda T2 a destra
+    \fill[accentRed!12] (3.3, 0.5) rectangle (5.1, 3.8);
+    \node[font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] at (4.2, 3.4) {$T_2$ (Caldo)};
+    \node[font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] at (2.7, 4.15) {$T_1 < T_2$};
+
+    % Parete piana di spessore d e area A
+    \fill[accentAmber!18, draw=black, thick] (2.1, 0.5) rectangle (3.3, 3.8);
+    % Prospettiva 3D superiore per mostrare l'area A (come nello schizzo di Tavola 21)
+    \draw[thick, fill=accentAmber!28] (2.1, 3.8) -- (2.5, 4.1) -- (3.7, 4.1) -- (3.3, 3.8) -- cycle;
+    \draw[thick, fill=accentAmber!12] (3.3, 0.5) -- (3.7, 0.8) -- (3.7, 4.1) -- (3.3, 3.8) -- cycle;
+    \node[font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (3.95, 2.6) {$A$};
+
+    % Frecce del flusso di calore Q da T2 (destra) a T1 (sinistra) come nel disegno di Tavola 21
+    \foreach \y in {1.3, 2.0, 2.7} {
+      \draw[->, ultra thick, accentAmber] (3.45, \y) -- (1.95, \y);
+    }
+    \node[font=\small\bfseries, accentAmber, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (2.7, 0.9) {$Q$};
+
+    % Quota spessore d
+    \draw[<->, thick] (2.1, 0.2) -- (3.3, 0.2) node[midway, below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$d$};
+  \end{scope}
+
+  % Pannello Destro: Irraggiamento Termico (Stefan-Boltzmann)
+  \begin{scope}[xshift=7.2cm]
+    \node[font=\small\sffamily\bfseries, accentRed] at (2.8, 4.6) {Irraggiamento (Stefan-Boltzmann)};
+    \fill[accentRed!20, draw=accentRed, very thick] (2.6, 2.1) circle (1.05);
+    \node[font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] at (2.6, 2.3) {Corpo a $T\,(\text{K})$};
+    \node[font=\small, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] at (2.6, 1.8) {Area $A$, emitt. $e$};
+
+    % Onde elettromagnetiche irraggiate in tutte le direzioni
+    \foreach \ang in {25, 75, 135, 195, 255, 315} {
+      \draw[->, very thick, accentAmber, decorate, decoration={snake, amplitude=1.6pt, segment length=7pt, post length=4pt}] ({2.6 + 1.15*cos(\ang)}, {2.1 + 1.15*sin(\ang)}) -- ({2.6 + 2.15*cos(\ang)}, {2.1 + 2.15*sin(\ang)});
+    }
+    \node[font=\small\bfseries, accentRed, fill=white, fill opacity=0.95, text opacity=1, inner sep=2pt, draw=slateBorder, rounded corners=2pt] at (2.6, 0.2) {$Q = e \cdot \sigma \cdot A \cdot T^4 \cdot \Delta t$};
+  \end{scope}
+\end{tikzpicture}
+\par\vspace{1.5mm}{\small\textbf{Figura 7.2:} \textit{Meccanismi di propagazione del calore (Tavola 21 del quaderno): a sinistra, la conduzione termica attraverso una parete di spessore $d$ e area $A$ tra le temperature $T_1 < T_2$ ($Q = \frac{hA\Delta T\Delta t}{d}$); a destra, l'irraggiamento elettromagnetico governato dalla legge della quarta potenza $Q = e\sigma A T^4 \Delta t$.}}
+\end{center}
+
+% ==============================================================================
+% CAPITOLO 8: LAVORO TERMODINAMICO E PRIMO PRINCIPIO (TAVOLE 22-23)
+% ==============================================================================
+\chapter{Il Lavoro Termodinamico e il Primo Principio della Termodinamica (Tavole 22--23)}
+
+Con le lezioni documentate alle Tavole 22 e 23 del quaderno di classe 4B, lo studio della termodinamica approda al cuore del bilancio energetico dei gas perfetti: la rappresentazione geometrica del \textbf{lavoro termodinamico} nel piano di Clapeyron $(V, p)$, la definizione microscopica di \textbf{energia interna} $U$ e la formulazione generale del \textbf{Primo Principio della Termodinamica}, con le sue prime applicazioni fondamentali alle trasformazioni isocore e isoterme.
+
+\section{Il Lavoro Termodinamico nel Piano di Clapeyron $(V, p)$ (Tavola 22)}
+
+Quando un gas racchiuso in un cilindro dotato di pistone mobile si espande o viene compresso, esso scambia energia meccanica con l'ambiente compiendo (o subendo) un \textbf{lavoro termodinamico} $L$. Per convenzione, il lavoro \`e \textbf{positivo} ($L > 0$) quando il gas si espande ($\Delta V > 0$) compiendo lavoro sull'ambiente, ed \`e \textbf{negativo} ($L < 0$) quando il gas viene compresso ($\Delta V < 0$) subendo lavoro dall'ambiente.
+
+Nel piano di Clapeyron $(V, p)$, il lavoro compiuto durante una trasformazione dallo stato iniziale $A$ allo stato finale $B$ possiede un'interpretazione geometrica universale, che analizziamo nei quattro casi fondamentali della Tavola 22.
+
+\begin{leggefisica}[Calcolo e Significato Geometrico del Lavoro nel Piano $(V, p)$ — Tavola 22]
+\begin{enumerate}[leftmargin=*]
+  \item \textbf{Trasformazione Isobara ($p = p_0 = \text{costante}$):}
+  Il gas passa dallo stato $A(V_A, p_0)$ allo stato $B(V_B, p_0)$ mantenendo costante la pressione $p_0$. Il lavoro compiuto vale:
+  \begin{equation}
+    \mathbf{L = p_0 \cdot \Delta V = p_0 \cdot (V_B - V_A)}
+  \end{equation}
+  Geometricamente, $L$ coincide esattamente con l'\textbf{area del rettangolo} di base $\Delta V = V_B - V_A$ e altezza $p_0$ sotteso dal segmento orizzontale $AB$ nel piano $(V, p)$.
+
+  \item \textbf{Trasformazione Generica a Pressione Variabile:}
+  Se la pressione varia lungo il percorso da $A$ a $B$, suddividiamo l'intervallo di volume $[V_A, V_B]$ in $n$ intervallini molto piccoli $\Delta V_1, \Delta V_2, \dots, \Delta V_n$, cos\`i stretti da poter considerare la pressione approssimativamente costante (pari a $p_1, p_2, \dots, p_n$) in ciascun intervallino. Il lavoro totale \`e dato dalla somma delle aree dei singoli rettangoli elementari:
+  \begin{equation}
+    \mathbf{L = p_1 \cdot \Delta V_1 + p_2 \cdot \Delta V_2 + \dots + p_n \cdot \Delta V_n}
+  \end{equation}
+  Rendendo gli intervallini $\Delta V_i$ sempre pi\`u piccoli (e aumentando corrispondentemente il numero $n$ di rettangoli), la somma delle loro aree coincide con esattezza con l'\textbf{area sottesa dalla curva} della trasformazione nel piano $(V, p)$ compresa tra $V_A$ e $V_B$.
+
+  \item \textbf{Trasformazione Isocora ($V = \text{costante}$, $\Delta V = 0$):}
+  Nel piano $(V, p)$ la trasformazione \`e rappresentata da un segmento verticale da $A$ a $B$. Poich\'e il volume non varia ($\Delta V = 0$), il pistone resta fermo e l'area sottesa \`e nulla:
+  \begin{equation}
+    \mathbf{L = 0}
+  \end{equation}
+
+  \item \textbf{Trasformazione Isoterma ($T = \text{costante}$):}
+  Per un gas perfetto a temperatura assoluta $T$ costante, la legge di Boyle ($p \cdot V = nRT = \text{cost.}$) descrive un arco di \textbf{iperbole equilatera} nel piano $(V, p)$. L'area sottesa da tale arco di iperbole tra il volume iniziale $V_A$ e il volume finale $V_B$ \`e fornita dalla formula operativa:
+  \begin{equation}
+    \mathbf{L = n \, R \, T \, \ln\!\left(\frac{V_B}{V_A}\right)}
+  \end{equation}
+  dove $\ln$ indica il logaritmo naturale (in base $e \approx 2{,}718$). Si noti che per un'espansione ($V_B > V_A$) si ha $\ln(V_B/V_A) > 0 \implies L > 0$, mentre per una compressione ($V_B < V_A$) si ha $\ln(V_B/V_A) < 0 \implies L < 0$.
+\end{enumerate}
+\end{leggefisica}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.92, >=Latex]
+  % ============================================================
+  % PANNELLO 1 (alto sinistra): ISOBARA
+  % ============================================================
+  \begin{scope}[xshift=0cm, yshift=5.6cm]
+    \fill[white] (-0.6,-0.7) rectangle (6.2,4.4);
+    \node[font=\small\sffamily\bfseries, accentRed] at (3.1, 4.1) {1. Trasformazione Isobara ($p = p_0$)};
+    % Area sottesa
+    \fill[accentAmber!25] (1.3, 0.5) rectangle (4.5, 2.8);
+    % Assi
+    \draw[->, thick] (0.2, 0.5) -- (5.8, 0.5) node[right, font=\small\bfseries] {$V$};
+    \draw[->, thick] (0.5, 0.1) -- (0.5, 3.8) node[above, font=\small\bfseries] {$p$};
+    % Proiezioni e segmento isobaro
+    \draw[dashed, primaryBlue!70] (0.5, 2.8) -- (1.3, 2.8);
+    \draw[dashed, gray!80] (1.3, 0.5) -- (1.3, 2.8);
+    \draw[dashed, gray!80] (4.5, 0.5) -- (4.5, 2.8);
+    \draw[line width=1.8pt, primaryBlue, ->] (1.3, 2.8) -- (2.9, 2.8);
+    \draw[line width=1.8pt, primaryBlue] (2.9, 2.8) -- (4.5, 2.8);
+    \fill[primaryBlue] (1.3, 2.8) circle (2.2pt) node[above left, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$A$};
+    \fill[primaryBlue] (4.5, 2.8) circle (2.2pt) node[above right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$B$};
+    % Etichette con Halo Shield
+    \node[left, font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] at (0.45, 2.8) {$p_0$};
+    \node[below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] at (1.3, 0.45) {$V_A$};
+    \node[below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] at (4.5, 0.45) {$V_B$};
+    \draw[<->, thick, primaryBlue] (1.3, 0.05) -- (4.5, 0.05) node[midway, below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$\Delta V$};
+    \node[font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=2pt, rounded corners=2pt] at (2.9, 1.65) {$L = p_0 \cdot \Delta V$};
+  \end{scope}
+
+  % ============================================================
+  % PANNELLO 2 (alto destra): PRESSIONE VARIABILE
+  % ============================================================
+  \begin{scope}[xshift=7.4cm, yshift=5.6cm]
+    \fill[white] (-0.6,-0.7) rectangle (6.2,4.4);
+    \node[font=\small\sffamily\bfseries, accentRed] at (3.1, 4.1) {2. Pressione Variabile (Area Sottesa)};
+    % Area sottesa sotto curva liscia
+    \fill[accentAmber!25] (1.2, 0.5) -- (1.2, 2.5)
+      plot[domain=1.2:4.8, samples=80] (\x, {2.35 + 0.55*sin(deg(2.0*(\x - 1.1))) + 0.12*(\x - 1.2)})
+      -- (4.8, 0.5) -- cycle;
+    % Rettangoli elementari di suddivisione Delta V_i
+    \foreach \xa/\xb/\ya in {1.2/1.65/2.55, 1.65/2.1/2.90, 2.1/2.55/2.65, 2.55/3.0/2.15} {
+      \draw[dashed, accentRed!75, line width=0.7pt] (\xa, 0.5) -- (\xa, \ya) -- (\xb, \ya) -- (\xb, 0.5);
+    }
+    % Assi
+    \draw[->, thick] (0.2, 0.5) -- (5.8, 0.5) node[right, font=\small\bfseries] {$V$};
+    \draw[->, thick] (0.5, 0.1) -- (0.5, 3.8) node[above, font=\small\bfseries] {$p$};
+    % Curva analitica
+    \draw[line width=1.8pt, primaryBlue] plot[domain=1.2:4.8, samples=80] (\x, {2.35 + 0.55*sin(deg(2.0*(\x - 1.1))) + 0.12*(\x - 1.2)});
+    \draw[dashed, gray!80] (1.2, 0.5) -- (1.2, 2.46);
+    \draw[dashed, gray!80] (4.8, 0.5) -- (4.8, 3.24);
+    \fill[primaryBlue] (1.2, 2.46) circle (2.2pt) node[above left, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$A$};
+    \fill[primaryBlue] (4.8, 3.24) circle (2.2pt) node[above right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$B$};
+    % Etichette
+    \node[below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] at (1.2, 0.45) {$V_A$};
+    \node[below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] at (4.8, 0.45) {$V_B$};
+    \node[below, font=\footnotesize\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] at (2.1, 0.45) {$\Delta V_1\,\Delta V_2\dots$};
+    \node[font=\small\bfseries, accentRed, fill=white, fill opacity=0.92, text opacity=1, inner sep=2pt, rounded corners=2pt] at (3.75, 1.55) {$L = \text{area sottesa}$};
+  \end{scope}
+
+  % ============================================================
+  % PANNELLO 3 (basso sinistra): ISOCORA
+  % ============================================================
+  \begin{scope}[xshift=0cm, yshift=0cm]
+    \fill[white] (-0.6,-0.7) rectangle (6.2,4.4);
+    \node[font=\small\sffamily\bfseries, accentRed] at (3.1, 4.1) {3. Trasformazione Isocora ($\Delta V = 0$)};
+    % Assi
+    \draw[->, thick] (0.2, 0.5) -- (5.8, 0.5) node[right, font=\small\bfseries] {$V$};
+    \draw[->, thick] (0.5, 0.1) -- (0.5, 3.8) node[above, font=\small\bfseries] {$p$};
+    % Segmento verticale isocoro
+    \draw[dashed, gray!70] (2.4, 0.5) -- (2.4, 1.2);
+    \draw[line width=1.8pt, primaryBlue, ->] (2.4, 1.2) -- (2.4, 2.25);
+    \draw[line width=1.8pt, primaryBlue] (2.4, 2.25) -- (2.4, 3.2);
+    \fill[primaryBlue] (2.4, 1.2) circle (2.2pt) node[left, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$A$};
+    \fill[primaryBlue] (2.4, 3.2) circle (2.2pt) node[left, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$B$};
+    \node[below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] at (2.4, 0.45) {$V_A = V_B$};
+    \node[font=\small\bfseries, accentRed, fill=white, fill opacity=0.95, text opacity=1, inner sep=3pt, draw=accentRed, rounded corners=2pt] at (4.3, 2.2) {$L = 0$};
+  \end{scope}
+
+  % ============================================================
+  % PANNELLO 4 (basso destra): ISOTERMA
+  % ============================================================
+  \begin{scope}[xshift=7.4cm, yshift=0cm]
+    \fill[white] (-0.6,-0.7) rectangle (6.2,4.4);
+    \node[font=\small\sffamily\bfseries, accentRed] at (3.1, 4.1) {4. Trasformazione Isoterma ($T = \text{cost.}$)};
+    % Area sottesa dall'iperbole p = 2.4 / (V - 0.5) + 0.5 -> p_plot(x) = 0.5 + 2.4 / (x - 0.3)
+    \fill[accentAmber!25] (1.3, 0.5) -- (1.3, 2.9)
+      plot[domain=1.3:4.7, samples=80] (\x, {0.5 + 2.4/(\x - 0.3)})
+      -- (4.7, 0.5) -- cycle;
+    % Assi
+    \draw[->, thick] (0.2, 0.5) -- (5.8, 0.5) node[right, font=\small\bfseries] {$V$};
+    \draw[->, thick] (0.5, 0.1) -- (0.5, 3.8) node[above, font=\small\bfseries] {$p$};
+    % Curva iperbole equilatera analitica
+    \draw[line width=1.8pt, primaryBlue] plot[domain=1.05:5.1, samples=90] (\x, {0.5 + 2.4/(\x - 0.3)});
+    \draw[dashed, gray!80] (1.3, 0.5) -- (1.3, 2.9);
+    \draw[dashed, gray!80] (4.7, 0.5) -- (4.7, 1.045);
+    \fill[primaryBlue] (1.3, 2.9) circle (2.2pt) node[above right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$A$};
+    \fill[primaryBlue] (4.7, 1.045) circle (2.2pt) node[above, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$B$};
+    \node[below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] at (1.3, 0.45) {$V_A$};
+    \node[below, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] at (4.7, 0.45) {$V_B$};
+    \node[font=\small\bfseries, accentRed, fill=white, fill opacity=0.95, text opacity=1, inner sep=2.5pt, draw=accentRed, rounded corners=2pt] at (3.75, 2.7) {$L = nRT \ln\!\left(\dfrac{V_B}{V_A}\right)$};
+  \end{scope}
+\end{tikzpicture}
+\par\vspace{1.5mm}{\small\textbf{Figura 8.1:} \textit{Rappresentazione geometrica del lavoro termodinamico $L$ nel piano di Clapeyron $(V, p)$ nei quattro casi della Tavola 22: trasformazione isobara, trasformazione a pressione variabile (approssimata con rettangoli di base $\Delta V_i$ sempre pi\`u piccoli), trasformazione isocora ($L = 0$) e trasformazione isoterma (arco di iperbole equilatera).}}
+\end{center}
+
+\section{L'Energia Interna $U$ e il Primo Principio della Termodinamica (Tavole 22--23)}
+
+Per formulare il principio di conservazione dell'energia nei processi termici, occorre introdurre una nuova grandezza fisica di stato, l'\textbf{energia interna} $U$, che racchiude tutta l'energia microscopica posseduta dalle particelle del sistema.
+
+\begin{boxlibro}[Energia Interna — Tavola 22]
+\textbf{Energia interna:} \textit{L'energia interna di un corpo \`e la somma dell'energia cinetica di agitazione termica, valutata nel sistema di riferimento del centro di massa, e dell'energia potenziale, valutata in assenza di forze conservative esterne, di tutte le particelle costituenti.}
+\end{boxlibro}
+
+In simboli, sommando i contributi di tutte le particelle che compongono il sistema, si scrive:
+\begin{equation}
+  \mathbf{U = \sum K_i + \sum U_i}
+\end{equation}
+dove $\sum K_i$ \`e la somma di tutte le energie cinetiche di agitazione termica e $\sum U_i$ \`e la somma di tutte le energie potenziali di interazione intermolecolare.
+
+\begin{commento}[Energia Interna di un Gas Perfetto (Tavola 23)]
+Nel modello del \textbf{gas perfetto}, le molecole sono considerate puntiformi e prive di forze attrattive o repulsive a distanza tra loro (interagiscono soltanto tramite urti elastici istantanei). Di conseguenza, il termine di energia potenziale intermolecolare \`e identicamente nullo ($\sum U_i = 0$) e l'energia interna coincide interamente con l'energia cinetica totale di agitazione termica:
+\[
+\mathbf{U = \sum K_i = N \cdot K_m}
+\]
+dove $N$ \`e il numero totale di molecole e $K_m$ \`e l'\textbf{energia cinetica media} di ciascuna particella. Poich\'e per la teoria cinetica dei gas $K_m$ dipende \textbf{unicamente dalla temperatura assoluta $T$} (per un gas perfetto monoatomico $K_m = \frac{3}{2} k_B T$, da cui $U = \frac{3}{2} N k_B T = \frac{3}{2} n R T$), ne discende una propriet\`a fondamentale: \textbf{l'energia interna $U$ di un gas perfetto \`e una funzione di stato che dipende esclusivamente dalla sua temperatura assoluta $T$}.
+\end{commento}
+
+Consideriamo ora un gas racchiuso in un cilindro con pistone mobile (Figura 8.2) e analizziamo le tre grandezze energetiche in gioco durante una trasformazione:
+\begin{itemize}[leftmargin=*]
+  \item $Q$: quantit\`a di \textbf{calore fornito} al gas (assorbito dall'ambiente);
+  \item $L$: \textbf{lavoro compiuto} dal gas sull'ambiente (spostando il pistone);
+  \item $\Delta U = U_B - U_A$: \textbf{variazione di energia interna} del gas.
+\end{itemize}
+
+Per la conservazione dell'energia, il calore $Q$ fornito al gas dal basso si ripartisce tra il lavoro $L$ che il gas compie sollevando il pistone e l'incremento $\Delta U$ della propria energia interna:
+\[
+Q = L + \Delta U
+\]
+Esplicitando la variazione di energia interna $\Delta U$, si ottiene l'enunciato canonico del \textbf{Primo Principio della Termodinamica}.
+
+\begin{boxlibro}[Primo Principio della Termodinamica — Tavola 23]
+\textbf{Primo principio:} \textit{La variazione $\Delta U$ dell'energia interna di ogni sistema termodinamico, qualunque sia la trasformazione che esso subisce, \`e uguale alla differenza fra la quantit\`a di calore $Q$ che il sistema assorbe dall'ambiente e il lavoro $L$ che compie sull'ambiente:}
+\begin{equation}
+  \mathbf{\Delta U = Q - L}
+\end{equation}
+\end{boxlibro}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  \fill[white] (-0.5,-0.5) rectangle (12.0,4.8);
+  % Cilindro con pistone mobile riscaldato dal basso (Tavola 22)
+  \begin{scope}[xshift=1.2cm, yshift=0.8cm]
+    % Gas interno
+    \fill[primaryBlue!10] (0, 0) rectangle (2.6, 2.3);
+    % Particelle di gas in agitazione termica
+    \foreach \x/\y in {0.4/0.5, 0.9/1.1, 1.5/0.6, 2.1/1.2, 0.6/1.8, 1.3/1.9, 2.0/1.8, 1.1/0.4, 2.2/0.5, 1.7/1.3} {
+      \fill[primaryBlue!75] (\x, \y) circle (1.4pt);
+    }
+    % Pareti del cilindro
+    \draw[line width=1.6pt, accentRed!80!black] (0, 3.2) -- (0, 0) -- (2.6, 0) -- (2.6, 3.2);
+    % Pistone mobile
+    \fill[slateBorder, draw=black, thick] (0.04, 2.3) rectangle (2.56, 2.65);
+    \draw[pattern=north east lines, pattern color=black!50] (0.04, 2.3) rectangle (2.56, 2.65);
+    % Asta del pistone
+    \draw[line width=1.4pt, black] (1.18, 2.65) -- (1.18, 3.6);
+    \draw[line width=1.4pt, black] (1.42, 2.65) -- (1.42, 3.6);
+    % Freccia lavoro L verso l'alto
+    \draw[->, ultra thick, accentGreen] (1.9, 2.8) -- (1.9, 3.65) node[right, font=\small\bfseries, accentGreen, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$L$ (lavoro compiuto)};
+    % Fiamma / resistenza termica sotto il cilindro
+    \draw[line width=1.4pt, accentRed, decorate, decoration={zigzag, segment length=7pt, amplitude=3.5pt}] (0.15, -0.25) -- (2.45, -0.25);
+    \draw[->, ultra thick, accentRed] (0.7, -0.85) -- (0.7, -0.4);
+    \draw[->, ultra thick, accentRed] (1.9, -0.85) -- (1.9, -0.4);
+    \node[font=\small\bfseries, accentRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] at (1.3, -0.85) {$Q$ (calore fornito)};
+    % Etichetta Delta U interna
+    \node[font=\small\bfseries, primaryBlue, fill=white, fill opacity=0.92, text opacity=1, inner sep=2pt, rounded corners=2pt] at (1.3, 1.15) {Gas ($\Delta U$)};
+  \end{scope}
+
+  % Bilancio energetico a destra
+  \begin{scope}[xshift=5.8cm, yshift=1.2cm]
+    \node[draw=primaryBlue, fill=slateBg, rounded corners=4pt, line width=1pt, inner sep=10pt, align=left, font=\small] at (2.8, 1.6) {%
+      \textbf{Bilancio Energetico del Sistema:}\\[4pt]
+      $\displaystyle \mathbf{Q = L + \Delta U} \iff \mathbf{\Delta U = Q - L}$\\[6pt]
+      \textbullet\ $Q > 0$: calore assorbito dal gas ($Q < 0$: ceduto)\\
+      \textbullet\ $L > 0$: lavoro compiuto dal gas ($L < 0$: subito)\\
+      \textbullet\ $\Delta U > 0$: aumento di energia interna ($\Delta T > 0$)
+    };
+  \end{scope}
+\end{tikzpicture}
+\par\vspace{1.5mm}{\small\textbf{Figura 8.2:} \textit{Schema del cilindro con pistone mobile riscaldato dal basso (Tavole 22--23): il calore $Q$ assorbito dal gas si trasforma in lavoro meccanico $L$ compiuto sul pistone e in variazione $\Delta U$ dell'energia interna del gas ($Q = L + \Delta U \iff \Delta U = Q - L$).}}
+\end{center}
+
+\section{Applicazioni del Primo Principio alle Trasformazioni Fondamentali (Tavola 23)}
+
+Applicando l'equazione generale $\Delta U = Q - L$ alle trasformazioni particolari di un gas perfetto, si ricavano immediatamente due casi fondamentali analizzati alla Tavola 23.
+
+\begin{leggefisica}[1° Caso — Trasformazione Isocora ($\Delta V = 0$) — Tavola 23]
+In una trasformazione \textbf{isocora} (a volume costante), il pistone \`e bloccato e non avviene alcuna variazione di volume:
+\[
+\Delta V = 0 \implies L = 0
+\]
+Sostituendo $L = 0$ nel Primo Principio della Termodinamica $\Delta U = Q - L$:
+\begin{equation}
+  \mathbf{\Delta U = Q}
+\end{equation}
+\textbf{Significato fisico:} \textit{Tutto il calore fornito al gas si trasforma interamente in aumento dell'energia interna} (e quindi in innalzamento della temperatura assoluta $T$ e della pressione $p$).
+\end{leggefisica}
+
+\begin{leggefisica}[2° Caso — Trasformazione Isoterma di un Gas Perfetto ($T = \text{cost.}$) — Tavola 23]
+In una trasformazione \textbf{isoterma} (a temperatura costante) di un gas perfetto, poich\'e l'energia interna $U = N \cdot K_m$ dipende esclusivamente dalla temperatura $T$, essa rimane invariata:
+\[
+T = \text{cost.} \implies \Delta U = 0
+\]
+Sostituendo $\Delta U = 0$ nel Primo Principio della Termodinamica $\Delta U = Q - L$:
+\begin{equation}
+  0 = Q - L \implies \mathbf{Q = L}
+\end{equation}
+\textbf{Significato fisico:} \textit{Tutto il calore fornito al gas viene integralmente convertito in lavoro compiuto dal gas sull'ambiente} (e, per un gas perfetto, coincide con $Q = L = n R T \ln\frac{V_B}{V_A}$).
+\end{leggefisica}
+
+\begin{table}[htbp]
+\centering
+\caption{Quadro sinottico del lavoro e del Primo Principio nelle trasformazioni fondamentali di un gas perfetto (Tavole 22--23).}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\textwidth}{>{\bfseries}l c c c >{\raggedright\arraybackslash}X}
+\toprule
+Trasformazione & Vincolo & Lavoro $L$ & $\Delta U$ & Primo Principio ($\Delta U = Q - L$) \\
+\midrule
+Isobara & $p = p_0$ & $p_0 (V_B - V_A)$ & $\neq 0$ & $Q = \Delta U + p_0 \Delta V$ \\
+Isocora & $\Delta V = 0$ & $0$ & $\neq 0$ & $\mathbf{\Delta U = Q}$ (tutto il calore aumenta $U$) \\
+Isoterma & $T = \text{cost.}$ & $nRT \ln\!\left(\dfrac{V_B}{V_A}\right)$ & $0$ & $\mathbf{Q = L}$ (tutto il calore diventa lavoro) \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \end{document}
