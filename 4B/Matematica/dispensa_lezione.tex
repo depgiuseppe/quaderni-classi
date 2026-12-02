@@ -2121,4 +2121,701 @@ $\sin(\alpha - \beta)$ & $\sin\alpha\cos\beta - \cos\alpha\sin\beta$ & Stesso se
 \label{tab:formule_addizione_sottrazione_4b}
 \end{table}
 
+
+% ==============================================================================
+% LEZIONE 09 (TAVOLE 37-39): ESERCIZIO 60, TANGENTE DI SOMMA/DIFFERENZA,
+% METODO DELL'ANGOLO AGGIUNTO E ANGOLO TRA DUE RETTE
+% ==============================================================================
+\section{Applicazioni con Funzioni Goniometriche Inverse: Esercizio n\textdegree\ 60 (Tavola 37)}
+
+Nella seconda parte della Tavola 37 viene affrontato un esercizio classico di sintesi tra le formule di addizione e le funzioni goniometriche inverse: il calcolo esatto del seno di una somma in cui uno degli argomenti \`e espresso tramite la funzione arcocoseno.
+
+\begin{esercizio}[Esercizio n\textdegree\ 60: Calcolo di $\sin\left(\frac{\pi}{3} + \arccos\frac{4}{5}\right)$ (Tavola 37)]
+Calcolare il valore esatto dell'espressione:
+\begin{equation}
+    \sin\left(\frac{\pi}{3} + \arccos\frac{4}{5}\right)
+\end{equation}
+\textbf{Risoluzione metodologica passo-passo:}
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Introduzione dell'angolo ausiliario $\beta$:}
+    Poniamo per definizione:
+    \begin{equation}
+        \beta = \arccos\frac{4}{5} \iff \cos\beta = \frac{4}{5} \quad \text{con } \beta \in \left(0, \, \frac{\pi}{2}\right)
+    \end{equation}
+    Poich\'e l'argomento $\frac{4}{5}$ \`e strettamente positivo e il codominio principale dell'arcocoseno \`e $[0, \pi]$, l'angolo $\beta$ appartiene al \textbf{primo quadrante}, in cui sia il coseno sia il seno sono positivi ($\sin\beta > 0$).
+
+    \item \textbf{Espansione mediante la formula di addizione del seno:}
+    Sostituendo $\arccos\frac{4}{5} = \beta$ nell'espressione di partenza:
+    \begin{equation}
+        \sin\left(\frac{\pi}{3} + \beta\right) = \sin\frac{\pi}{3}\cos\beta + \sin\beta\cos\frac{\pi}{3} = \frac{\sqrt{3}}{2}\cos\beta + \left(\sin\beta\right)\frac{1}{2}
+    \end{equation}
+
+    \item \textbf{Determinazione esatta di $\sin\beta$ tramite la Prima Relazione Fondamentale:}
+    Dall'identit\`a fondamentale $\sin^2\beta + \cos^2\beta = 1$, ricaviamo $\sin^2\beta$:
+    \begin{equation}
+        \sin^2\beta = 1 - \cos^2\beta = 1 - \left(\frac{4}{5}\right)^2 = 1 - \frac{16}{25} = \frac{9}{25}
+    \end{equation}
+    Estraendo la radice quadrata aritmetica positiva (poich\'e $\beta \in \left(0, \frac{\pi}{2}\right) \implies \sin\beta > 0$):
+    \begin{equation}
+        \sin\beta = +\sqrt{\frac{9}{25}} = \frac{3}{5}
+    \end{equation}
+
+    \item \textbf{Sostituzione finale e somma dei radicali:}
+    \begin{equation}
+        \sin\left(\frac{\pi}{3} + \arccos\frac{4}{5}\right) = \frac{\sqrt{3}}{2}\cdot\frac{4}{5} + \frac{1}{2}\cdot\frac{3}{5} = \frac{4\sqrt{3}}{10} + \frac{3}{10} = \mathbf{\frac{4\sqrt{3} + 3}{10}}
+    \end{equation}
+\end{enumerate}
+\end{esercizio}
+
+\section{Formule di Addizione e Sottrazione della Tangente (Tavola 37)}
+
+\begin{teorema}[Formule di Addizione e Sottrazione della Tangente]
+Per ogni coppia di angoli orientati $\alpha, \beta \in \mathbb{R}$ tali che $\alpha, \beta, \alpha \pm \beta \neq \frac{\pi}{2} + k\pi$ ($k \in \mathbb{Z}$), valgono le identit\`a:
+\begin{equation}
+    \tan(\alpha + \beta) = \frac{\tan\alpha + \tan\beta}{1 - \tan\alpha\tan\beta}, \qquad \tan(\alpha - \beta) = \frac{\tan\alpha - \tan\beta}{1 + \tan\alpha\tan\beta}
+\end{equation}
+riassumibili nella forma compatta unificata:
+\begin{equation}
+    \tan(\alpha \pm \beta) = \frac{\tan\alpha \pm \tan\beta}{1 \mp \tan\alpha\tan\beta}
+\end{equation}
+\end{teorema}
+
+\begin{dimostrazione}[Deduzione Analitica per Divisione Termine a Termine (Tavola 37)]
+Per la seconda relazione fondamentale della goniometria, esprimiamo $\tan(\alpha + \beta)$ come rapporto tra il seno e il coseno dell'angolo somma (sotto le Condizioni di Esistenza $\cos\alpha \neq 0$, $\cos\beta \neq 0$ e $\cos(\alpha+\beta) \neq 0$):
+\begin{equation}
+    \tan(\alpha + \beta) = \frac{\sin(\alpha + \beta)}{\cos(\alpha + \beta)} = \frac{\sin\alpha\cos\beta + \sin\beta\cos\alpha}{\cos\alpha\cos\beta - \sin\alpha\sin\beta}
+\end{equation}
+Dividiamo sia il numeratore sia il denominatore della frazione per il prodotto non nullo $\cos\alpha\cos\beta$:
+\begin{align}
+    \tan(\alpha + \beta) &= \frac{\dfrac{\sin\alpha\cos\beta + \sin\beta\cos\alpha}{\cos\alpha\cos\beta}}{\dfrac{\cos\alpha\cos\beta - \sin\alpha\sin\beta}{\cos\alpha\cos\beta}} = \frac{\dfrac{\sin\alpha\cos\beta}{\cos\alpha\cos\beta} + \dfrac{\sin\beta\cos\alpha}{\cos\alpha\cos\beta}}{\dfrac{\cos\alpha\cos\beta}{\cos\alpha\cos\beta} - \dfrac{\sin\alpha\sin\beta}{\cos\alpha\cos\beta}} \\[4pt]
+    &= \frac{\dfrac{\sin\alpha}{\cos\alpha} + \dfrac{\sin\beta}{\cos\beta}}{1 - \dfrac{\sin\alpha}{\cos\alpha}\cdot\dfrac{\sin\beta}{\cos\beta}} = \mathbf{\frac{\tan\alpha + \tan\beta}{1 - \tan\alpha\tan\beta}}
+\end{align}
+Sostituendo $-\beta$ al posto di $\beta$ e ricordando che la funzione tangente \`e dispari ($\tan(-\beta) = -\tan\beta$), si ottiene immediatamente la formula di sottrazione $\tan(\alpha - \beta) = \frac{\tan\alpha - \tan\beta}{1 + \tan\alpha\tan\beta}$.
+\end{dimostrazione}
+
+% ==============================================================================
+% CAPITOLO 9: COMBINAZIONE LINEARE, ANGOLO AGGIUNTO E ANGOLO TRA DUE RETTE (TAVOLE 38-39)
+% ==============================================================================
+\chapter{Metodo dell'Angolo Aggiunto e Angolo tra Due Rette (Tavole 38--39)}
+
+\section{Combinazione Lineare di Funzioni e Metodo dell'Angolo Aggiunto (Tavola 38)}
+
+\begin{definizione}[Combinazione Lineare di Funzioni]
+Date due funzioni reali $f(x)$ e $g(x)$ e due coefficienti reali costanti $a, b \in \mathbb{R}$, la funzione:
+\begin{equation}
+    h(x) = a \cdot f(x) + b \cdot g(x)
+\end{equation}
+si definisce \textbf{combinazione lineare} delle funzioni $f(x)$ e $g(x)$.
+\end{definizione}
+
+Un caso di fondamentale importanza in matematica e in fisica (nella sovrapposizione di onde armoniche isofrequenziali) \`e la combinazione lineare delle funzioni seno e coseno aventi la medesima pulsazione:
+\begin{equation}
+    y = a\sin x + b\cos x
+\end{equation}
+Come mostrato dall'esplorazione grafica con GeoGebra alla Tavola 38 del quaderno, la somma di un'onda sinusoidale $g(x) = a\sin x$ e di un'onda cosinusoidale $h(x) = b\cos x$ genera sempre \textbf{un'unica sinusoide} dilatata verticalmente di ampiezza $r$ e traslata orizzontalmente (sfasata) di un angolo $\alpha$, detto \textbf{angolo aggiunto}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.82\textwidth]{immagini/geogebra_angolo_aggiunto_p38.png}
+\caption{Ritaglio originale dell'esplorazione GeoGebra dal quaderno (Tavola 38): la combinazione lineare $f(x) = 5\sin x + 7\cos x$ (curva verde) di $g(x) = 5\sin x$ (rossa, $a=5$) e $h(x) = 7\cos x$ (blu, $b=7$) produce un'unica sinusoide di ampiezza $r = \sqrt{5^2 + 7^2} = \sqrt{74} \approx 8{,}6$.}
+\label{fig:geogebra_angolo_aggiunto_4b}
+\end{figure}
+
+\begin{teorema}[Metodo dell'Angolo Aggiunto (Tavola 38)]
+Ogni combinazione lineare di seno e coseno con coefficienti reali $a, b \in \mathbb{R}$ (non entrambi nulli) pu\`o essere trasformata in un'unica funzione sinusoidale:
+\begin{equation}
+    a\sin x + b\cos x = r \cdot \sin(x + \alpha)
+\end{equation}
+dove l'\textbf{ampiezza risultante} $r > 0$ e l'\textbf{angolo aggiunto} $\alpha$ sono determinati dal sistema:
+\begin{equation}
+    r = \sqrt{a^2 + b^2}, \qquad \begin{cases} \cos\alpha = \dfrac{a}{r} \\[6pt] \sin\alpha = \dfrac{b}{r} \end{cases} \implies \tan\alpha = \frac{b}{a} \quad (a \neq 0)
+\end{equation}
+\end{teorema}
+
+\begin{dimostrazione}[Deduzione Analitica di $r$ e $\alpha$ (Tavola 38)]
+Sviluppiamo il secondo membro $r\sin(x + \alpha)$ mediante la formula di addizione del seno:
+\begin{equation}
+    r\cdot\sin(x + \alpha) = r\big(\sin x\cos\alpha + \sin\alpha\cos x\big) = (r\cos\alpha)\sin x + (r\sin\alpha)\cos x
+\end{equation}
+Per il principio di identit\`a, affinch\'e tale espressione coincida con $a\sin x + b\cos x$ per ogni $x \in \mathbb{R}$, i coefficienti di $\sin x$ e $\cos x$ devono coincidere:
+\begin{equation}
+    \begin{cases} a = r\cos\alpha & \text{(I)} \\ b = r\sin\alpha & \text{(II)} \end{cases}
+\end{equation}
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Calcolo dell'ampiezza $r$:} Eleviamo al quadrato ambo i membri delle due equazioni e sommiamole membro a membro:
+    \begin{equation}
+        \begin{cases} a^2 = r^2\cos^2\alpha \\ b^2 = r^2\sin^2\alpha \end{cases} \implies a^2 + b^2 = r^2(\underbrace{\sin^2\alpha + \cos^2\alpha}_{= 1}) = r^2 \implies \mathbf{r = \sqrt{a^2 + b^2}}
+    \end{equation}
+    \item \textbf{Calcolo dell'angolo aggiunto $\alpha$:} Supposto $a \neq 0$, dividiamo membro a membro la seconda equazione per la prima:
+    \begin{equation}
+        \frac{b}{a} = \frac{r\sin\alpha}{r\cos\alpha} \implies \mathbf{\tan\alpha = \frac{b}{a}}
+    \end{equation}
+\end{enumerate}
+\end{dimostrazione}
+
+\begin{attenzione}[Regola dei Segni per l'Individuazione del Quadrante di $\alpha$ (Tavola 38)]
+Poich\'e la funzione tangente ha periodo $\pi$, l'equazione $\tan\alpha = \frac{b}{a}$ ammette in $[0, 2\pi)$ due soluzioni diametralmente opposte sulla circonferenza goniometrica. Per scegliere l'unico quadrante corretto di $\alpha$ (e stabilire se $\alpha = \arctan\frac{b}{a}$ oppure $\alpha = \arctan\frac{b}{a} + \pi$), occorre osservare i segni di $a$ e $b$ nel sistema $\begin{cases} a = r\cos\alpha \\ b = r\sin\alpha \end{cases}$ (essendo $r > 0$):
+\begin{itemize}
+    \item \textbf{Il segno di $a$ \`e lo stesso di $\cos\alpha$;}
+    \item \textbf{Il segno di $b$ \`e lo stesso di $\sin\alpha$.}
+\end{itemize}
+\end{attenzione}
+
+\begin{esercizio}[Trasformazione con l'Angolo Aggiunto: $3\sin x - \sqrt{3}\cos x$ (Tavola 38)]
+Scrivere la combinazione lineare $3\sin x - \sqrt{3}\cos x$ nella forma $r\sin(x + \alpha)$, essendo $a = 3$ e $b = -\sqrt{3}$.\\
+\textbf{Svolgimento passo-passo:}
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Calcolo dell'ampiezza $r$:}
+    \begin{equation}
+        r = \sqrt{a^2 + b^2} = \sqrt{3^2 + (-\sqrt{3})^2} = \sqrt{9 + 3} = \sqrt{12} = \mathbf{2\sqrt{3}}
+    \end{equation}
+    \item \textbf{Calcolo della tangente di $\alpha$ e determinazione del quadrante:}
+    \begin{equation}
+        \tan\alpha = \frac{b}{a} = \frac{-\sqrt{3}}{3}
+    \end{equation}
+    Analizziamo i segni dei coefficienti:
+    \begin{equation}
+        \begin{cases}
+            \cos\alpha > 0 & \text{perch\'e } a = 3 > 0 \\
+            \sin\alpha < 0 & \text{perch\'e } b = -\sqrt{3} < 0
+        \end{cases} \implies \alpha \text{ appartiene al \textbf{IV quadrante}}
+    \end{equation}
+    Dalla tabella degli archi notevoli ($\tan\frac{\pi}{6} = \frac{\sqrt{3}}{3}$), l'angolo del IV quadrante avente tangente pari a $-\frac{\sqrt{3}}{3}$ \`e:
+    \begin{equation}
+        \alpha = -\frac{\pi}{6} \quad \left(\text{oppure } \alpha = \frac{11}{6}\pi\right)
+    \end{equation}
+    \item \textbf{Forma sinusoidale compatta finale:}
+    \begin{equation}
+        3\sin x - \sqrt{3}\cos x = \mathbf{2\sqrt{3}\sin\left(x - \frac{\pi}{6}\right)}
+    \end{equation}
+\end{enumerate}
+\end{esercizio}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.9]
+    \draw[step=0.5cm, gray!15, very thin] (-1.4,-1.4) grid (1.6,1.4);
+    \draw[->, >=Latex, line width=0.9pt] (-1.35,0) -- (1.65,0) node[right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$x$};
+    \draw[->, >=Latex, line width=0.9pt] (0,-1.35) -- (0,1.45) node[above, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$y$};
+    \draw[line width=1.1pt, primaryBlue] (0,0) circle (1);
+    % Retta della tangente x = 1
+    \draw[line width=0.9pt, alertRed] (1,-1.3) -- (1,1.3);
+    % Raggio per +pi/6 (II quadrante scartato) e -pi/6 (IV quadrante)
+    \draw[dashed, alertRed, line width=0.9pt] ({-cos(30)}, {sin(30)}) -- (1, {-tan(30)});
+    \draw[line width=1.4pt, accentTeal, ->, >=Latex] (0,0) -- ({cos(-30)}, {sin(-30)});
+    \fill[alertRed] (1, {-tan(30)}) circle (1.6pt);
+    % Arco -pi/6
+    \draw[line width=1.0pt, alertRed] (0.42,0) arc (0:-30:0.42);
+    \node at (0.62, -0.16) [font=\small\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt, rounded corners=1pt] {$-\frac{\pi}{6}$};
+    \node at (1.38, -0.58) [font=\small\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$-\frac{\sqrt{3}}{3}$};
+    \node at (0.72, -1.08) [font=\small\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {IV Quadrante ($\cos\alpha>0, \sin\alpha<0$)};
+    \node at (-0.82, 0.82) [font=\small, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {II Quad. (scartato)};
+    \node at (-0.14,-0.14) [font=\small, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$O$};
+\end{tikzpicture}
+\caption{Individuazione geometrica dell'angolo aggiunto $\alpha = -\frac{\pi}{6}$ nel IV quadrante sulla circonferenza goniometrica (Tavola 38): tra i due archi con $\tan\alpha = -\frac{\sqrt{3}}{3}$, la condizione $\cos\alpha > 0 \land \sin\alpha < 0$ seleziona univocamente il punto nel IV quadrante.}
+\label{fig:angolo_aggiunto_iv_quad_4b}
+\end{figure}
+
+\section{Angolo tra Due Rette nel Piano Cartesiano (Tavole 38--39)}
+
+Un'applicazione geometrica diretta della formula di sottrazione della tangente consiste nel calcolo dell'ampiezza dell'angolo $\gamma$ formato da due rette incidenti nel piano cartesiano.
+
+\begin{teorema}[Formula dell'Angolo tra Due Rette (Tavole 38--39)]
+Siano date nel piano cartesiano due rette non verticali e non perpendicolari tra loro:
+\begin{equation}
+    r_1: \quad y = m x + q, \qquad r_2: \quad y = m' x + q'
+\end{equation}
+che formano con la direzione positiva dell'asse $x$ gli angoli orientati $\alpha$ e $\beta$, tali che $m = \tan\alpha$ e $m' = \tan\beta$. L'angolo orientato $\gamma = \alpha - \beta$ compreso tra le due rette soddisfa la relazione:
+\begin{equation}
+    \tan\gamma = \frac{m - m'}{1 + m \cdot m'} \implies \gamma = \arctan\left(\frac{m - m'}{1 + m \cdot m'}\right) \qquad (1 + m \cdot m' \neq 0)
+\end{equation}
+\end{teorema}
+
+\begin{dimostrazione}[Deduzione Geometrica e Goniometrica (Tavola 38)]
+Con riferimento al triangolo formato dalle due rette incidenti e dall'asse delle ascisse (Figura \ref{fig:angolo_due_rette_4b}):
+\begin{enumerate}[leftmargin=2em]
+    \item Per il teorema dell'angolo esterno di un triangolo, l'angolo esterno $\alpha$ \`e uguale alla somma dei due angoli interni non adiacenti $\beta$ e $\gamma$:
+    \begin{equation}
+        \alpha = \beta + \gamma \implies \gamma = \alpha - \beta
+    \end{equation}
+    \item Ricordando il significato goniometrico del coefficiente angolare di una retta ($m = \frac{\Delta y}{\Delta x} = \tan\alpha$ e $m' = \tan\beta$), applichiamo la formula di sottrazione della tangente:
+    \begin{equation}
+        \tan\gamma = \tan(\alpha - \beta) = \frac{\tan\alpha - \tan\beta}{1 + \tan\alpha\tan\beta} = \mathbf{\frac{m - m'}{1 + m \cdot m'}}
+    \end{equation}
+\end{enumerate}
+\end{dimostrazione}
+
+\begin{metodo}[Interpretazione del Segno di $\tan\gamma$ e Caso di Perpendicolarit\`a (Tavola 39)]
+\begin{itemize}
+    \item \textbf{Se $\tan\gamma > 0$:} l'angolo orientato $\gamma$ \`e \textbf{acuto} ($\gamma \in (0^\circ, 90^\circ)$);
+    \item \textbf{Se $\tan\gamma < 0$:} l'angolo orientato $\gamma = \arctan(\tan\gamma)$ risulta negativo (corrispondente all'angolo supplementare \textbf{ottuso} $180^\circ - |\gamma|$, mentre l'angolo acuto tra le due rette ha tangente $|\tan\gamma| = \left|\frac{m - m'}{1 + mm'}\right|$);
+    \item \textbf{Se $1 + m \cdot m' = 0 \iff m \cdot m' = -1$:} il denominatore si annulla ($\tan\gamma$ non esiste poich\'e tende all'infinito) e le due rette sono \textbf{perpendicolari} ($\gamma = 90^\circ = \frac{\pi}{2}$).
+\end{itemize}
+\end{metodo}
+
+\begin{esercizio}[Calcolo dell'Angolo tra le Rette $y = -x + 2$ e $y = \frac{2}{3}x + 1$ (Tavole 38--39)]
+Determinare l'angolo $\gamma$ formato dalle due rette rappresentate alla Tavola 38:
+\begin{equation}
+    r_1: \quad y = -x + 2 \quad (m = -1), \qquad r_2: \quad y = \frac{2}{3}x + 1 \quad \left(m' = \frac{2}{3}\right)
+\end{equation}
+\textbf{Svolgimento (Tavola 39):}
+Sostituiamo i coefficienti angolari $m = -1$ e $m' = \frac{2}{3}$ nella formula di $\tan\gamma$:
+\begin{equation}
+    \tan\gamma = \frac{m - m'}{1 + m \cdot m'} = \frac{-1 - \dfrac{2}{3}}{1 + (-1)\cdot\dfrac{2}{3}} = \frac{\dfrac{-3 - 2}{3}}{\dfrac{3 - 2}{3}} = \frac{-5}{1} = \mathbf{-5}
+\end{equation}
+Passando all'arcotangente:
+\begin{equation}
+    \gamma = \arctan(-5) \approx \mathbf{-78{,}7^\circ} \quad (-78{,}69^\circ)
+\end{equation}
+L'angolo geometrico acuto compreso tra le due rette misura pertanto $|\gamma| \approx 78{,}7^\circ$, mentre l'angolo ottuso adiacente misura $180^\circ - 78{,}7^\circ = 101{,}3^\circ$.
+\end{esercizio}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.25]
+    \draw[step=0.5cm, gray!15, very thin] (-2.5,-1.2) grid (3.5,3.5);
+    \draw[->, >=Latex, line width=0.95pt] (-2.5,0) -- (3.7,0) node[right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$x$};
+    \draw[->, >=Latex, line width=0.95pt] (0,-1.2) -- (0,3.7) node[above, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$y$};
+    \node at (-0.22,-0.22) [font=\small, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$O$};
+
+    % Retta r2: y = (2/3)x + 1 (in rosso come sul quaderno, passa per (-1.5, 0) e (0, 1) e (3, 3))
+    \draw[line width=1.4pt, alertRed] (-2.4, -0.6) -- (3.3, 3.2);
+    \node at (2.45, 3.15) [font=\small\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$y = \frac{2}{3}x + 1 \;\; (m' = \frac{2}{3})$};
+
+    % Retta r1: y = -x + 2 (in blu come sul quaderno, passa per (2, 0), (0, 2), (-1.2, 3.2), (3.1, -1.1))
+    \draw[line width=1.4pt, primaryBlue] (-1.3, 3.3) -- (3.1, -1.1);
+    \node at (2.45, -1.05) [font=\small\bfseries, color=primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$y = -x + 2 \;\; (m = -1)$};
+
+    % Punto di intersezione P(0.6, 1.4)
+    \fill[examplePurple] (0.6, 1.4) circle (2.2pt);
+    \node at (0.55, 2.05) [font=\small\bfseries, color=examplePurple, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$P\left(\frac{3}{5}, \, \frac{7}{5}\right)$};
+
+    % Arco gamma nel punto d'intersezione P(0.6, 1.4) tra -45° (o 135°) e 33.69°
+    \draw[line width=1.2pt, examplePurple] ({0.6 + 0.55*cos(-45)}, {1.4 + 0.55*sin(-45)}) arc (-45:33.69:0.55);
+    \node at (1.42, 1.35) [font=\small\bfseries, color=examplePurple, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.3pt, rounded corners=1pt] {$|\gamma| \approx 78{,}7^\circ$};
+
+    % Arco beta in (-1.5, 0)
+    \draw[line width=0.9pt, alertRed] (-1.0, 0) arc (0:33.69:0.5);
+    \node at (-0.78, 0.22) [font=\small\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt, rounded corners=1pt] {$\beta$};
+
+    % Arco alpha in (2, 0)
+    \draw[line width=0.9pt, primaryBlue] (2.45, 0) arc (0:135:0.45);
+    \node at (2.32, 0.48) [font=\small\bfseries, color=primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt, rounded corners=1pt] {$\alpha$};
+\end{tikzpicture}
+\caption{Rappresentazione cartesiana dell'angolo $\gamma$ compreso tra le rette $y = -x + 2$ ($m = -1$) e $y = \frac{2}{3}x + 1$ ($m' = \frac{2}{3}$) (Tavole 38--39): dal triangolo con l'asse $x$ si ricava $\gamma = \alpha - \beta$ e $\tan\gamma = \frac{m-m'}{1+mm'} = -5 \implies |\gamma| \approx 78{,}7^\circ$.}
+\label{fig:angolo_due_rette_4b}
+\end{figure}
+
+% ==============================================================================
+% CAPITOLO 10: FORMULE DI DUPLICAZIONE, BISEZIONE, PARAMETRICHE, PROSTAFERESI E WERNER (TAVOLE 39-41)
+% ==============================================================================
+\chapter{Formule di Duplicazione, Bisezione, Parametriche, Prostaferesi e Werner (Tavole 39--41)}
+
+\section{Formule di Duplicazione e Riduzione di Potenza (Tavola 39)}
+
+Le \textbf{formule di duplicazione} consentono di esprimere le funzioni goniometriche dell'angolo doppio $2\alpha$ in funzione di quelle dell'angolo semplice $\alpha$. Esse discendono direttamente dalle formule di addizione ponendo $\beta = \alpha$.
+
+\begin{teorema}[Formule di Duplicazione (Tavola 39)]
+Per ogni angolo $\alpha \in \mathbb{R}$ valgono le seguenti identit\`a fondamentali:
+\begin{align}
+    \sin(2\alpha) &= 2\sin\alpha\cos\alpha \\[4pt]
+    \cos(2\alpha) &= \cos^2\alpha - \sin^2\alpha = 1 - 2\sin^2\alpha = 2\cos^2\alpha - 1 \\[4pt]
+    \tan(2\alpha) &= \frac{2\tan\alpha}{1 - \tan^2\alpha} \qquad \left(\text{C.E.: } \alpha \neq \frac{\pi}{2} + k\pi \;\land\; \alpha \neq \frac{\pi}{4} + k\frac{\pi}{2}, \; k \in \mathbb{Z}\right)
+\end{align}
+\end{teorema}
+
+\begin{dimostrazione}[Deduzione dalle Formule di Addizione (Tavola 39)]
+Scriviamo $2\alpha = \alpha + \alpha$ e applichiamo le formule di addizione:
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Seno di $2\alpha$:}
+    \begin{equation}
+        \sin(2\alpha) = \sin(\alpha + \alpha) = \sin\alpha\cos\alpha + \cos\alpha\sin\alpha = \mathbf{2\sin\alpha\cos\alpha}
+    \end{equation}
+    \item \textbf{Coseno di $2\alpha$:}
+    \begin{equation}
+        \cos(2\alpha) = \cos(\alpha + \alpha) = \cos\alpha\cos\alpha - \sin\alpha\sin\alpha = \mathbf{\cos^2\alpha - \sin^2\alpha}
+    \end{equation}
+    Sostituendo la Prima Relazione Fondamentale ($\cos^2\alpha = 1 - \sin^2\alpha$ oppure $\sin^2\alpha = 1 - \cos^2\alpha$), si ottengono le due forme equivalenti:
+    \begin{align}
+        \cos(2\alpha) &= (1 - \sin^2\alpha) - \sin^2\alpha = \mathbf{1 - 2\sin^2\alpha} \\
+        \cos(2\alpha) &= \cos^2\alpha - (1 - \cos^2\alpha) = \mathbf{2\cos^2\alpha - 1}
+    \end{align}
+    \item \textbf{Tangente di $2\alpha$:} Sotto le condizioni di esistenza $\alpha \neq \frac{\pi}{2} + k\pi$ (esistenza di $\tan\alpha$) e $2\alpha \neq \frac{\pi}{2} + k\pi \iff \alpha \neq \frac{\pi}{4} + k\frac{\pi}{2}$ (esistenza di $\tan(2\alpha)$ e non annullamento del denominatore $1 - \tan^2\alpha \neq 0$):
+    \begin{equation}
+        \tan(2\alpha) = \tan(\alpha + \alpha) = \frac{\tan\alpha + \tan\alpha}{1 - \tan\alpha\tan\alpha} = \mathbf{\frac{2\tan\alpha}{1 - \tan^2\alpha}}
+    \end{equation}
+\end{enumerate}
+\end{dimostrazione}
+
+\begin{corollario}[Formule Inverse di Duplicazione -- Riduzione di Potenza (Tavola 39)]
+Isolando $\sin^2\alpha$ e $\cos^2\alpha$ dalle due forme alternative di $\cos(2\alpha)$, si ottengono le identit\`a di \textbf{riduzione di potenza} (utilissime per abbassare il grado di espressioni goniometriche quadratiche):
+\begin{equation}
+    \sin^2\alpha = \frac{1 - \cos(2\alpha)}{2}, \qquad \cos^2\alpha = \frac{1 + \cos(2\alpha)}{2}
+\end{equation}
+\end{corollario}
+
+\section{Formule di Bisezione e Forma Razionale della Tangente (Tavole 39--40)}
+
+Sostituendo l'angolo $\alpha$ con l'angolo met\`a $\frac{\alpha}{2}$ (cosicch\'e $2 \cdot \frac{\alpha}{2} = \alpha$) nelle formule inverse di duplicazione, si ricavano le \textbf{formule di bisezione}.
+
+\begin{teorema}[Formule di Bisezione (Tavole 39--40)]
+Per ogni angolo $\alpha \in \mathbb{R}$ valgono le relazioni:
+\begin{align}
+    \sin\frac{\alpha}{2} &= \pm\sqrt{\frac{1 - \cos\alpha}{2}} \\[4pt]
+    \cos\frac{\alpha}{2} &= \pm\sqrt{\frac{1 + \cos\alpha}{2}} \\[4pt]
+    \tan\frac{\alpha}{2} &= \pm\sqrt{\frac{1 - \cos\alpha}{1 + \cos\alpha}} \qquad (\text{C.E.: } \alpha \neq \pi + 2k\pi, \; k \in \mathbb{Z})
+\end{align}
+dove il segno $+$ oppure $-$ va scelto univocamente in base al \textbf{quadrante} a cui appartiene l'angolo $\frac{\alpha}{2}$.
+\end{teorema}
+
+Per la tangente dell'angolo met\`a esistono due eleganti \textbf{forme razionali}, prive di radicali e del doppio segno $\pm$.
+
+\begin{teorema}[Forme Razionali della Tangente di Bisezione (Tavola 40)]
+Sotto le rispettive Condizioni di Esistenza valgono le identit\`a razionali:
+\begin{equation}
+    \tan\frac{\alpha}{2} = \frac{\sin\alpha}{1 + \cos\alpha} \quad (\alpha \neq \pi + 2k\pi), \qquad \tan\frac{\alpha}{2} = \frac{1 - \cos\alpha}{\sin\alpha} \quad (\alpha \neq k\pi)
+\end{equation}
+\end{teorema}
+
+\begin{dimostrazione}[Deduzione delle Forme Razionali di $\tan\frac{\alpha}{2}$ (Tavola 40)]
+Dalla definizione $\tan\frac{\alpha}{2} = \frac{\sin(\alpha/2)}{\cos(\alpha/2)}$ (con $\cos\frac{\alpha}{2} \neq 0 \iff \alpha \neq \pi + 2k\pi$), moltiplichiamo numeratore e denominatore per $2\cos\frac{\alpha}{2}$:
+\begin{equation}
+    \tan\frac{\alpha}{2} = \frac{\sin\frac{\alpha}{2}}{\cos\frac{\alpha}{2}} = \frac{2\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}}{2\cos^2\frac{\alpha}{2}}
+\end{equation}
+Riconosciamo al numeratore la formula di duplicazione $\sin\alpha = 2\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}$ e al denominatore la relazione $2\cos^2\frac{\alpha}{2} = 1 + \cos\alpha$:
+\begin{equation}
+    \tan\frac{\alpha}{2} = \mathbf{\frac{\sin\alpha}{1 + \cos\alpha}}
+\end{equation}
+Analogamente, se $\sin\frac{\alpha}{2} \neq 0$ (quindi $\sin\alpha \neq 0 \iff \alpha \neq k\pi$), moltiplicando numeratore e denominatore per $2\sin\frac{\alpha}{2}$ si ottiene:
+\begin{equation}
+    \tan\frac{\alpha}{2} = \frac{2\sin^2\frac{\alpha}{2}}{2\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}} = \mathbf{\frac{1 - \cos\alpha}{\sin\alpha}}
+\end{equation}
+\end{dimostrazione}
+
+\section{Applicazione Geometrica: Esercizio Svolto n. 87 (Tavola 40)}
+
+\begin{esercizio}[Rette per un Punto Inclinato di $45^\circ$ rispetto a una Retta Data -- Es. n. 87 (Tavola 40)]
+\textbf{Traccia (Libro di Testo):} \emph{Determina le equazioni delle rette che passano per il punto $P(-3; 1)$ e che formano un angolo di $45^\circ$ con la retta $r$ di equazione $4x - 2y + 3 = 0$.}\\[4pt]
+\textbf{Svolgimento passo-passo:}
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Coefficiente angolare della retta assegnata $r$:} Scriviamo $r$ in forma esplicita:
+    \begin{equation}
+        4x - 2y + 3 = 0 \implies 2y = 4x + 3 \implies y = 2x + \frac{3}{2} \implies m = \tan\alpha = 2
+    \end{equation}
+    dove $\alpha$ \`e l'angolo che la retta $r$ forma con il semiasse positivo delle ascisse.
+    \item \textbf{Prima retta $r_1$ (inclinazione $\beta = \alpha - 45^\circ$):} Calcoliamo il coefficiente angolare $m_1 = \tan\beta$ tramite la formula di sottrazione della tangente (ricordando $\tan 45^\circ = 1$):
+    \begin{equation}
+        m_1 = \tan(\alpha - 45^\circ) = \frac{\tan\alpha - \tan 45^\circ}{1 + \tan\alpha\tan 45^\circ} = \frac{2 - 1}{1 + 2} = \mathbf{\frac{1}{3}}
+    \end{equation}
+    Imponiamo il passaggio per $P(-3; 1)$ mediante l'equazione del fascio proprio $y - y_P = m_1(x - x_P)$:
+    \begin{equation}
+        y - 1 = \frac{1}{3}(x + 3) \implies y = \frac{1}{3}x + 2 \implies \mathbf{x - 3y + 6 = 0} \quad (\text{o } 3y - x - 6 = 0)
+    \end{equation}
+    \item \textbf{Seconda retta $r_2$ (inclinazione $\gamma = \alpha + 45^\circ = 90^\circ + \beta$):} Poich\'e le due rette cercate formano ciascuna un angolo di $45^\circ$ da bande opposte rispetto alla retta $r$, l'angolo tra $r_1$ e $r_2$ misura $45^\circ + 45^\circ = 90^\circ$: pertanto \textbf{$r_2$ \`e perpendicolare a $r_1$}. Usando gli archi associati:
+    \begin{equation}
+        m_2 = \tan(90^\circ + \beta) = -\cot\beta = -\frac{1}{\tan\beta} = -\frac{1}{m_1} = \mathbf{-3}
+    \end{equation}
+    Imponiamo il passaggio per $P(-3; 1)$:
+    \begin{equation}
+        y - 1 = -3(x + 3) \implies y = -3x - 8 \implies \mathbf{3x + y + 8 = 0}
+    \end{equation}
+\end{enumerate}
+\end{esercizio}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.95]
+    \draw[step=1cm, gray!15, very thin] (-4.5,-4.0) grid (3.0,3.5);
+    \draw[->, >=Latex, line width=0.95pt] (-4.6,0) -- (3.2,0) node[right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$x$};
+    \draw[->, >=Latex, line width=0.95pt] (0,-4.1) -- (0,3.7) node[above, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$y$};
+    \node at (-0.25,-0.25) [font=\small, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt] {$O$};
+
+    % Retta data r: y = 2x + 1.5
+    \draw[line width=1.5pt, primaryBlue] (-2.75,-4.0) -- (1.0,3.5);
+    \node at (1.55, 3.15) [font=\small\bfseries, color=primaryBlue, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$r: 4x-2y+3=0$};
+
+    % Retta r1: y = (1/3)x + 2
+    \draw[line width=1.4pt, accentTeal] (-4.5,0.5) -- (3.0,3.0);
+    \node at (1.75, 2.15) [font=\small\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$r_1: x-3y+6=0$};
+
+    % Retta r2: y = -3x - 8
+    \draw[line width=1.4pt, alertRed] (-3.83,3.5) -- (-1.33,-4.0);
+    \node at (-0.65, -3.55) [font=\small\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$r_2: 3x+y+8=0$};
+
+    % Punto P(-3, 1)
+    \fill[examplePurple] (-3,1) circle (2.6pt);
+    \node at (-3.75, 1.38) [font=\small\bfseries, color=examplePurple, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.5pt, rounded corners=1pt] {$P(-3;\,1)$};
+
+    % Intersezioni A(0.3, 2.1) e B(-1.9, -2.3)
+    \fill[primaryBlue] (0.3,2.1) circle (2.1pt);
+    \fill[primaryBlue] (-1.9,-2.3) circle (2.1pt);
+
+    % Angolo 45° in A(0.3, 2.1) tra r1 (18.43°) e r (63.43°)
+    \draw[line width=1.0pt, accentTeal] ({0.3+0.55*cos(18.43)},{2.1+0.55*sin(18.43)}) arc (18.43:63.43:0.55);
+    \node at (0.85, 2.65) [font=\footnotesize\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$45^\circ$};
+
+    % Angolo 45° in B(-1.9, -2.3) tra r (63.43°) e r2 (108.43°)
+    \draw[line width=1.0pt, alertRed] ({-1.9+0.55*cos(63.43)},{-2.3+0.55*sin(63.43)}) arc (63.43:108.43:0.55);
+    \node at (-1.85, -1.45) [font=\footnotesize\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$45^\circ$};
+
+    % Angolo retto in P(-3,1) tra r1 e r2
+    \draw[line width=0.9pt, examplePurple] ({-3+0.35*cos(18.43)},{1+0.35*sin(18.43)}) -- ({-3+0.35*cos(18.43)+0.35*cos(-71.57)},{1+0.35*sin(18.43)+0.35*sin(-71.57)}) -- ({-3+0.35*cos(-71.57)},{1+0.35*sin(-71.57)});
+\end{tikzpicture}
+\caption{Rappresentazione cartesiana dell'Esercizio n. 87 (Tavola 40): le due rette $r_1: x - 3y + 6 = 0$ ($m_1 = \frac{1}{3}$) e $r_2: 3x + y + 8 = 0$ ($m_2 = -3$) passano per $P(-3; 1)$, sono perpendicolari tra loro e formano ciascuna un angolo di $45^\circ$ con la retta $r: 4x - 2y + 3 = 0$.}
+\label{fig:es87_rette_45_4b}
+\end{figure}
+
+\section{Formule Parametriche Razionali (Tavole 40--41)}
+
+Le \textbf{formule parametriche razionali} permettono di esprimere sia $\sin\alpha$ sia $\cos\alpha$ come funzioni razionali fratte di un unico parametro reale $t = \tan\frac{\alpha}{2}$, trasformando equazioni goniometriche lineari in equazioni algebriche di secondo grado.
+
+\begin{teorema}[Formule Parametriche Razionali (Tavole 40--41)]
+Posto $t = \tan\frac{\alpha}{2}$, per ogni angolo $\alpha \neq \pi + 2k\pi$ ($k \in \mathbb{Z}$) valgono le identit\`a:
+\begin{equation}
+    \sin\alpha = \frac{2t}{1 + t^2}, \qquad \cos\alpha = \frac{1 - t^2}{1 + t^2}
+\end{equation}
+\end{teorema}
+
+\begin{dimostrazione}[Derivazione per Divisione per $\cos^2\frac{\alpha}{2}$ (Tavole 40--41)]
+Poich\'e $\alpha \neq \pi + 2k\pi$, risulta $\frac{\alpha}{2} \neq \frac{\pi}{2} + k\pi$ e quindi $\cos\frac{\alpha}{2} \neq 0$. Applicando le formule di duplicazione all'angolo $\alpha = 2 \cdot \frac{\alpha}{2}$ e dividendo per $1 = \sin^2\frac{\alpha}{2} + \cos^2\frac{\alpha}{2}$:
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Espressione di $\sin\alpha$:}
+    \begin{equation}
+        \sin\alpha = \frac{2\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}}{\sin^2\frac{\alpha}{2} + \cos^2\frac{\alpha}{2}}
+        = \frac{\dfrac{2\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}}{\cos^2\frac{\alpha}{2}}}{\dfrac{\sin^2\frac{\alpha}{2} + \cos^2\frac{\alpha}{2}}{\cos^2\frac{\alpha}{2}}}
+        = \frac{2\tan\frac{\alpha}{2}}{\tan^2\frac{\alpha}{2} + 1} = \mathbf{\frac{2t}{1 + t^2}}
+    \end{equation}
+    \item \textbf{Espressione di $\cos\alpha$:}
+    \begin{equation}
+        \cos\alpha = \frac{\cos^2\frac{\alpha}{2} - \sin^2\frac{\alpha}{2}}{\sin^2\frac{\alpha}{2} + \cos^2\frac{\alpha}{2}}
+        = \frac{\dfrac{\cos^2\frac{\alpha}{2} - \sin^2\frac{\alpha}{2}}{\cos^2\frac{\alpha}{2}}}{\dfrac{\sin^2\frac{\alpha}{2} + \cos^2\frac{\alpha}{2}}{\cos^2\frac{\alpha}{2}}}
+        = \frac{1 - \tan^2\frac{\alpha}{2}}{1 + \tan^2\frac{\alpha}{2}} = \mathbf{\frac{1 - t^2}{1 + t^2}}
+    \end{equation}
+\end{enumerate}
+\end{dimostrazione}
+
+\begin{attenzione}[Controllo dell'Angolo Escluso $\alpha = \pi + 2k\pi$]
+Quando si utilizzano le formule parametriche per risolvere un'equazione goniometrica, la sostituzione $t = \tan\frac{\alpha}{2}$ esclude a priori i valori $\alpha = \pi + 2k\pi$. Occorre sempre verificare per sostituzione diretta nell'equazione di partenza se $\alpha = \pi + 2k\pi$ (per cui $\sin\alpha = 0$ e $\cos\alpha = -1$) ne sia comunque soluzione.
+\end{attenzione}
+
+\section{Formule di Prostaferesi e di Werner (Tavola 41)}
+
+Le formule di \textbf{prostaferesi} trasformano somme e differenze di funzioni goniometriche in prodotti (fattorizzazione, utile nella risoluzione di equazioni); inversamente, le formule di \textbf{Werner} trasformano prodotti di seni e coseni in somme o differenze.
+
+\begin{teorema}[Formule di Prostaferesi -- da Somme/Differenze a Prodotti (Tavola 41)]
+Per ogni $\alpha, \beta \in \mathbb{R}$ valgono le quattro identit\`a:
+\begin{align}
+    \sin\alpha + \sin\beta &= 2\sin\frac{\alpha + \beta}{2}\cos\frac{\alpha - \beta}{2} \\[4pt]
+    \sin\alpha - \sin\beta &= 2\sin\frac{\alpha - \beta}{2}\cos\frac{\alpha + \beta}{2} \\[4pt]
+    \cos\alpha + \cos\beta &= 2\cos\frac{\alpha + \beta}{2}\cos\frac{\alpha - \beta}{2} \\[4pt]
+    \cos\alpha - \cos\beta &= -2\sin\frac{\alpha + \beta}{2}\sin\frac{\alpha - \beta}{2}
+\end{align}
+\end{teorema}
+
+\begin{teorema}[Formule di Werner -- da Prodotti a Somme/Differenze (Tavola 41)]
+Per ogni $\alpha, \beta \in \mathbb{R}$ valgono le tre identit\`a:
+\begin{align}
+    \sin\alpha\cos\beta &= \frac{1}{2}\Big[\sin(\alpha + \beta) + \sin(\alpha - \beta)\Big] \\[4pt]
+    \cos\alpha\cos\beta &= \frac{1}{2}\Big[\cos(\alpha + \beta) + \cos(\alpha - \beta)\Big] \\[4pt]
+    \sin\alpha\sin\beta &= \frac{1}{2}\Big[\cos(\alpha - \beta) - \cos(\alpha + \beta)\Big]
+\end{align}
+\end{teorema}
+
+% ==============================================================================
+% CAPITOLO 11: EQUAZIONI GONIOMETRICHE ELEMENTARI (TAVOLE 41-42)
+% ==============================================================================
+\chapter{Equazioni Goniometriche Elementari (Tavole 41--42)}
+
+\section{Forme Canoniche e Tabella dei Valori Notevoli (Tavola 41)}
+
+\begin{definizione}[Equazione Goniometrica Elementare (Tavola 41)]
+Un'equazione si dice \textbf{goniometrica elementare} quando \`e riconducibile a una delle tre forme canoniche:
+\begin{equation}
+    \sin x = a, \qquad \cos x = b, \qquad \tan x = c
+\end{equation}
+dove $a, b, c \in \mathbb{R}$ sono costanti reali assegnate.
+\end{definizione}
+
+Per riconoscere immediatamente gli archi fondamentali nel primo quadrante, richiamiamo la tabella dei valori notevoli:
+
+\begin{table}[htbp]
+\centering
+\caption{Tabella dei valori notevoli delle funzioni goniometriche fondamentali (Tavola 41).}
+\label{tab:valori_notevoli_eq_4b}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Angolo $x$ (rad / gradi)} & $0$ ($0^\circ$) & $\dfrac{\pi}{6}$ ($30^\circ$) & $\dfrac{\pi}{4}$ ($45^\circ$) & $\dfrac{\pi}{3}$ ($60^\circ$) & $\dfrac{\pi}{2}$ ($90^\circ$) \\
+\midrule
+$\sin x$ & $0$ & $\dfrac{1}{2}$ & $\dfrac{\sqrt{2}}{2}$ & $\dfrac{\sqrt{3}}{2}$ & $1$ \\[6pt]
+$\cos x$ & $1$ & $\dfrac{\sqrt{3}}{2}$ & $\dfrac{\sqrt{2}}{2}$ & $\dfrac{1}{2}$ & $0$ \\[6pt]
+$\tan x$ & $0$ & $\dfrac{\sqrt{3}}{3}$ & $1$ & $\sqrt{3}$ & $\nexists$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Risoluzione di $\sin x = a$, $\cos x = b$ e $\tan x = c$ (Tavole 41--42)}
+
+\begin{metodo}[Schema Risolutivo delle Equazioni Goniometriche Elementari (Tavole 41--42)]
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Equazione in seno ($\sin x = a$):}
+    \begin{itemize}
+        \item Se $|a| > 1$ (cio\`e $a < -1$ oppure $a > 1$): l'equazione \`e \textbf{impossibile} ($S = \varnothing$), poich\'e $-1 \le \sin x \le 1$.
+        \item Se $|a| \le 1$: detta $\alpha_1 = \arcsin(a)$ la soluzione principale, la seconda soluzione in $[0, 2\pi)$ \`e l'\textbf{arco supplementare} $\alpha_2 = \pi - \alpha_1$. Le infinite soluzioni sono:
+        \begin{equation}
+            x = \alpha_1 + 2k\pi \;\lor\; x = (\pi - \alpha_1) + 2k\pi \qquad (k \in \mathbb{Z})
+        \end{equation}
+        \item \emph{Casi particolari notevoli:}
+        $\sin x = 1 \implies x = \frac{\pi}{2} + 2k\pi$; \quad
+        $\sin x = -1 \implies x = \frac{3}{2}\pi + 2k\pi$; \quad
+        $\sin x = 0 \implies x = k\pi$.
+    \end{itemize}
+    \item \textbf{Equazione in coseno ($\cos x = b$):}
+    \begin{itemize}
+        \item Se $|b| > 1$: l'equazione \`e \textbf{impossibile} ($S = \varnothing$).
+        \item Se $|b| \le 1$: detta $\beta = \arccos(b)$, le due soluzioni sulla circonferenza sono \textbf{archi opposti} ($\pm\beta$):
+        \begin{equation}
+            x = \pm\beta + 2k\pi \qquad (k \in \mathbb{Z})
+        \end{equation}
+    \end{itemize}
+    \item \textbf{Equazione in tangente ($\tan x = c$):}
+    \begin{itemize}
+        \item \`E \textbf{sempre determinata} per ogni $c \in \mathbb{R}$ (il codominio di $\tan x$ \`e tutto $\mathbb{R}$). Detta $\gamma = \arctan(c)$, per la periodicit\`a $\pi$:
+        \begin{equation}
+            x = \gamma + k\pi \qquad (k \in \mathbb{Z})
+        \end{equation}
+    \end{itemize}
+\end{enumerate}
+\end{metodo}
+
+\begin{esempio}[Esempi Fondamentali del Quaderno (Tavole 41--42)]
+\begin{enumerate}[leftmargin=2em]
+    \item $\sin x = \dfrac{\sqrt{3}}{2}$: l'arco del I quadrante \`e $\frac{\pi}{3}$ e il suo supplementare nel II quadrante \`e $\pi - \frac{\pi}{3} = \frac{2}{3}\pi$:
+    \begin{equation}
+        x = \frac{\pi}{3} + 2k\pi \;\lor\; x = \frac{2}{3}\pi + 2k\pi \qquad (k \in \mathbb{Z})
+    \end{equation}
+    \item $\sin x = -\dfrac{7}{8}$: poich\'e $\left|-\frac{7}{8}\right| \le 1$ ma non \`e un valore notevole, si ricorre alla funzione inversa $\alpha_1 = \arcsin\left(-\frac{7}{8}\right)$ e al suo supplementare $\alpha_2 = \pi - \alpha_1$:
+    \begin{equation}
+        x = \arcsin\left(-\frac{7}{8}\right) + 2k\pi \;\lor\; x = \pi - \arcsin\left(-\frac{7}{8}\right) + 2k\pi \qquad (k \in \mathbb{Z})
+    \end{equation}
+    \item $\sin x = -\dfrac{3}{2}$: \textbf{impossibile}, poich\'e $\left|-\frac{3}{2}\right| = \frac{3}{2} > 1$.
+    \item $\cos x = \dfrac{1}{2}$: archi opposti $\pm\frac{\pi}{3}$:
+    \begin{equation}
+        x = \pm\frac{\pi}{3} + 2k\pi \qquad (k \in \mathbb{Z})
+    \end{equation}
+    \item $\tan x = \dfrac{\sqrt{3}}{3}$: arco fondamentale $\frac{\pi}{6}$ con periodo $\pi$:
+    \begin{equation}
+        x = \frac{\pi}{6} + k\pi \qquad (k \in \mathbb{Z})
+    \end{equation}
+\end{enumerate}
+\end{esempio}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.1]
+    % --- SINISTRA: Circonferenza goniometrica per sin x = sqrt(3)/2 ---
+    \begin{scope}[shift={(-3.4,0)}, scale=1.45]
+        \draw[step=0.5cm, gray!15, very thin] (-1.35,-1.35) grid (1.35,1.35);
+        \draw[->, >=Latex, line width=0.9pt] (-1.3,0) -- (1.35,0) node[right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$X$};
+        \draw[->, >=Latex, line width=0.9pt] (0,-1.3) -- (0,1.35) node[above, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$Y$};
+        \draw[line width=1.1pt, primaryBlue] (0,0) circle (1);
+        % Retta Y = sqrt(3)/2 ≈ 0.866
+        \draw[line width=1.1pt, alertRed, dashed] (-1.25, 0.866) -- (1.25, 0.866);
+        \node at (1.05, 1.07) [font=\footnotesize\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] {$Y = \frac{\sqrt{3}}{2}$};
+        % Raggi per pi/3 e 2pi/3
+        \draw[line width=1.2pt, accentTeal] (0,0) -- (0.5, 0.866);
+        \draw[line width=1.2pt, examplePurple] (0,0) -- (-0.5, 0.866);
+        \fill[accentTeal] (0.5, 0.866) circle (1.8pt);
+        \fill[examplePurple] (-0.5, 0.866) circle (1.8pt);
+        % Archi
+        \draw[line width=0.9pt, accentTeal] (0.35,0) arc (0:60:0.35);
+        \draw[line width=0.9pt, examplePurple] (0.52,0) arc (0:120:0.52);
+        \node at (0.65, 0.52) [font=\footnotesize\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$\frac{\pi}{3}$};
+        \node at (-0.65, 0.52) [font=\footnotesize\bfseries, color=examplePurple, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$\frac{2}{3}\pi$};
+    \end{scope}
+
+    % --- DESTRA: Grafico della sinusoide y = sin x e retta y = sqrt(3)/2 ---
+    \begin{scope}[shift={(0.6,0)}, xscale=0.95, yscale=1.45]
+        \draw[step=0.5cm, gray!15, very thin] (-0.3,-1.3) grid (6.7,1.35);
+        \draw[->, >=Latex, line width=0.9pt] (-0.3,0) -- (6.8,0) node[right, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$x$};
+        \draw[->, >=Latex, line width=0.9pt] (0,-1.3) -- (0,1.35) node[above, font=\small\bfseries, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$y$};
+        % Sinusoide esatta su [0, 2pi]
+        \draw[line width=1.4pt, primaryBlue, domain=0:6.283, samples=120] plot (\x, {sin(\x r)});
+        % Retta y = sqrt(3)/2
+        \draw[line width=1.1pt, alertRed, dashed] (-0.2, 0.866) -- (6.6, 0.866);
+        \node at (5.45, 1.07) [font=\footnotesize\bfseries, color=alertRed, fill=white, fill opacity=0.9, text opacity=1, inner sep=1.2pt] {$y = \frac{\sqrt{3}}{2}$};
+        % Intersezioni x = pi/3 (1.047) e x = 2pi/3 (2.094)
+        \draw[dotted, accentTeal, line width=0.9pt] (1.047, 0) -- (1.047, 0.866);
+        \draw[dotted, examplePurple, line width=0.9pt] (2.094, 0) -- (2.094, 0.866);
+        \fill[accentTeal] (1.047, 0.866) circle (2.0pt);
+        \fill[examplePurple] (2.094, 0.866) circle (2.0pt);
+        \node at (1.047, -0.25) [font=\footnotesize\bfseries, color=accentTeal, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$\frac{\pi}{3}$};
+        \node at (2.094, -0.25) [font=\footnotesize\bfseries, color=examplePurple, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$\frac{2}{3}\pi$};
+        \node at (3.1416, -0.25) [font=\footnotesize, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$\pi$};
+        \node at (6.283, -0.25) [font=\footnotesize, fill=white, fill opacity=0.9, text opacity=1, inner sep=1pt] {$2\pi$};
+    \end{scope}
+\end{tikzpicture}
+\caption{Doppia interpretazione geometrica dell'equazione elementare $\sin x = \frac{\sqrt{3}}{2}$ (Tavola 41): a sinistra le due intersezioni sulla circonferenza goniometrica con la retta orizzontale $Y = \frac{\sqrt{3}}{2}$; a destra le intersezioni della sinusoide $y = \sin x$ con $y = \frac{\sqrt{3}}{2}$ nel periodo $[0, 2\pi]$.}
+\label{fig:eq_elem_sin_4b}
+\end{figure}
+
+\section{Esercizi Svolti sulle Equazioni Goniometriche Elementari (Tavola 42)}
+
+\begin{esercizio}[Es. n. 28 pag. 860: $8\sin(8x) = 8$ (Tavola 42)]
+Risolvere l'equazione $8\sin(8x) = 8$.\\[4pt]
+\textbf{Svolgimento:}
+\begin{enumerate}[leftmargin=2em]
+    \item Dividiamo ambo i membri per $8$:
+    \begin{equation}
+        \sin(8x) = 1
+    \end{equation}
+    \item Trattandosi del caso particolare $\sin(\text{argomento}) = 1$, l'argomento $8x$ deve coincidere con $\frac{\pi}{2} + 2k\pi$:
+    \begin{equation}
+        8x = \frac{\pi}{2} + 2k\pi \qquad (k \in \mathbb{Z})
+    \end{equation}
+    \item Dividiamo entrambi i termini del secondo membro per $8$ (ricordando di dividere \textbf{anche la periodicit\`a} $2k\pi$!):
+    \begin{equation}
+        x = \frac{\pi}{16} + \frac{2k\pi}{8} \implies \mathbf{x = \frac{\pi}{16} + k\frac{\pi}{4}} \qquad (k \in \mathbb{Z})
+    \end{equation}
+\end{enumerate}
+\end{esercizio}
+
+\begin{esercizio}[Es. n. 22: $\sin x = \cos\frac{2}{3}\pi$ con Doppio Metodo (Tavola 42)]
+Risolvere l'equazione $\sin x = \cos\frac{2}{3}\pi$ utilizzando sia il calcolo numerico diretto sia gli archi associati.\\[4pt]
+\textbf{Metodo 1 -- Valore numerico diretto:}
+Poich\'e $\cos\frac{2}{3}\pi = -\frac{1}{2}$, l'equazione diventa:
+\begin{equation}
+    \sin x = -\frac{1}{2} \implies \mathbf{x = -\frac{\pi}{6} + 2k\pi \;\lor\; x = \frac{7}{6}\pi + 2k\pi} \qquad (k \in \mathbb{Z})
+\end{equation}
+\textbf{Metodo 2 -- Archi associati (riduzione alla stessa funzione):}
+Ricordiamo che $\sin x = \cos\left(\frac{\pi}{2} - x\right)$, per cui l'equazione si riscrive come uguaglianza tra due coseni:
+\begin{equation}
+    \cos\left(\frac{\pi}{2} - x\right) = \cos\left(\frac{2}{3}\pi\right) \implies \frac{\pi}{2} - x = \pm\frac{2}{3}\pi + 2k\pi
+\end{equation}
+Separiamo i due segni:
+\begin{itemize}
+    \item Segno $+$: $\dfrac{\pi}{2} - x = \dfrac{2}{3}\pi + 2k\pi \implies -x = \dfrac{\pi}{6} + 2k\pi \implies \mathbf{x = -\dfrac{\pi}{6} + 2k\pi}$ ($k \in \mathbb{Z}$);
+    \item Segno $-$: $\dfrac{\pi}{2} - x = -\dfrac{2}{3}\pi + 2k\pi \implies -x = -\dfrac{7}{6}\pi + 2k\pi \implies \mathbf{x = \dfrac{7}{6}\pi + 2k\pi}$ ($k \in \mathbb{Z}$).
+\end{itemize}
+(Nel cambio di segno si \`e sfruttato che $-2k\pi$ descrive lo stesso insieme di $+2k\pi$ al variare di $k \in \mathbb{Z}$.)
+\end{esercizio}
+
+\begin{esercizio}[Equazione con Argomento Frazionario: $2\sin\frac{x}{3} = -1$ (Tavola 42)]
+Risolvere l'equazione $2\sin\frac{x}{3} = -1$.\\[4pt]
+\textbf{Svolgimento:}
+\begin{enumerate}[leftmargin=2em]
+    \item Isoliamo la funzione seno:
+    \begin{equation}
+        \sin\frac{x}{3} = -\frac{1}{2}
+    \end{equation}
+    \item Risolviamo rispetto all'argomento $\frac{x}{3}$:
+    \begin{equation}
+        \frac{x}{3} = -\frac{\pi}{6} + 2k\pi \;\lor\; \frac{x}{3} = \frac{7}{6}\pi + 2k\pi \qquad (k \in \mathbb{Z})
+    \end{equation}
+    \item Moltiplichiamo tutti i termini per $3$ (inclusa la periodicit\`a $2k\pi \cdot 3 = 6k\pi$):
+    \begin{equation}
+        \mathbf{x = -\frac{\pi}{2} + 6k\pi \;\lor\; x = \frac{7}{2}\pi + 6k\pi} \qquad (k \in \mathbb{Z})
+    \end{equation}
+\end{enumerate}
+\end{esercizio}
+
 \end{document}

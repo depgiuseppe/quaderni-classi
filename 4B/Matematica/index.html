@@ -850,6 +850,8 @@
       <a href="#sec-18" class="nav-link">18. Reciproco Funzione</a>
       <a href="#sec-19" class="nav-link">19. Formule Addizione &amp; Sottrazione</a>
       <a href="#sec-20" class="nav-link">20. Tangente, Angolo Aggiunto &amp; Rette</a>
+      <a href="#sec-21" class="nav-link">21. Duplicazione, Bisezione &amp; Parametriche</a>
+      <a href="#sec-22" class="nav-link">22. Equazioni Goniometriche Elementari</a>
     </div>
   </nav>
 <div class="document-container">
@@ -2400,6 +2402,288 @@ Nel dominio \(x > 3\), accorpando i logaritmi ed esponenziando in base \(2 > 1\)
       drawAA();
     })();
   </script>
+</section>
+
+<!-- =========================================================================
+     SEZIONE 21: FORMULE DI DUPLICAZIONE, BISEZIONE, PARAMETRICHE, PROSTAFERESI E WERNER (TAVOLE 39-41)
+     ========================================================================= -->
+<section class="lesson-section" id="sec-21">
+  <div class="section-header">
+    <h2>📐 Formule di Duplicazione, Bisezione, Parametriche, Prostaferesi e Werner <span class="section-badge">Modulo 5 – Tavole 39–41</span></h2>
+  </div>
+
+  <!-- 1. Formule di Duplicazione e Riduzione di Potenza (Tavola 39) -->
+  <div class="grid-2col" style="margin-bottom:24px;">
+    <div class="box-latex box-teo">
+      <div class="box-header">⚡ Formule di Duplicazione (Tavola 39)</div>
+      <div class="box-body">
+        <p>Ponendo \(\beta = \alpha\) nelle formule di addizione (\(\alpha + \alpha = 2\alpha\)), si ottengono le <strong>formule di duplicazione</strong>:</p>
+        \[ \mathbf{\sin(2\alpha) = 2\sin\alpha\cos\alpha} \]
+        \[ \mathbf{\cos(2\alpha) = \cos^2\alpha - \sin^2\alpha = 1 - 2\sin^2\alpha = 2\cos^2\alpha - 1} \]
+        \[ \mathbf{\tan(2\alpha) = \frac{2\tan\alpha}{1 - \tan^2\alpha}} \]
+        <p style="font-size:13.5px; color:#475569; margin-top:8px;"><strong>C.E. per \(\tan(2\alpha)\):</strong> \(\alpha \neq \frac{\pi}{2} + k\pi\) e \(\alpha \neq \frac{\pi}{4} + k\frac{\pi}{2}\) (\(k \in \mathbb{Z}\)).</p>
+        <p style="margin-top:10px;"><strong>Formule inverse (riduzione di potenza):</strong> isolando \(\sin^2\alpha\) e \(\cos^2\alpha\) da \(\cos(2\alpha)\):</p>
+        \[ \sin^2\alpha = \frac{1 - \cos(2\alpha)}{2}, \qquad \cos^2\alpha = \frac{1 + \cos(2\alpha)}{2} \]
+      </div>
+    </div>
+
+    <div class="box-latex box-teo">
+      <div class="box-header">✂️ Formule di Bisezione &amp; Forma Razionale di \(\tan\frac{\alpha}{2}\) (Tavole 39–40)</div>
+      <div class="box-body">
+        <p>Sostituendo \(\alpha \to \frac{\alpha}{2}\) nelle formule di riduzione di potenza (con segno \(\pm\) determinato dal quadrante di \(\frac{\alpha}{2}\)):</p>
+        \[ \sin\frac{\alpha}{2} = \pm\sqrt{\frac{1 - \cos\alpha}{2}}, \qquad \cos\frac{\alpha}{2} = \pm\sqrt{\frac{1 + \cos\alpha}{2}} \]
+        \[ \tan\frac{\alpha}{2} = \pm\sqrt{\frac{1 - \cos\alpha}{1 + \cos\alpha}} \qquad (\text{C.E.: } \alpha \neq \pi + 2k\pi) \]
+        <p style="margin-top:10px;"><strong>Dimostrazione delle forme razionali (senza doppio segno, Tavola 40):</strong> moltiplicando numeratore e denominatore per \(2\cos\frac{\alpha}{2}\) (oppure per \(2\sin\frac{\alpha}{2}\)):</p>
+        \[ \tan\frac{\alpha}{2} = \frac{\sin\frac{\alpha}{2}}{\cos\frac{\alpha}{2}} = \frac{2\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}}{2\cos^2\frac{\alpha}{2}} = \mathbf{\frac{\sin\alpha}{1 + \cos\alpha}} = \mathbf{\frac{1 - \cos\alpha}{\sin\alpha}} \]
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Esercizio Svolto n. 87 (Tavola 40) + Grafico Cartesiano SVG -->
+  <div class="grid-2col" style="margin-bottom:24px;">
+    <div class="box-latex box-ex">
+      <div class="box-header">🎯 Esercizio Svolto n. 87 (Libro di Testo – Tavola 40)</div>
+      <div class="box-body">
+        <p><em>Traccia: Determina le equazioni delle rette che passano per il punto \(P(-3; 1)\) e che formano un angolo di \(45^\circ\) con la retta di equazione \(4x - 2y + 3 = 0\).</em></p>
+        <ol style="margin-left:18px; line-height:1.7;">
+          <li><strong>Retta assegnata \(r\):</strong> in forma esplicita \(y = 2x + \frac{3}{2} \implies m = \tan\alpha = 2\).</li>
+          <li><strong>Prima retta \(r_1\) (\(\beta = \alpha - 45^\circ\)):</strong>
+            \[ m_1 = \tan(\alpha - 45^\circ) = \frac{\tan\alpha - 1}{1 + \tan\alpha} = \frac{2 - 1}{1 + 2} = \mathbf{\frac{1}{3}} \]
+            Passaggio per \(P(-3; 1)\):
+            \[ y - 1 = \frac{1}{3}(x + 3) \implies y = \frac{1}{3}x + 2 \implies \mathbf{x - 3y + 6 = 0} \]
+          </li>
+          <li><strong>Seconda retta \(r_2\) (perpendicolare a \(r_1\), \(\gamma = 90^\circ + \beta\)):</strong>
+            \[ m_2 = \tan(90^\circ + \beta) = -\cot\beta = -\frac{1}{m_1} = \mathbf{-3} \]
+            Passaggio per \(P(-3; 1)\):
+            \[ y - 1 = -3(x + 3) \implies y = -3x - 8 \implies \mathbf{3x + y + 8 = 0} \]
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="figure-panel" style="background:#FFFFFF; border:1px solid #CBD5E1; border-radius:10px; padding:18px; text-align:center;">
+      <svg viewBox="0 0 460 360" width="100%" xmlns="http://www.w3.org/2000/svg" style="background:#FFFFFF; max-width:440px; height:auto; font-family:system-ui, sans-serif;">
+        <!-- Griglia leggera (origine O in (260, 175), scala 48 px/unità) -->
+        <g stroke="#F1F5F9" stroke-width="1">
+          <line x1="68" y1="20" x2="68" y2="340"/><line x1="116" y1="20" x2="116" y2="340"/><line x1="164" y1="20" x2="164" y2="340"/><line x1="212" y1="20" x2="212" y2="340"/>
+          <line x1="308" y1="20" x2="308" y2="340"/><line x1="356" y1="20" x2="356" y2="340"/><line x1="404" y1="20" x2="404" y2="340"/>
+          <line x1="24" y1="31" x2="436" y2="31"/><line x1="24" y1="79" x2="436" y2="79"/><line x1="24" y1="127" x2="436" y2="127"/>
+          <line x1="24" y1="223" x2="436" y2="223"/><line x1="24" y1="271" x2="436" y2="271"/><line x1="24" y1="319" x2="436" y2="319"/>
+        </g>
+        <!-- Assi -->
+        <line x1="24" y1="175" x2="438" y2="175" stroke="#0F172A" stroke-width="1.5"/>
+        <polygon points="436,171 446,175 436,179" fill="#0F172A"/>
+        <text x="448" y="179" font-size="13" font-weight="bold" fill="#0F172A">x</text>
+        <line x1="260" y1="342" x2="260" y2="18" stroke="#0F172A" stroke-width="1.5"/>
+        <polygon points="256,20 260,10 264,20" fill="#0F172A"/>
+        <text x="268" y="19" font-size="13" font-weight="bold" fill="#0F172A">y</text>
+        <text x="245" y="191" font-size="12" fill="#64748B">O</text>
+
+        <!-- Retta data r: 4x - 2y + 3 = 0 (blu) -->
+        <line x1="147.2" y1="328.6" x2="300.8" y2="21.4" stroke="#2563EB" stroke-width="2.5"/>
+        <rect x="305" y="14" width="130" height="20" fill="#FFFFFF" fill-opacity="0.92" rx="3"/>
+        <text x="309" y="28" font-size="12" font-weight="bold" fill="#2563EB">r: 4x − 2y + 3 = 0</text>
+
+        <!-- Retta r1: x - 3y + 6 = 0 (verde teal) -->
+        <line x1="44" y1="151" x2="418.4" y2="26.2" stroke="#0F766E" stroke-width="2.4"/>
+        <rect x="312" y="64" width="122" height="20" fill="#FFFFFF" fill-opacity="0.92" rx="3"/>
+        <text x="316" y="78" font-size="12" font-weight="bold" fill="#0F766E">r₁: x − 3y + 6 = 0</text>
+
+        <!-- Retta r2: 3x + y + 8 = 0 (rossa) -->
+        <line x1="81" y1="21.4" x2="183.2" y2="328.6" stroke="#DC2626" stroke-width="2.4"/>
+        <rect x="190" y="314" width="122" height="20" fill="#FFFFFF" fill-opacity="0.92" rx="3"/>
+        <text x="194" y="328" font-size="12" font-weight="bold" fill="#DC2626">r₂: 3x + y + 8 = 0</text>
+
+        <!-- Punto P(-3, 1) -> (116, 127) -->
+        <circle cx="116" cy="127" r="5" fill="#7C3AED"/>
+        <rect x="38" y="98" width="72" height="19" fill="#FFFFFF" fill-opacity="0.92" rx="3"/>
+        <text x="42" y="112" font-size="12" font-weight="bold" fill="#7C3AED">P(−3; 1)</text>
+
+        <!-- Intersezioni con r: A(0.3, 2.1) -> (274.4, 74.2) e B(-1.9, -2.3) -> (168.8, 285.4) -->
+        <circle cx="274.4" cy="74.2" r="4" fill="#2563EB"/>
+        <circle cx="168.8" cy="285.4" r="4" fill="#2563EB"/>
+        <rect x="282" y="42" width="32" height="17" fill="#FFFFFF" fill-opacity="0.92" rx="2"/>
+        <text x="285" y="55" font-size="11.5" font-weight="bold" fill="#0F766E">45°</text>
+        <rect x="152" y="242" width="32" height="17" fill="#FFFFFF" fill-opacity="0.92" rx="2"/>
+        <text x="155" y="255" font-size="11.5" font-weight="bold" fill="#DC2626">45°</text>
+      </svg>
+      <div style="font-size:13px; color:#475569; margin-top:8px; font-style:italic;">
+        <strong>Geometria dell'Esercizio n. 87 (Tavola 40):</strong> Le rette \(r_1\) (\(m_1 = \frac{1}{3}\)) e \(r_2\) (\(m_2 = -3\)) passano per \(P(-3; 1)\), sono tra loro perpendicolari (\(m_1 m_2 = -1\)) e formano angoli di \(45^\circ\) con \(r\).
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Formule Parametriche Razionali + Prostaferesi e Werner (Tavole 40-41) -->
+  <div class="grid-2col" style="margin-bottom:12px;">
+    <div class="box-latex box-def">
+      <div class="box-header">🔢 Formule Parametriche Razionali (Tavole 40–41)</div>
+      <div class="box-body">
+        <p>Posto \(t = \tan\frac{\alpha}{2}\) (con C.E. \(\alpha \neq \pi + 2k\pi\), \(k \in \mathbb{Z}\)), dividendo numeratore e denominatore per \(\cos^2\frac{\alpha}{2}\):</p>
+        \[ \sin\alpha = \frac{2\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}}{\sin^2\frac{\alpha}{2} + \cos^2\frac{\alpha}{2}} = \mathbf{\frac{2t}{1 + t^2}} \]
+        \[ \cos\alpha = \frac{\cos^2\frac{\alpha}{2} - \sin^2\frac{\alpha}{2}}{\sin^2\frac{\alpha}{2} + \cos^2\frac{\alpha}{2}} = \mathbf{\frac{1 - t^2}{1 + t^2}} \]
+        <p style="font-size:13px; color:#B91C1C; margin-top:8px;"><strong>Attenzione:</strong> nelle equazioni risolte con le formule parametriche, verificare sempre a parte se \(\alpha = \pi + 2k\pi\) è soluzione.</p>
+      </div>
+    </div>
+
+    <div class="box-latex box-teo">
+      <div class="box-header">🔄 Formule di Prostaferesi e di Werner (Tavola 41)</div>
+      <div class="box-body">
+        <p><strong>Prostaferesi</strong> (somme/differenze \(\longrightarrow\) prodotti):</p>
+        \[ \begin{aligned}
+          \sin\alpha + \sin\beta &= 2\sin\frac{\alpha+\beta}{2}\cos\frac{\alpha-\beta}{2} \\
+          \sin\alpha - \sin\beta &= 2\sin\frac{\alpha-\beta}{2}\cos\frac{\alpha+\beta}{2} \\
+          \cos\alpha + \cos\beta &= 2\cos\frac{\alpha+\beta}{2}\cos\frac{\alpha-\beta}{2} \\
+          \cos\alpha - \cos\beta &= -2\sin\frac{\alpha+\beta}{2}\sin\frac{\alpha-\beta}{2}
+        \end{aligned} \]
+        <p style="margin-top:8px;"><strong>Werner</strong> (prodotti \(\longrightarrow\) somme/differenze):</p>
+        \[ \begin{aligned}
+          \sin\alpha\cos\beta &= \frac{1}{2}\big[\sin(\alpha+\beta)+\sin(\alpha-\beta)\big] \\
+          \cos\alpha\cos\beta &= \frac{1}{2}\big[\cos(\alpha+\beta)+\cos(\alpha-\beta)\big] \\
+          \sin\alpha\sin\beta &= \frac{1}{2}\big[\cos(\alpha-\beta)-\cos(\alpha+\beta)\big]
+        \end{aligned} \]
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================================
+     SEZIONE 22: EQUAZIONI GONIOMETRICHE ELEMENTARI (TAVOLE 41-42)
+     ========================================================================= -->
+<section class="lesson-section" id="sec-22">
+  <div class="section-header">
+    <h2>🎯 Equazioni Goniometriche Elementari <span class="section-badge">Modulo 5 – Tavole 41–42</span></h2>
+  </div>
+
+  <!-- 1. Forme Canoniche + Tabella Valori Notevoli -->
+  <div class="grid-2col" style="margin-bottom:24px;">
+    <div class="box-latex box-def">
+      <div class="box-header">📘 Forme Canoniche e Schema Risolutivo (Tavole 41–42)</div>
+      <div class="box-body">
+        <ul style="margin-left:18px; line-height:1.75;">
+          <li><strong>\(\sin x = a\):</strong> se \(|a| > 1\) è <em>impossibile</em>. Se \(|a| \le 1\), posto \(\alpha_1 = \arcsin(a)\) (e supplementare \(\alpha_2 = \pi - \alpha_1\)):
+            \[ x = \alpha_1 + 2k\pi \;\lor\; x = (\pi - \alpha_1) + 2k\pi \quad (k \in \mathbb{Z}) \]
+            <em>Casi particolari:</em> \(\sin x = 1 \Rightarrow x = \frac{\pi}{2} + 2k\pi\); \(\sin x = 0 \Rightarrow x = k\pi\).
+          </li>
+          <li><strong>\(\cos x = b\):</strong> se \(|b| > 1\) è <em>impossibile</em>. Se \(|b| \le 1\), posto \(\beta = \arccos(b)\) (archi opposti):
+            \[ x = \pm\beta + 2k\pi \quad (k \in \mathbb{Z}) \]
+          </li>
+          <li><strong>\(\tan x = c\):</strong> sempre determinata \(\forall c \in \mathbb{R}\), con periodo \(\pi\):
+            \[ x = \arctan(c) + k\pi \quad (k \in \mathbb{Z}) \]
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="box-latex box-teo">
+      <div class="box-header">📊 Tabella Valori Notevoli &amp; Esempi Guida (Tavole 41–42)</div>
+      <div class="box-body">
+        <table class="latex-table" style="width:100%; font-size:0.9em; margin-bottom:12px;">
+          <thead>
+            <tr>
+              <th>\(x\)</th><th>\(0\)</th><th>\(\frac{\pi}{6}\)</th><th>\(\frac{\pi}{4}\)</th><th>\(\frac{\pi}{3}\)</th><th>\(\frac{\pi}{2}\)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>\(\sin x\)</strong></td><td>\(0\)</td><td>\(\frac{1}{2}\)</td><td>\(\frac{\sqrt{2}}{2}\)</td><td>\(\frac{\sqrt{3}}{2}\)</td><td>\(1\)</td></tr>
+            <tr><td><strong>\(\cos x\)</strong></td><td>\(1\)</td><td>\(\frac{\sqrt{3}}{2}\)</td><td>\(\frac{\sqrt{2}}{2}\)</td><td>\(\frac{1}{2}\)</td><td>\(0\)</td></tr>
+            <tr><td><strong>\(\tan x\)</strong></td><td>\(0\)</td><td>\(\frac{\sqrt{3}}{3}\)</td><td>\(1\)</td><td>\(\sqrt{3}\)</td><td>\(\nexists\)</td></tr>
+          </tbody>
+        </table>
+        <ul style="margin-left:18px; line-height:1.65; font-size:0.95em;">
+          <li>\(\sin x = \frac{\sqrt{3}}{2} \implies x = \frac{\pi}{3} + 2k\pi \lor x = \frac{2}{3}\pi + 2k\pi\).</li>
+          <li>\(\sin x = -\frac{7}{8} \implies x = \arcsin\left(-\frac{7}{8}\right) + 2k\pi \lor x = \pi - \arcsin\left(-\frac{7}{8}\right) + 2k\pi\).</li>
+          <li>\(\sin x = -\frac{3}{2} \implies\) <strong>impossibile</strong> (\(|-3/2| > 1\)).</li>
+          <li>\(\cos x = \frac{1}{2} \implies x = \pm\frac{\pi}{3} + 2k\pi\).</li>
+          <li>\(\tan x = \frac{\sqrt{3}}{3} \implies x = \frac{\pi}{6} + k\pi\).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Figura SVG: Circonferenza Goniometrica + Sinusoide per sin x = sqrt(3)/2 -->
+  <div class="figure-panel" style="background:#FFFFFF; border:1px solid #CBD5E1; border-radius:10px; padding:18px; text-align:center; margin-bottom:24px;">
+    <svg viewBox="0 0 680 260" width="100%" xmlns="http://www.w3.org/2000/svg" style="background:#FFFFFF; max-width:680px; height:auto; font-family:system-ui, sans-serif;">
+      <!-- SINISTRA: Circonferenza goniometrica (centro 120, 130; R=82) -->
+      <line x1="20" y1="130" x2="225" y2="130" stroke="#0F172A" stroke-width="1.4"/>
+      <polygon points="223,126 232,130 223,134" fill="#0F172A"/>
+      <text x="234" y="134" font-size="12" font-weight="bold" fill="#0F172A">X</text>
+      <line x1="120" y1="232" x2="120" y2="24" stroke="#0F172A" stroke-width="1.4"/>
+      <polygon points="116,26 120,17 124,26" fill="#0F172A"/>
+      <text x="126" y="24" font-size="12" font-weight="bold" fill="#0F172A">Y</text>
+      <circle cx="120" cy="130" r="82" fill="none" stroke="#2563EB" stroke-width="2.2"/>
+      <!-- Retta Y = sqrt(3)/2 (y = 59) -->
+      <line x1="26" y1="59" x2="218" y2="59" stroke="#DC2626" stroke-width="1.8" stroke-dasharray="6,4"/>
+      <rect x="166" y="34" width="66" height="19" fill="#FFFFFF" fill-opacity="0.92" rx="3"/>
+      <text x="170" y="47" font-size="11.5" font-weight="bold" fill="#DC2626">Y = √3 / 2</text>
+      <!-- Raggi pi/3 e 2pi/3 -->
+      <line x1="120" y1="130" x2="161" y2="59" stroke="#0F766E" stroke-width="2.2"/>
+      <line x1="120" y1="130" x2="79" y2="59" stroke="#7C3AED" stroke-width="2.2"/>
+      <circle cx="161" cy="59" r="4.5" fill="#0F766E"/>
+      <circle cx="79" cy="59" r="4.5" fill="#7C3AED"/>
+      <rect x="148" y="84" width="28" height="17" fill="#FFFFFF" fill-opacity="0.92" rx="2"/>
+      <text x="151" y="96" font-size="11.5" font-weight="bold" fill="#0F766E">π/3</text>
+      <rect x="52" y="84" width="34" height="17" fill="#FFFFFF" fill-opacity="0.92" rx="2"/>
+      <text x="55" y="96" font-size="11.5" font-weight="bold" fill="#7C3AED">2π/3</text>
+
+      <!-- DESTRA: Sinusoide esatta y = sin x su [0, 2pi] (origine 280, 130; L=340; A=82) -->
+      <line x1="265" y1="130" x2="650" y2="130" stroke="#0F172A" stroke-width="1.4"/>
+      <polygon points="648,126 657,130 648,134" fill="#0F172A"/>
+      <text x="660" y="134" font-size="12" font-weight="bold" fill="#0F172A">x</text>
+      <line x1="280" y1="232" x2="280" y2="24" stroke="#0F172A" stroke-width="1.4"/>
+      <polygon points="276,26 280,17 284,26" fill="#0F172A"/>
+      <text x="286" y="24" font-size="12" font-weight="bold" fill="#0F172A">y</text>
+
+      <polyline fill="none" stroke="#2563EB" stroke-width="2.5" points="280.0,130.0 294.2,108.8 308.3,89.0 322.5,72.0 336.7,59.0 350.8,50.8 365.0,48.0 379.2,50.8 393.3,59.0 407.5,72.0 421.7,89.0 435.8,108.8 450.0,130.0 464.2,151.2 478.3,171.0 492.5,188.0 506.7,201.0 520.8,209.2 535.0,212.0 549.2,209.2 563.3,201.0 577.5,188.0 591.7,171.0 605.8,151.2 620.0,130.0"/>
+      <!-- Retta y = sqrt(3)/2 -->
+      <line x1="270" y1="59" x2="640" y2="59" stroke="#DC2626" stroke-width="1.8" stroke-dasharray="6,4"/>
+      <rect x="556" y="34" width="66" height="19" fill="#FFFFFF" fill-opacity="0.92" rx="3"/>
+      <text x="560" y="47" font-size="11.5" font-weight="bold" fill="#DC2626">y = √3 / 2</text>
+
+      <!-- Proiezioni e punti d'intersezione -->
+      <line x1="336.7" y1="59" x2="336.7" y2="130" stroke="#0F766E" stroke-width="1.4" stroke-dasharray="3,3"/>
+      <line x1="393.3" y1="59" x2="393.3" y2="130" stroke="#7C3AED" stroke-width="1.4" stroke-dasharray="3,3"/>
+      <circle cx="336.7" cy="59" r="4.5" fill="#0F766E"/>
+      <circle cx="393.3" cy="59" r="4.5" fill="#7C3AED"/>
+      <text x="326" y="148" font-size="11.5" font-weight="bold" fill="#0F766E">π/3</text>
+      <text x="380" y="148" font-size="11.5" font-weight="bold" fill="#7C3AED">2π/3</text>
+      <text x="445" y="148" font-size="11.5" fill="#475569">π</text>
+      <text x="612" y="148" font-size="11.5" fill="#475569">2π</text>
+    </svg>
+    <div style="font-size:13px; color:#475569; margin-top:8px; font-style:italic;">
+      <strong>Doppia Lettura Grafica di \(\sin x = \frac{\sqrt{3}}{2}\) (Tavola 41):</strong> Sulla circonferenza goniometrica (a sinistra) e sulla sinusoide \(y = \sin x\) (a destra) si individuano le due soluzioni fondamentali \(x = \frac{\pi}{3}\) e \(x = \frac{2}{3}\pi\) nel periodo \([0, 2\pi]\).
+    </div>
+  </div>
+
+  <!-- 3. Esercizi Svolti (Tavola 42) -->
+  <div class="grid-2col" style="margin-bottom:12px;">
+    <div class="box-latex box-ex">
+      <div class="box-header">🎯 Es. n. 28 pag. 860 &amp; Es. Argomento Frazionario (Tavola 42)</div>
+      <div class="box-body">
+        <p><strong>1. Es. n. 28 pag. 860:</strong> \(8\sin(8x) = 8\)</p>
+        \[ \sin(8x) = 1 \implies 8x = \frac{\pi}{2} + 2k\pi \implies \mathbf{x = \frac{\pi}{16} + k\frac{\pi}{4}} \quad (k \in \mathbb{Z}) \]
+        <hr style="border:none; border-top:1px solid #E2E8F0; margin:14px 0;"/>
+        <p><strong>2. Equazione \(2\sin\frac{x}{3} = -1\):</strong></p>
+        \[ \sin\frac{x}{3} = -\frac{1}{2} \implies \frac{x}{3} = -\frac{\pi}{6} + 2k\pi \;\lor\; \frac{x}{3} = \frac{7}{6}\pi + 2k\pi \]
+        <p>Moltiplicando per \(3\) anche la periodicità \(2k\pi\):</p>
+        \[ \mathbf{x = -\frac{\pi}{2} + 6k\pi \;\lor\; x = \frac{7}{2}\pi + 6k\pi} \quad (k \in \mathbb{Z}) \]
+      </div>
+    </div>
+
+    <div class="box-latex box-ex">
+      <div class="box-header">🎯 Es. n. 22: \(\sin x = \cos\frac{2}{3}\pi\) — Doppio Metodo (Tavola 42)</div>
+      <div class="box-body">
+        <p><strong>Metodo 1 (valore numerico):</strong> essendo \(\cos\frac{2}{3}\pi = -\frac{1}{2}\):</p>
+        \[ \sin x = -\frac{1}{2} \implies \mathbf{x = -\frac{\pi}{6} + 2k\pi \;\lor\; x = \frac{7}{6}\pi + 2k\pi} \quad (k \in \mathbb{Z}) \]
+        <hr style="border:none; border-top:1px solid #E2E8F0; margin:12px 0;"/>
+        <p><strong>Metodo 2 (archi associati):</strong> scriviamo \(\sin x = \cos\left(\frac{\pi}{2} - x\right)\):</p>
+        \[ \cos\left(\frac{\pi}{2} - x\right) = \cos\frac{2}{3}\pi \implies \frac{\pi}{2} - x = \pm\frac{2}{3}\pi + 2k\pi \]
+        <ul style="margin-left:18px; line-height:1.65;">
+          <li>Segno \(+\): \(-x = \frac{2}{3}\pi - \frac{\pi}{2} + 2k\pi = \frac{\pi}{6} + 2k\pi \implies \mathbf{x = -\frac{\pi}{6} + 2k\pi}\);</li>
+          <li>Segno \(-\): \(-x = -\frac{2}{3}\pi - \frac{\pi}{2} + 2k\pi = -\frac{7}{6}\pi + 2k\pi \implies \mathbf{x = \frac{7}{6}\pi + 2k\pi}\).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- NEXT_LESSON_SLOT -->
