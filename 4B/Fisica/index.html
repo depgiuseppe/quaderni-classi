@@ -2197,6 +2197,64 @@
         </table>
       </div>
     </section>
+
+    <section id="sec-calori-mayer-adiabatiche">
+      <h2>10. Calori Molari, Relazione di Mayer e Trasformazioni Adiabatiche (Tavole 23–25)</h2>
+
+      <div class="box-law">
+        <strong>Calori Specifici e Molari a Volume Costante ($C_v$):</strong>
+        In una trasformazione isocora ($\Delta V = 0 \implies L = 0$), dal primo principio $\Delta U = Q = m\,c_v\,\Delta T$.
+        Scrivendo la massa totale come $m = n \cdot M$ ($n$ moli, $M$ massa molare) e ponendo $C_v = c_v \cdot M$:
+        $$\Delta U = C_v \cdot n \cdot \Delta T \qquad \text{e} \qquad U = C_v \cdot n \cdot T$$
+        Poiché $U$ è una funzione di stato che dipende solo da $T$, la formula $\Delta U = C_v\,n\,\Delta T$ <strong>vale per qualunque trasformazione</strong> di un gas perfetto.
+      </div>
+
+      <div class="box-law">
+        <strong>Relazione di Mayer (Trasformazione Isobara):</strong>
+        A pressione costante si ha $Q = C_p\,n\,\Delta T$ (con $C_p = c_p \cdot M$) e $L = p\,\Delta V = n R \Delta T$.
+        Dal primo principio $\Delta U = Q - L$:
+        $$C_v\,n\,\Delta T = C_p\,n\,\Delta T - n R \Delta T \implies \boxed{C_p - C_v = R}$$
+        A parità di $\Delta T$, un gas riscaldato a pressione costante richiede più calore ($C_p > C_v$) perché parte dell'energia serve a compiere lavoro di espansione.
+      </div>
+
+      <p>Per un gas monoatomico, l'energia cinetica media per molecola è $K_m = \frac{3}{2} k_B T$, quindi $U = N K_m = n N_A \frac{3}{2} k_B T = \frac{3}{2} n R T$, da cui $C_v = \frac{3}{2} R$ e $C_p = \frac{5}{2} R$.</p>
+
+      <div style="overflow-x:auto; margin:16px 0;">
+        <table style="width:100%; border-collapse:collapse; font-size:0.95rem;">
+          <thead>
+            <tr style="background:#184C78; color:#fff;">
+              <th style="padding:10px; text-align:left;">Tipo di gas perfetto</th>
+              <th style="padding:10px; text-align:center;">$C_v$ (isocoro)</th>
+              <th style="padding:10px; text-align:center;">$C_p = C_v + R$ (isobaro)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #E2E8F0;">
+              <td style="padding:10px; font-weight:700; color:#184C78;">Monoatomico (He, Ne, Ar)</td>
+              <td style="padding:10px; text-align:center;">$\dfrac{3}{2} R$</td>
+              <td style="padding:10px; text-align:center;">$\dfrac{5}{2} R$</td>
+            </tr>
+            <tr style="border-bottom:1px solid #E2E8F0; background:#F8FAFC;">
+              <td style="padding:10px; font-weight:700; color:#184C78;">Biatomico / più atomi allineati ($\text{N}_2, \text{O}_2$)</td>
+              <td style="padding:10px; text-align:center;">$\dfrac{5}{2} R$</td>
+              <td style="padding:10px; text-align:center;">$\dfrac{7}{2} R$</td>
+            </tr>
+            <tr>
+              <td style="padding:10px; font-weight:700; color:#184C78;">Poliatomico non lineare (più atomi non allineati)</td>
+              <td style="padding:10px; text-align:center;">$3 R$</td>
+              <td style="padding:10px; text-align:center;">$4 R$</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="box-law">
+        <strong>Trasformazioni Adiabatiche ($Q = 0$):</strong>
+        Una trasformazione adiabatica avviene <em>senza scambio di calore</em> con l'ambiente. Dal primo principio:
+        $$\Delta U = Q - L \xrightarrow{Q=0} \boxed{\Delta U = -L}$$
+        In espansione ($L > 0$) si ha $\Delta U < 0$ (il gas si raffredda); in compressione ($L < 0$) si ha $\Delta U > 0$ (il gas si riscalda).
+      </div>
+    </section>
   </div>
 
   <script>
