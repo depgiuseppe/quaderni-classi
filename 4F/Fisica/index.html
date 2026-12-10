@@ -369,6 +369,8 @@
     <a href="#cap8">8. Eq. di Stato & R</a>
     <a href="#cap9">9. Teoria Cinetica</a>
     <a href="#cap10">10. Boltzmann &amp; Maxwell</a>
+    <a href="#cap11">11. Gas Reali</a>
+    <a href="#cap12">12. Energia Interna</a>
   </nav>
 
   <div class="main-container">
@@ -1282,6 +1284,152 @@
           <li><strong>(2) $b$ (covolume):</strong> termine correttivo che tiene conto del <strong>volume proprio occupato dalle molecole</strong>.</li>
         </ul>
       </div>
+    </div>
+
+    <!-- =========================================================================
+         CAPITOLO 12: ENERGIA INTERNA E TEOREMA DI EQUIPARTIZIONE (TAVOLE 21-22)
+         ========================================================================= -->
+    <h2 class="chapter-header" id="cap12">Capitolo 12: Energia Interna e Teorema di Equipartizione dell'Energia (Tavole 21–22)</h2>
+
+    <div class="card theory">
+      <div class="card-title" style="color: var(--col-primary);">1. Energia Potenziale Intermolecolare ed Energia Interna $U$ (Tavola 21)</div>
+      <p>
+        Per un gas perfetto <strong>monoatomico</strong> l'energia cinetica media traslazionale di una singola molecola vale:
+        $$K_m = \frac{3}{2}\left(\frac{R}{N_A}\right) T = \frac{3}{2}\,k_B\,T$$
+      </p>
+      <p>
+        Per descrivere in modo completo l'energia di un gas occorre considerare anche le interazioni tra le particelle:
+      </p>
+      <ul>
+        <li><strong>Energia potenziale intermolecolare $U_{\text{pot}}$:</strong> l'energia potenziale associata alle <strong>forze intermolecolari</strong> è uguale al lavoro che compiono queste forze quando tutte le molecole del sistema sono portate a grande distanza l'una dall'altra.</li>
+        <li><strong>Segno di $U_{\text{pot}}$:</strong> poiché le forze intermolecolari sono attrattive e compiono lavoro negativo quando le molecole vengono allontanate, <strong>l'energia potenziale $U_{\text{pot}}$ di un sistema di molecole è negativa</strong> ($U_{\text{pot}} < 0$).</li>
+        <li><strong>Energia interna $U$:</strong> è la somma dell'energia cinetica totale e dell'energia potenziale di tutte le molecole che compongono il gas:
+          $$\mathbf{U = K_{\text{TOT}} + U_{\text{pot}}}$$
+        </li>
+      </ul>
+
+      <div style="background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 8px; padding: 14px 18px; margin: 14px 0;">
+        <strong style="color: #1E40AF;">Caso del Gas Perfetto ($U_{\text{pot}} = 0$):</strong>
+        <p style="margin: 8px 0;">
+          Le molecole di un gas perfetto <strong>non interagiscono tra loro</strong> ($U_{\text{pot}} = 0$), quindi l'energia interna $U$ coincide integralmente con l'energia cinetica totale delle molecole:
+          $$\mathbf{U = K_{\text{TOT}} = N \cdot K_m}$$
+        </p>
+        <p style="margin: 6px 0 0 0;">
+          Per un <strong>gas perfetto monoatomico</strong> ($N$ molecole, ovvero $n$ moli con $N k_B = n R$):
+          $$\mathbf{U = K_{\text{TOT}} = N \cdot \frac{3}{2}\,k_B\,T = \frac{3}{2}\,n\,R\,T}$$
+        </p>
+      </div>
+    </div>
+
+    <div class="card theory">
+      <div class="card-title" style="color: var(--col-primary);">2. Gradi di Libertà delle Molecole (Tavola 21)</div>
+      <p>
+        Oltre alle traslazioni del centro di massa nello spazio, le molecole composte da più atomi possono possedere energia cinetica di <strong>rotazione</strong>. Il numero $l$ di modi indipendenti con cui una molecola può muoversi costituisce i suoi <strong>gradi di libertà</strong>:
+      </p>
+      <ul>
+        <li><strong>Molecola monoatomica ($l = 3$):</strong> effettua solo <strong>3 traslazioni</strong> lungo gli assi $x, y, z$.</li>
+        <li><strong>Molecola biatomica ($l = 5$):</strong> possiede <strong>3 traslazioni + 2 rotazioni</strong> attorno ai due assi ortogonali all'asse molecolare (la rotazione attorno all'asse congiungente i due atomi ha momento d'inerzia trascurabile). Una molecola biatomica ha quindi <strong>5 gradi di libertà</strong>.</li>
+        <li><strong>Molecola poliatomica non lineare ($l = 6$):</strong> una molecola con <strong>3 o più atomi</strong> possiede <strong>3 traslazioni + 3 rotazioni</strong>, cioè <strong>6 gradi di libertà</strong>, <em>a patto che non abbia atomi allineati</em>. (Se gli atomi sono tutti allineati su una stessa retta, come nella $\text{CO}_2$, i gradi di libertà restano $l = 5$.)</li>
+      </ul>
+
+      <div style="margin: 18px 0; text-align: center;">
+        <svg viewBox="0 0 680 210" style="width: 100%; max-width: 660px; height: auto; background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; font-family: system-ui, -apple-system, sans-serif;">
+          <rect x="0" y="0" width="680" height="210" fill="#FFFFFF"/>
+
+          <!-- Pannello 1: Monoatomica -->
+          <rect x="14" y="14" width="204" height="182" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+          <text x="116" y="38" font-size="13.5" font-weight="bold" fill="#184C78" text-anchor="middle">Monoatomica (l = 3)</text>
+          <line x1="116" y1="108" x2="174" y2="108" stroke="#DC2626" stroke-width="2"/>
+          <polygon points="172,104 180,108 172,112" fill="#DC2626"/>
+          <text x="184" y="112" font-size="12" fill="#DC2626" font-weight="bold">x</text>
+          <line x1="116" y1="108" x2="116" y2="58" stroke="#DC2626" stroke-width="2"/>
+          <polygon points="112,60 116,52 120,60" fill="#DC2626"/>
+          <text x="122" y="58" font-size="12" fill="#DC2626" font-weight="bold">y</text>
+          <line x1="116" y1="108" x2="80" y2="140" stroke="#DC2626" stroke-width="2"/>
+          <polygon points="82,133 75,144 87,139" fill="#DC2626"/>
+          <text x="66" y="148" font-size="12" fill="#DC2626" font-weight="bold">z</text>
+          <circle cx="116" cy="108" r="10" fill="#184C78"/>
+          <text x="116" y="178" font-size="12" fill="#0F172A" text-anchor="middle">3 traslazioni</text>
+
+          <!-- Pannello 2: Biatomica -->
+          <rect x="234" y="14" width="212" height="182" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+          <text x="340" y="38" font-size="13.5" font-weight="bold" fill="#184C78" text-anchor="middle">Biatomica (l = 5)</text>
+          <line x1="258" y1="108" x2="422" y2="108" stroke="#64748B" stroke-width="1.3" stroke-dasharray="4,3"/>
+          <line x1="340" y1="54" x2="340" y2="152" stroke="#64748B" stroke-width="1.3" stroke-dasharray="4,3"/>
+          <line x1="308" y1="138" x2="372" y2="78" stroke="#64748B" stroke-width="1.3" stroke-dasharray="4,3"/>
+          <line x1="304" y1="108" x2="376" y2="108" stroke="#0F172A" stroke-width="3.5"/>
+          <circle cx="304" cy="108" r="9.5" fill="#184C78"/>
+          <circle cx="376" cy="108" r="9.5" fill="#184C78"/>
+          <path d="M 326 68 A 14 6 0 1 0 354 68" fill="none" stroke="#DC2626" stroke-width="2"/>
+          <polygon points="352,64 358,69 350,71" fill="#DC2626"/>
+          <path d="M 366 86 A 10 14 0 1 1 354 74" fill="none" stroke="#2563EB" stroke-width="2"/>
+          <text x="427" y="112" font-size="11.5" fill="#475569">x</text>
+          <text x="346" y="58" font-size="11.5" fill="#475569">y</text>
+          <text x="376" y="76" font-size="11.5" fill="#475569">z</text>
+          <text x="340" y="178" font-size="12" fill="#0F172A" text-anchor="middle">3 traslazioni + 2 rotazioni</text>
+
+          <!-- Pannello 3: Poliatomica non lineare -->
+          <rect x="462" y="14" width="204" height="182" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+          <text x="564" y="38" font-size="13.5" font-weight="bold" fill="#184C78" text-anchor="middle">Poliatomica (l = 6)</text>
+          <polygon points="564,74 524,126 604,126" fill="none" stroke="#0F172A" stroke-width="2.6"/>
+          <circle cx="564" cy="74" r="9" fill="#DC2626"/>
+          <circle cx="524" cy="126" r="9" fill="#184C78"/>
+          <circle cx="604" cy="126" r="9" fill="#184C78"/>
+          <text x="564" y="166" font-size="12" fill="#0F172A" text-anchor="middle">3 traslazioni + 3 rotazioni</text>
+          <text x="564" y="183" font-size="11.5" fill="#475569" text-anchor="middle">(atomi non allineati)</text>
+        </svg>
+        <div style="font-size: 13px; color: #475569; font-style: italic; margin-top: 6px;">Gradi di libertà traslazionali e rotazionali per molecole monoatomiche ($l=3$), biatomiche ($l=5$) e poliatomiche non lineari ($l=6$) (Tavola 21).</div>
+      </div>
+    </div>
+
+    <div class="card theory">
+      <div class="card-title" style="color: var(--col-primary);">3. Teorema di Equipartizione dell'Energia (Tavola 22)</div>
+      <p>
+        Se $l$ è il numero dei <strong>gradi di libertà</strong> delle molecole di un gas perfetto alla temperatura assoluta $T$, a ciascun grado di libertà compete in media un'energia cinetica pari a $\dfrac{1}{2}\,k_B\,T$:
+      </p>
+      <div class="formula-box">
+        $$\mathbf{K_m = \frac{l}{2}\,k_B\,T} \qquad \Longrightarrow \qquad \mathbf{U = N \cdot K_m = \frac{l}{2}\,N\,k_B\,T = \frac{l}{2}\,n\,R\,T}$$
+      </div>
+
+      <div class="table-container" style="margin-top: 16px;">
+        <table style="width: 100%; border-collapse: collapse; text-align: center; font-size: 15.5px;">
+          <thead>
+            <tr style="background: #EFF6FF; color: #184C78;">
+              <th style="padding: 10px 12px; border: 1px solid #CBD5E1; text-align: left;">Tipologia di Gas Perfetto</th>
+              <th style="padding: 10px 12px; border: 1px solid #CBD5E1;">Gradi di libertà $l$</th>
+              <th style="padding: 10px 12px; border: 1px solid #CBD5E1;">Energia cinetica media $K_m$</th>
+              <th style="padding: 10px 12px; border: 1px solid #CBD5E1;">Energia interna $U$</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1; text-align: left;"><strong>Monoatomico</strong> (es. $\text{He}, \text{Ne}, \text{Ar}$)</td>
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1;">$l = 3$</td>
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1;">$\dfrac{3}{2}\,k_B T$</td>
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1;">$\dfrac{3}{2}\,N k_B T = \dfrac{3}{2}\,n R T$</td>
+            </tr>
+            <tr style="background: #F8FAFC;">
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1; text-align: left;"><strong>Biatomico</strong> (es. $\text{H}_2, \text{O}_2, \text{N}_2$)</td>
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1;">$l = 5$</td>
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1;">$\dfrac{5}{2}\,k_B T$</td>
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1;">$\dfrac{5}{2}\,N k_B T = \dfrac{5}{2}\,n R T$</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1; text-align: left;"><strong>Poliatomico non lineare</strong> ($\ge 3$ atomi)</td>
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1;">$l = 6$</td>
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1;">$\dfrac{6}{2}\,k_B T = 3\,k_B T$</td>
+              <td style="padding: 10px 12px; border: 1px solid #CBD5E1;">$3\,N k_B T = 3\,n R T$</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card comment">
+      <div class="card-title" style="color: var(--col-amber);">Energia Interna come Funzione di Stato</div>
+      <p style="margin: 0;">
+        L'energia interna $U = \dfrac{l}{2} N k_B T = \dfrac{l}{2} n R T$ di una data quantità di gas perfetto dipende <strong>esclusivamente dalla temperatura assoluta $T$</strong> (e dalla struttura molecolare $l$), non dal volume $V$, né dalla pressione $p$, né dalla trasformazione seguita: è dunque una <strong>funzione di stato</strong>.
+      </p>
     </div>
 
   </div>

@@ -453,6 +453,8 @@
       <a href="#sec-problemi">Problemi dal Testo</a>
       <a href="#sec-stato-propagazione">Stato &amp; Propagazione</a>
       <a href="#sec-primo-principio">Lavoro &amp; 1° Principio</a>
+      <a href="#sec-calori-mayer-adiabatiche">Calori &amp; Adiabatiche</a>
+      <a href="#sec-esercizi-termodinamica">Esercizi (Tav. 25–26)</a>
     </div>
   </nav>
 
@@ -2253,6 +2255,154 @@
         Una trasformazione adiabatica avviene <em>senza scambio di calore</em> con l'ambiente. Dal primo principio:
         $$\Delta U = Q - L \xrightarrow{Q=0} \boxed{\Delta U = -L}$$
         In espansione ($L > 0$) si ha $\Delta U < 0$ (il gas si raffredda); in compressione ($L < 0$) si ha $\Delta U > 0$ (il gas si riscalda).
+      </div>
+    </section>
+
+    <section id="sec-esercizi-termodinamica">
+      <h2>11. Esercizi Svolti su Isoterme e Trasformazioni Combinate (Tavole 25–26)</h2>
+
+      <!-- Esercizio n. 11 pag. 448 -->
+      <div class="card problema">
+        <div class="card-title">Esercizio n. 11 pag. 448: Compressione Isoterma di un Gas Perfetto</div>
+        <p>Un gas perfetto, contenuto in un cilindro dotato di pistone mobile, subisce una compressione isoterma alla temperatura costante $T = 600\,\text{K}$ fino a ridurre il proprio volume a un terzo di quello iniziale ($V_2 = V_1 / 3$). Sapendo che il lavoro compiuto dal gas durante la compressione &egrave; $L = -5{,}5\,\text{kJ}$, determina il numero di moli $n$ del gas e il rapporto tra pressione finale e pressione iniziale.</p>
+
+        <ol class="fasi-list">
+          <li><strong>Fase 1: Dati del Problema:</strong>
+            Temperatura assoluta costante $T = 600\,\text{K}$; volume finale $V_2 = \dfrac{V_1}{3}$; lavoro della compressione $L = -5{,}5\,\text{kJ}$; costante universale dei gas $R = 8{,}31\,\dfrac{\text{J}}{\text{mol}\cdot\text{K}}$.
+          </li>
+          <li><strong>Fase 2: Incognite Formalizzate:</strong>
+            Numero di moli del gas perfetto: $n = ?\,[\text{mol}]$; relazione tra pressione finale $p_2$ e iniziale $p_1$.
+          </li>
+          <li><strong>Fase 3: Conversione nel Sistema Internazionale (SI):</strong>
+            $$L = -5{,}5\,\text{kJ} = -5{,}5 \cdot 10^3\,\text{J} = -5500\,\text{J}, \qquad T = 600\,\text{K}$$
+          </li>
+          <li><strong>Fase 4: Modello Fisico e Schema della Situazione:</strong>
+            Il gas subisce una <strong>compressione isoterma</strong> ($T = \text{cost.} \implies \Delta U = 0$, $Q = L < 0$). Poich&eacute; il pistone riduce il volume a un terzo ($V_2 = V_1 / 3$), il lavoro del gas &egrave; negativo ($L < 0$) e per la legge di Boyle-Mariotte ($p_1 V_1 = p_2 V_2$) la pressione triplica:
+            $$p_1 V_1 = p_2 \cdot \frac{V_1}{3} \implies p_1 = \frac{p_2}{3} \iff p_2 = 3\,p_1$$
+          </li>
+          <li><strong>Fase 5: Leggi Fisiche Fondamentali in Forma Simbolica:</strong>
+            $$p \cdot V = n R T, \qquad L = n R T \ln\!\left(\frac{V_2}{V_1}\right)$$
+          </li>
+          <li><strong>Fase 6: Risoluzione Algebrica Simbolica Letterale:</strong>
+            Sostituendo $\dfrac{V_2}{V_1} = \dfrac{1}{3}$ nella formula del lavoro isotermo:
+            $$L = n R T \ln\!\left(\frac{1}{3}\right) = -n R T \ln 3 \implies \mathbf{n = -\frac{L}{R\,T\,\ln 3}}$$
+          </li>
+          <li><strong>Fase 7: Sostituzione Numerica Finale:</strong>
+            $$n = -\frac{-5{,}5 \cdot 10^3\,\text{J}}{8{,}31\,\frac{\text{J}}{\text{mol}\cdot\text{K}} \cdot 600\,\text{K} \cdot \ln 3} = \frac{5500}{5477{,}67}\,\text{mol} \approx 1{,}004\,\text{mol} \approx \mathbf{1{,}0\,\text{mol}}$$
+          </li>
+          <li><strong>Fase 8: Risultato Riquadrato con Unit&agrave; e Cifre Significative:</strong>
+            <div class="result-box">$$n \approx 1{,}0\,\text{mol} \qquad (p_2 = 3\,p_1)$$</div>
+          </li>
+          <li><strong>Fase 9: Valutazione di Plausibilit&agrave; Fisica e Verifica Dimensionale:</strong>
+            Verifica dimensionale: $[L/(RT)] = \text{J}/(\text{J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}\cdot\text{K}) = \text{mol}$. Il segno negativo del lavoro di compressione si compensa esattamente con $\ln(1/3) = -\ln 3 < 0$, restituendo $n > 0$. Poich&eacute; $\Delta U = 0$, il gas cede all'ambiente calore pari a $Q = L = -5{,}5\,\text{kJ}$ per mantenere costante la temperatura.
+          </li>
+        </ol>
+      </div>
+
+      <!-- Esercizio 17 -->
+      <div class="card problema">
+        <div class="card-title">Esercizio 17: Trasformazione Rettilinea e Isoterma di un Gas Monoatomico ($A \to B \to C$)</div>
+        <p>Un gas perfetto monoatomico si trova inizialmente nello stato $A$ alla pressione di $2{,}00\,\text{atm}$, alla temperatura di $200\,{^\circ}\text{C}$ e occupa un volume pari a $100\,\text{L}$. Successivamente subisce una trasformazione rettilinea $A \to B$ fino allo stato $B$ con $V_B = 2\,V_A$ e $p_B = 3\,p_A$, seguita da un'espansione isoterma $B \to C$ fino allo stato $C$ avente pressione identica a quella iniziale ($p_C = p_A$). Calcola il lavoro $L$, la variazione di energia interna $\Delta U$ e la quantit&agrave; di calore $Q$ scambiata dal sistema con l'ambiente nell'intero processo.</p>
+
+        <ol class="fasi-list">
+          <li><strong>Fase 1: Dati del Problema:</strong>
+            Gas perfetto <strong>monoatomico</strong> ($C_v = \dfrac{3}{2} R$). Stato $A$: $p_A = 2{,}00\,\text{atm}$, $t_A = 200\,{^\circ}\text{C}$, $V_A = 100\,\text{L}$. Stato $B$: $p_B = 3\,p_A = 6{,}00\,\text{atm}$, $V_B = 2\,V_A = 200\,\text{L}$ (tratto rettilineo $A \to B$). Stato $C$: $p_C = p_A = 2{,}00\,\text{atm}$, trasformazione $B \to C$ isoterma ($T_C = T_B$).
+          </li>
+          <li><strong>Fase 2: Incognite Formalizzate:</strong>
+            Lavoro totale $L = L_{A \to B} + L_{B \to C} = ?\,[\text{J}]$; variazione di energia interna $\Delta U = ?\,[\text{J}]$; calore scambiato $Q = ?\,[\text{J}]$.
+          </li>
+          <li><strong>Fase 3: Conversione nel Sistema Internazionale (SI) e Stati Intermedi:</strong>
+            Con $1\,\text{atm} = 1{,}01325 \cdot 10^5\,\text{Pa}$ e $1\,\text{L} = 10^{-3}\,\text{m}^3$:
+            $$p_A = 2{,}0265 \cdot 10^5\,\text{Pa}, \qquad V_A = 0{,}100\,\text{m}^3, \qquad T_A = 200 + 273{,}15 = 473{,}15\,\text{K}$$
+            $$n = \frac{p_A V_A}{R T_A} = \frac{2{,}0265 \cdot 10^5 \cdot 0{,}100}{8{,}314 \cdot 473{,}15} \approx 5{,}15\,\text{mol}$$
+            Dall'equazione di stato $\dfrac{p_B V_B}{T_B} = \dfrac{p_A V_A}{T_A}$ segue $T_B = T_C = 6\,T_A \approx 2839\,\text{K}$. Dalla legge di Boyle sull'isoterma $B \to C$ ($p_B V_B = p_C V_C$) si ricava:
+            $$V_C = \frac{p_B}{p_C}\,V_B = 3\,V_B = 6\,V_A = 600\,\text{L} = 0{,}600\,\text{m}^3$$
+          </li>
+          <li><strong>Fase 4: Modello Fisico e Diagramma nel Piano di Clapeyron:</strong>
+            Il processo $A \to B \to C$ &egrave; composto da due espansioni successive: nel tratto rettilineo $A \to B$ il lavoro coincide con l'area del trapezio sotteso; nel tratto isotermo $B \to C$ il lavoro &egrave; l'area sotto l'arco di iperbole equilatera $pV = \text{cost.}$ e $\Delta U_{B \to C} = 0$.
+
+            <div style="margin: 18px 0; text-align: center;">
+              <svg viewBox="0 0 540 270" style="width: 100%; max-width: 520px; height: auto; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; font-family: var(--font-sans);">
+                <defs>
+                  <marker id="arrEs17Axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#184C78"/>
+                  </marker>
+                  <marker id="arrEs17Curve" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+                  </marker>
+                </defs>
+
+                <!-- Area trapezio A -> B -->
+                <polygon points="135.2,225.0 135.2,172.1 200.3,66.4 200.3,225.0" fill="#FEF3C7" opacity="0.85"/>
+                <!-- Area isoterma B -> C (exact C1 cubic Bezier spline) -->
+                <path d="M 200.3,66.4 C 213.3,82.3 226.4,93.6 239.4,103.0 C 256.8,115.5 274.1,124.4 291.5,131.7 C 317.6,142.7 343.6,150.1 369.7,156.1 C 400.1,163.1 430.5,168.0 460.9,172.1 L 460.9,225.0 L 200.3,225.0 Z" fill="#DBEAFE" opacity="0.7"/>
+
+                <!-- Linee di proiezione tratteggiate -->
+                <line x1="70" y1="172.1" x2="460.9" y2="172.1" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,4"/>
+                <line x1="70" y1="66.4" x2="200.3" y2="66.4" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,4"/>
+                <line x1="135.2" y1="172.1" x2="135.2" y2="225" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,4"/>
+                <line x1="200.3" y1="66.4" x2="200.3" y2="225" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,4"/>
+                <line x1="460.9" y1="172.1" x2="460.9" y2="225" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,4"/>
+
+                <!-- Assi cartesiani -->
+                <line x1="70" y1="225" x2="510" y2="225" stroke="#184C78" stroke-width="2" marker-end="url(#arrEs17Axis)"/>
+                <line x1="70" y1="225" x2="70" y2="24" stroke="#184C78" stroke-width="2" marker-end="url(#arrEs17Axis)"/>
+                <text x="506" y="246" font-size="12" font-weight="bold" fill="#184C78" text-anchor="end">V (L)</text>
+                <text x="64" y="20" font-size="12" font-weight="bold" fill="#184C78" text-anchor="end">p (atm)</text>
+
+                <!-- Tacche e valori -->
+                <text x="135.2" y="242" font-size="11" fill="#334155" text-anchor="middle">100</text>
+                <text x="200.3" y="242" font-size="11" fill="#334155" text-anchor="middle">200</text>
+                <text x="460.9" y="242" font-size="11" fill="#334155" text-anchor="middle">600</text>
+                <text x="62" y="176" font-size="11" fill="#334155" text-anchor="end">2,00</text>
+                <text x="62" y="70" font-size="11" fill="#334155" text-anchor="end">6,00</text>
+
+                <!-- Segmento A -> B -->
+                <line x1="135.2" y1="172.1" x2="200.3" y2="66.4" stroke="#DC2626" stroke-width="2.6"/>
+                <line x1="163" y1="127" x2="173" y2="110.8" stroke="#DC2626" stroke-width="2.2" marker-end="url(#arrEs17Curve)"/>
+
+                <!-- Isoterma B -> C (C1 cubic Bezier spline) -->
+                <path d="M 200.3,66.4 C 213.3,82.3 226.4,93.6 239.4,103.0 C 256.8,115.5 274.1,124.4 291.5,131.7 C 317.6,142.7 343.6,150.1 369.7,156.1 C 400.1,163.1 430.5,168.0 460.9,172.1" fill="none" stroke="#DC2626" stroke-width="2.6"/>
+                <line x1="291.5" y1="131.7" x2="310" y2="139.0" stroke="#DC2626" stroke-width="2.2" marker-end="url(#arrEs17Curve)"/>
+
+                <!-- Punti A, B, C -->
+                <circle cx="135.2" cy="172.1" r="4.5" fill="#184C78"/>
+                <text x="122" y="168" font-size="13" font-weight="bold" fill="#184C78" text-anchor="end">A</text>
+                <circle cx="200.3" cy="66.4" r="4.5" fill="#184C78"/>
+                <text x="208" y="60" font-size="13" font-weight="bold" fill="#184C78">B</text>
+                <circle cx="460.9" cy="172.1" r="4.5" fill="#184C78"/>
+                <text x="469" y="168" font-size="13" font-weight="bold" fill="#184C78">C</text>
+
+                <!-- Etichette aree e curva -->
+                <text x="167.7" y="204" font-size="11.5" font-weight="bold" fill="#B45309" text-anchor="middle">L_AB</text>
+                <text x="325" y="200" font-size="11.5" font-weight="bold" fill="#184C78" text-anchor="middle">L_BC (isoterma)</text>
+                <text x="368" y="118" font-size="11.5" font-style="italic" font-weight="600" fill="#DC2626" text-anchor="middle">isoterma (T_B = T_C)</text>
+              </svg>
+            </div>
+          </li>
+          <li><strong>Fase 5: Leggi Fisiche Fondamentali in Forma Simbolica:</strong>
+            $$L_{A \to B} = \frac{(p_A + p_B)(V_B - V_A)}{2}, \qquad L_{B \to C} = n R T_B \ln\!\left(\frac{V_C}{V_B}\right) = p_B V_B \ln\!\left(\frac{p_B}{p_C}\right)$$
+            $$\Delta U = \Delta U_{A \to B} + \underbrace{\Delta U_{B \to C}}_{=\,0} = C_v\,n\,(T_B - T_A) = \frac{3}{2}\,(p_B V_B - p_A V_A), \qquad Q = \Delta U + L$$
+          </li>
+          <li><strong>Fase 6: Risoluzione Algebrica Simbolica Letterale:</strong>
+            Esprimendo tutte le grandezze in funzione del solo prodotto $p_A V_A$:
+            $$L_{A \to B} = \frac{(p_A + 3p_A)(2V_A - V_A)}{2} = \mathbf{2\,p_A V_A}, \qquad L_{B \to C} = (3p_A)(2V_A)\ln\!\left(\frac{3p_A}{p_A}\right) = \mathbf{6\,p_A V_A \ln 3}$$
+            $$\mathbf{L = p_A V_A\,(2 + 6\ln 3)}, \qquad \mathbf{\Delta U = \frac{3}{2}(6p_A V_A - p_A V_A) = 7{,}5\,p_A V_A}, \qquad \mathbf{Q = p_A V_A\,(9{,}5 + 6\ln 3)}$$
+          </li>
+          <li><strong>Fase 7: Sostituzione Numerica Finale:</strong>
+            Con $p_A V_A = 2{,}0265 \cdot 10^5\,\text{Pa} \cdot 0{,}100\,\text{m}^3 = 2{,}0265 \cdot 10^4\,\text{J}$:
+            $$L_{A \to B} = 4{,}053 \cdot 10^4\,\text{J}, \qquad L_{B \to C} = 1{,}336 \cdot 10^5\,\text{J} \implies L = 1{,}741 \cdot 10^5\,\text{J} \approx \mathbf{1{,}74 \cdot 10^5\,\text{J}}$$
+            $$\Delta U = 7{,}5 \cdot 2{,}0265 \cdot 10^4\,\text{J} = 1{,}520 \cdot 10^5\,\text{J} \approx \mathbf{1{,}52 \cdot 10^5\,\text{J}}$$
+            $$Q = 1{,}520 \cdot 10^5\,\text{J} + 1{,}741 \cdot 10^5\,\text{J} = 3{,}261 \cdot 10^5\,\text{J} \approx \mathbf{3{,}26 \cdot 10^5\,\text{J}}$$
+            <p style="font-size:0.9rem; color:#475569; margin-top:6px;"><em>Nota operativa:</em> approssimando rapidamente $1\,\text{atm} \approx 10^5\,\text{Pa}$ (come nei calcoli veloci alla lavagna, $n \approx 5{,}09\,\text{mol}$) si ottengono $L_{A\to B} = 4{,}0 \cdot 10^4\,\text{J}$, $L_{B\to C} \approx 1{,}32 \cdot 10^5\,\text{J}$, $L \approx 1{,}72 \cdot 10^5\,\text{J}$, $\Delta U \approx 1{,}50 \cdot 10^5\,\text{J}$ e $Q \approx 3{,}22 \cdot 10^5\,\text{J}$ (scarto dell'$1{,}3\%$ dovuto al fattore $1{,}01325$).</p>
+          </li>
+          <li><strong>Fase 8: Risultato Riquadrato con Unit&agrave; e Cifre Significative:</strong>
+            <div class="result-box">$$L \approx 1{,}74 \cdot 10^5\,\text{J}, \qquad \Delta U \approx 1{,}52 \cdot 10^5\,\text{J}, \qquad Q \approx 3{,}26 \cdot 10^5\,\text{J}$$</div>
+          </li>
+          <li><strong>Fase 9: Valutazione di Plausibilit&agrave; Fisica e Casi Limite:</strong>
+            Verifica dimensionale: $[pV] = \text{Pa}\cdot\text{m}^3 = \text{J}$. Entrambi i tratti sono espansioni ($100\,\text{L} \to 200\,\text{L} \to 600\,\text{L}$), quindi $L > 0$; la temperatura sestuplica ($T_C = 6\,T_A$), quindi $\Delta U > 0$; il gas assorbe calore ($Q = \Delta U + L > 0$) sia per scaldarsi sia per compiere lavoro. Inoltre $\Delta U$ dipende solo dagli stati estremi $A$ e $C$ (funzione di stato).
+          </li>
+        </ol>
       </div>
     </section>
   </div>

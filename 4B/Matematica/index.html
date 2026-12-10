@@ -852,6 +852,8 @@
       <a href="#sec-20" class="nav-link">20. Tangente, Angolo Aggiunto &amp; Rette</a>
       <a href="#sec-21" class="nav-link">21. Duplicazione, Bisezione &amp; Parametriche</a>
       <a href="#sec-22" class="nav-link">22. Equazioni Goniometriche Elementari</a>
+      <a href="#sec-23" class="nav-link">23. Equazioni Particolari &amp; Modulo</a>
+      <a href="#sec-24" class="nav-link">24. Equazioni Riconducibili &amp; Lineari</a>
     </div>
   </nav>
 <div class="document-container">
@@ -2751,6 +2753,110 @@ Nel dominio \(x > 3\), accorpando i logaritmi ed esponenziando in base \(2 > 1\)
       <div class="box-header">📈 Richiamo Grafico: \(y = \tan x\) (Tavola 45)</div>
       <div class="box-body">
         <p>La funzione \(y = \tan x\) ha periodo \(\pi\), è strettamente crescente su ogni ramo \(\left(-\frac{\pi}{2} + k\pi,\; \frac{\pi}{2} + k\pi\right)\) e presenta asintoti verticali in \(x = \frac{\pi}{2} + k\pi\) (\(k \in \mathbb{Z}\)).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================================
+     SEZIONE 24: EQUAZIONI RICONDUCIBILI A ELEMENTARI E LINEARI IN SENO E COSENO (TAVOLE 45-48)
+     ========================================================================= -->
+<section class="lesson-section" id="sec-24">
+  <div class="section-header">
+    <h2>🧩 Equazioni Riconducibili a Elementari e Lineari in Seno e Coseno <span class="section-badge">Modulo 5 – Tavole 45–48</span></h2>
+  </div>
+  <div class="section-body">
+    <div class="grid-2col" style="margin-bottom:20px;">
+      <div class="box-latex box-def">
+        <div class="box-header">📘 Equazioni Riconducibili a Elementari (Tavola 45)</div>
+        <div class="box-body">
+          <p>Tramite la prima relazione fondamentale (\(\sin^2 x + \cos^2 x = 1\)) o le formule di duplicazione si esprime l'equazione in una sola funzione goniometrica e si pone \(t = \sin x\) oppure \(t = \cos x\), accettando <strong>solo le radici con \(-1 \le t \le 1\)</strong>.</p>
+          <hr style="border:none; border-top:1px solid #E2E8F0; margin:12px 0;"/>
+          <p><strong>Esempio 1:</strong> \(2\sin^2 x + 5\cos x - 4 = 0\)</p>
+          \[ 2(1 - \cos^2 x) + 5\cos x - 4 = 0 \implies 2\cos^2 x - 5\cos x + 2 = 0 \]
+          <p>Posto \(t = \cos x\): \(2t^2 - 5t + 2 = 0 \implies t_1 = 2\) (<em>non acc.</em>), \(t_2 = \frac{1}{2}\).</p>
+          \[ \cos x = \frac{1}{2} \implies \mathbf{x = \pm\frac{\pi}{3} + 2k\pi} \quad (k \in \mathbb{Z}) \]
+          <hr style="border:none; border-top:1px solid #E2E8F0; margin:12px 0;"/>
+          <p><strong>Esempio 2:</strong> \(\cos 2x + 5\sin x + 2 = 0\)</p>
+          \[ (1 - 2\sin^2 x) + 5\sin x + 2 = 0 \implies 2\sin^2 x - 5\sin x - 3 = 0 \]
+          <p>Posto \(t = \sin x\): \(t_{1,2} = \frac{5 \pm 7}{4} \implies t_1 = 3\) (<em>non acc.</em>), \(t_2 = -\frac{1}{2}\).</p>
+          \[ \sin x = -\frac{1}{2} \implies \mathbf{x = \frac{7}{6}\pi + 2k\pi \;\lor\; x = \frac{11}{6}\pi + 2k\pi} \quad (k \in \mathbb{Z}) \]
+        </div>
+      </div>
+
+      <div class="box-latex box-teo">
+        <div class="box-header">📐 Equazioni Lineari in Seno e Coseno — Caso Omogeneo \(c = 0\) (Tavola 45)</div>
+        <div class="box-body">
+          <p>Forma generale: \(a\sin x + b\cos x + c = 0\). Quando \(c = 0\) l'equazione è <strong>lineare omogenea</strong>: \(a\sin x + b\cos x = 0\).</p>
+          <p>Se \(a \neq 0\), \(\cos x = 0\) non è soluzione (altrimenti \(\sin x = \pm 1 \implies \pm a = 0\), assurdo). Posto \(\cos x \neq 0\) (\(x \neq \frac{\pi}{2} + k\pi\)), si divide per \(\cos x\):</p>
+          \[ a\tan x + b = 0 \iff \tan x = -\frac{b}{a} \]
+          <hr style="border:none; border-top:1px solid #E2E8F0; margin:12px 0;"/>
+          <p><strong>Esempio guida:</strong> \(\sin x - \sqrt{3}\cos x = 0\)</p>
+          <p>Con \(\cos x \neq 0\) (\(x \neq \frac{\pi}{2} + k\pi\)), dividendo per \(\cos x\):</p>
+          \[ \frac{\sin x}{\cos x} - \sqrt{3}\,\frac{\cos x}{\cos x} = 0 \iff \tan x = \sqrt{3} \implies \mathbf{x = \frac{\pi}{3} + k\pi} \quad (k \in \mathbb{Z}) \]
+        </div>
+      </div>
+    </div>
+
+    <div class="box-latex box-ex">
+      <div class="box-header">📝 Es. n. 7: \(\cos^5 x\sin^2 x + \cos^3 x\sin^3 x = \cos^2 x\sin^4 x + \cos^4 x\sin^3 x\) (Tavole 45–46)</div>
+      <div class="box-body">
+        <ol style="margin-left:18px; line-height:1.75;">
+          <li><strong>Raccoglimento totale di \(\cos^2 x\sin^2 x\):</strong>
+            \[ \cos^2 x\sin^2 x\big(\cos^3 x + \cos x\sin x - \sin^2 x - \cos^2 x\sin x\big) = 0 \]
+          </li>
+          <li><strong>Raccoglimento parziale nel fattore interno:</strong>
+            \[ \cos x(\cos^2 x + \sin x) - \sin x(\sin x + \cos^2 x) = (\cos^2 x + \sin x)(\cos x - \sin x) \]
+            Equazione fattorizzata: \(\cos^2 x\sin^2 x(\cos^2 x + \sin x)(\cos x - \sin x) = 0\).
+          </li>
+          <li><strong>Legge di annullamento del prodotto:</strong>
+            <ul style="margin-left:18px; line-height:1.7;">
+              <li>\(\cos^2 x = 0 \implies \cos x = 0 \implies \mathbf{x = \frac{\pi}{2} + k\pi}\);</li>
+              <li>\(\sin^2 x = 0 \implies \sin x = 0 \implies \mathbf{x = k\pi}\);</li>
+              <li>\(\cos x - \sin x = 0\) (lineare omogenea, \(\cos x \neq 0\)): \(1 - \tan x = 0 \implies \tan x = 1 \implies \mathbf{x = \frac{\pi}{4} + k\pi}\);</li>
+              <li>\(\cos^2 x + \sin x = 0 \implies 1 - \sin^2 x + \sin x = 0 \implies \sin^2 x - \sin x - 1 = 0\). Posto \(t = \sin x\):
+                \[ t_{1,2} = \frac{1 \pm \sqrt{5}}{2} \]
+                Poiché \(t_1 = \frac{1 + \sqrt{5}}{2} \approx 1{,}618 > 1\) è non accettabile, resta \(t_2 = \frac{1 - \sqrt{5}}{2} \in [-1, 1]\):
+                \[ \mathbf{x = -\arcsin\!\left(\frac{\sqrt{5}-1}{2}\right) + 2k\pi \;\lor\; x = \pi + \arcsin\!\left(\frac{\sqrt{5}-1}{2}\right) + 2k\pi} \quad (k \in \mathbb{Z}) \]
+              </li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="box-latex box-ex">
+      <div class="box-header">📝 Es. n. 8: \(\cos 4x + \cos 2x - \sqrt{2}\cos x + \sqrt{2}\cos 3x - 1 = 0\) (Tavole 47–48)</div>
+      <div class="box-body">
+        <ol style="margin-left:18px; line-height:1.75;">
+          <li><strong>Espressione di \(\cos 3x\), \(\cos 4x\) e \(\cos 2x\) in funzione di \(\cos x\):</strong>
+            \[ \begin{aligned}
+              \cos 3x &= \cos(2x + x) = \cos^3 x - 3\sin^2 x\cos x = 4\cos^3 x - 3\cos x \\
+              \cos 4x &= \cos^2 2x - \sin^2 2x = \cos^4 x + \sin^4 x - 6\cos^2 x\sin^2 x = 8\cos^4 x - 8\cos^2 x + 1 \\
+              \cos 2x &= \cos^2 x - \sin^2 x = 2\cos^2 x - 1
+            \end{aligned} \]
+          </li>
+          <li><strong>Riduzione al polinomio di 4° grado in \(t = \cos x\):</strong>
+            \[ 8\cos^4 x + 4\sqrt{2}\cos^3 x - 6\cos^2 x - 4\sqrt{2}\cos x - 1 = 0 \implies 8t^4 + 4\sqrt{2}\,t^3 - 6t^2 - 4\sqrt{2}\,t - 1 = 0 \]
+          </li>
+          <li><strong>Doppia scomposizione con Ruffini (radice doppia \(t = -\frac{\sqrt{2}}{2}\)):</strong>
+            \[ P\!\left(-\frac{\sqrt{2}}{2}\right) = 0 \implies \left(t + \frac{\sqrt{2}}{2}\right)(8t^3 - 6t - \sqrt{2}) = 0 \]
+            Applicando nuovamente Ruffini con \(t = -\frac{\sqrt{2}}{2}\) sul quoziente cubico:
+            \[ \left(t + \frac{\sqrt{2}}{2}\right)^2 (8t^2 - 4\sqrt{2}\,t - 2) = 0 \iff 2\left(t + \frac{\sqrt{2}}{2}\right)^2 (4t^2 - 2\sqrt{2}\,t - 1) = 0 \]
+          </li>
+          <li><strong>Risoluzione delle equazioni elementari in coseno:</strong>
+            <ul style="margin-left:18px; line-height:1.7;">
+              <li>\(t = -\frac{\sqrt{2}}{2} \implies \cos x = -\frac{\sqrt{2}}{2} \implies \mathbf{x = \pm\frac{3}{4}\pi + 2k\pi}\);</li>
+              <li>\(4t^2 - 2\sqrt{2}\,t - 1 = 0 \implies t_{1,2} = \frac{\sqrt{2} \pm \sqrt{2 + 4}}{4} = \frac{\sqrt{2} \pm \sqrt{6}}{4}\) (entrambe accettabili in \([-1, 1]\)):
+                \[ \cos x = \frac{\sqrt{2} + \sqrt{6}}{4} \implies x = \pm\frac{\pi}{12} + 2k\pi, \qquad \cos x = \frac{\sqrt{2} - \sqrt{6}}{4} \implies x = \pm\frac{7}{12}\pi + 2k\pi \]
+              </li>
+            </ul>
+          </li>
+          <li><strong>Forma sintetica finale:</strong> poiché i \(6\) punti \(\left\{\pm\frac{\pi}{12},\; \pm\frac{7}{12}\pi,\; \pm\frac{3}{4}\pi\right\}\) sulla circonferenza goniometrica sono spaziati di \(\frac{2}{3}\pi = \frac{8}{12}\pi\) (\(\frac{\pi}{12} + \frac{2}{3}\pi = \frac{3}{4}\pi\) e \(-\frac{\pi}{12} + \frac{2}{3}\pi = \frac{7}{12}\pi\)):
+            \[ \mathcal{S} = \left\{\mathbf{x = \pm\frac{3}{4}\pi + 2k\pi \;\lor\; x = \pm\frac{\pi}{12} + \frac{2}{3}k\pi},\; k \in \mathbb{Z}\right\} \]
+            <em>(Nota: la famiglia \(\pm\frac{\pi}{12} + \frac{2}{3}k\pi\) racchiude già anche \(\pm\frac{3}{4}\pi + 2k\pi\).)</em>
+          </li>
+        </ol>
       </div>
     </div>
   </div>
